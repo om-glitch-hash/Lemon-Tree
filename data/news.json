@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:57:46Z",
+ "updated": "2026-11-28T19:53:51Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -670,8 +670,8 @@
    "company": "Roche",
    "title": "Roche wins FDA nod for Wilserdly in early-stage breast cancer, cuts recurrence risk by 30% - Indian Pharma Post",
    "summary": "Roche wins FDA nod for Wilserdly in early-stage breast cancer, cuts recurrence risk by 30% Indian Pharma Post",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHJfSXExQVk1a3FpOFNwQlNfM0tlM2hycjNxdy1fMjFXaXkxQ092a1czRE1vbXQ3X215Qk93OU1TX1J1UlhacWJqME92akcyZ2VfRjE3ZWI2MndpTG5DaU9vZE5tRU9YN3dmTjhWOWJtUkM1WVFoaGZ2aE04LWpfSjJ3R0N3SFAtX3VFamhmQzJKOHgwcEdxS2NPVUJoUXZ1RWZudjNWUW1rU0RfUThPaHhlT29QbG5sSGZVY2RvLVhndWdOWEpvNk5sbkHSAdsBQVVfeXFMTlpFSjBIR0VXTkxuVlNVeTlaOEdKVEtkU2h3WkpSVlZGS25KUjVyQ1lqOF8xTHRhN1M2ZFB1alNVOUI3VVMtUFVYTWgweUdIRDZtY2RsT2VtWnVSRm85TUhxQU1uT2tQZERyQ1VYa2hhcXFOVzZ0cTkwQmQ5dGJPb2l6aEZrRWdYWkVQR2p2emZCZHdxdk1mal9ELVNVN1puS1RRZ2tlQU5iaGNJRVFPenFHRDRiLW52czRFUk0taWc5OVpFekZPdTNseHdMelN4dEJCNXBxWFJyQ2ZB?oc=5",
-   "published": "2026-11-25T13:40:41Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWjhrSGQtMUhkbmJvNUhOOE5tRWVfSGFCdDh1S3ZkNGRSUFkwcjBUUW12cm1KZWxCTkZoWWJ6bWh2VDF2OXIzWmRlanpKSElLUnpIQVhRMGtUNlhOMGJ5MmxxM2ppZUdrb1JvOGIwY3NFeTNhWHhkcDBBVFhNaXVJT2o0bmQyNnVNdkZLcURpMjVzeFFESUV1U01oRmdFZnJtTlNiNFpubnRMRWNiQUF3dUhoWnl6QmMzRWtMY2c4SGVZSkE5MXFxWXY4NWtpeC1QSFdfdNIB2wFBVV95cUxOWkVKMEhHRVdOTG5WU1V5OVo4R0pUS2RTaHdaSlJWVkZLbkpSNXJDWWo4XzFMdGE3UzZkUHVqU1U5QjdVUy1QVVhNaDB5R0hENm1jZGxPZW1adVJGbzlNSHFBTW5Pa1BkRHJDVVhraGFxcU5XNnRxOTBCZDl0Yk9vaXpoRmtFZ1haRVBHanZ6ZkJkd3F2TWZqX0QtU1U3Wm5LVFFna2VBTmJoY0lFUU96cUdENGItbnZzNEVSTS1pZzk5WkV6Rk91M2x4d0x6U3h0QkI1cHFYUnJDZkE?oc=5",
+   "published": "2026-11-25T13:38:30Z",
    "outlet": "Indian Pharma Post",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T15:44:52Z"
@@ -1744,6 +1744,17 @@
    "first_seen": "2026-11-24T20:26:32Z"
   },
   {
+   "id": "516380b9b0c91964",
+   "company": "Roche",
+   "title": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer - Dealroom",
+   "summary": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2RMUVBYQkFxMllZQk1NSXlFOXNMQ0xibXJDUGpXQ3VOVEYzWXFOR0Q4M21IUk53VDRUMDlybXFwektPZWdxVWZjOWY2UWZYVnNYZVQtNzUxMXlQQzFiRFg0aHplUldOX0xqZ2w1S2NsUmpYY1pTQkhUUXdObzBaYTB2VTJxMXVzMFRwM1hieDRocFViTjV1LS1iNk91Y2FoN1BGSG5acG80U3ZMQTY5Tm5ZTjFLbzdH?oc=5",
+   "published": "2026-11-17T18:19:34Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
    "id": "9964e4c93875725f",
    "company": "Roche",
    "title": "Roche breast cancer pill cleared by FDA - Yahoo Finance",
@@ -1806,17 +1817,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnFYWVByLXl5MnZpeko2enJ5bllXTElYdVlTZGd2WVZrcXJ6dzNYUzQ5Tm0yQ21MRmN0SE8zam9wLXp3ZFVvcWtQSEV6bkxVMkdOeFU3ZGlTUFQzblF3S3JYQ1ZFbl9tRDF5SnR3SkM3TWhGX0hNc1dyM2VGVGViTQ?oc=5",
    "published": "2026-11-17T12:36:15Z",
    "outlet": "Seeking Alpha",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
-   "id": "516380b9b0c91964",
-   "company": "Roche",
-   "title": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer - Dealroom",
-   "summary": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2RMUVBYQkFxMllZQk1NSXlFOXNMQ0xibXJDUGpXQ3VOVEYzWXFOR0Q4M21IUk53VDRUMDlybXFwektPZWdxVWZjOWY2UWZYVnNYZVQtNzUxMXlQQzFiRFg0aHplUldOX0xqZ2w1S2NsUmpYY1pTQkhUUXdObzBaYTB2VTJxMXVzMFRwM1hieDRocFViTjV1LS1iNk91Y2FoN1BGSG5acG80U3ZMQTY5Tm5ZTjFLbzdH?oc=5",
-   "published": "2026-11-17T12:14:34Z",
-   "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
   },
@@ -4883,7 +4883,7 @@
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates - Relay Therapeutics",
    "summary": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates Relay Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YN0hmYVR3MWtoaFNTVjM1Y2RQam9SbEVmbi1NRzlDcXNCaTNnQU16LXdOdXpEdEhRbjRYWDlPc21CWmlZMzhDUGNIYWp1UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaS1KMHZCVllabDFqcWtmeElyZTJPV0NvX1BSeXlCVnB5Y19kZmdfZVdoN2djYjBfb0hOeTlicHNRN2NRbU43cmUyQzNzSGJfVm96c3BObXFfa0FwYjNnYlkxQWhNWnhneHRMUHgxUjRqdmRycG9EZUEzWmZEMlVCMlJrUnlad0VsRzlGYzE1UzNZTDM5Mzc4cEt1MGNpbkFWT19pSVpOMWJDWjljVkhxYzlfREhfQmFFQkV2cGdHWQ?oc=5",
    "published": "2026-05-05T07:00:00Z",
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
