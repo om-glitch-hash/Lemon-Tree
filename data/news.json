@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:20:55Z",
+ "updated": "2026-11-28T17:15:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2996,6 +2996,17 @@
    "outlet": "GenomeWeb",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T10:12:57Z"
+  },
+  {
+   "id": "2ce3d425add3e252",
+   "company": "Eli Lilly",
+   "title": "U.S. FDA approves Inluriyo (imlunestrant) in combination with Verzenio (abemaciclib) for adults with ER+, HER2-, ESR1-mutated advanced or metastatic breast cancer | Eli Lilly and Company - Eli Lilly",
+   "summary": "U.S. FDA approves Inluriyo (imlunestrant) in combination with Verzenio (abemaciclib) for adults with ER+, HER2-, ESR1-mutated advanced or metastatic breast cancer | Eli Lilly and Company Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVpINWx0ME9xOS16YmxEajV6Z3dqSDliT2VNdUVQSU43NGZIbm5pYUc1b2JyVzJONlRKWEcwbU9zRG5JcjFyS3lvcFJBcHFGZDZpR2xpMmhmd0xlTGxQcnJLVXltSUhUZXRjZzJZbFk4ZXRIV09nbUpiVlJpaWotZFZCd2JpZnJtczI4MTV3SGVMZ2FoLVZQWEp2OFE4cjliV2lndENmWFdvbUFUYnZyODZoaEpRQ3NQbHhCUQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-28T17:15:21Z"
   },
   {
    "id": "3e26b58cde6b1096",
