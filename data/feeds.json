@@ -18,7 +18,7 @@
   "method": "newsroom via Google News (site:) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.celcuity.com/\", \"https://ir.celcuity.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-11-29T13:50:14Z"
+  "checked": "2026-11-29T14:37:26Z"
  },
  "Avenzo Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Aavenzotx.com&hl=en-US&gl=US&ceid=US:en",
@@ -102,11 +102,11 @@
   "checked": "2026-11-29T12:36:42Z"
  },
  "AstraZeneca": {
-  "feed": "https://www.astrazeneca.com/rss.xml",
-  "method": "newsroom rss",
-  "filter": true,
+  "feed": "https://news.google.com/rss/search?q=site%3Aastrazeneca.com+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
+  "filter": false,
   "sig": "[\"https://www.astrazeneca.com/media-centre/press-releases.html\", null, null, null, [\"camizestrant\", \"Etcamah\", \"SERENA\", \"HR-positive\", \"ER-positive\", \"ESR1\"]]",
-  "checked": "2026-11-29T12:36:42Z"
+  "checked": "2026-11-29T14:37:26Z"
  },
  "Sermonix Pharmaceuticals": {
   "feed": "https://sermonixpharma.com/feed/",
