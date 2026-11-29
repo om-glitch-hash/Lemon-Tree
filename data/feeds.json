@@ -145,17 +145,21 @@
   "checked": "2026-11-26T18:40:22Z"
  },
  "Totus Medicines": {
-  "feed": "https://news.google.com/rss/search?q=%22Totus+Medicines%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
-  "filter": false,
+  "feed": "https://www.totusmedicines.com/news",
+  "scrape": {
+   "url": "https://www.totusmedicines.com/news",
+   "pattern": "article\\?url="
+  },
+  "method": "newsroom page (scraped)",
+  "filter": true,
   "sig": "[\"https://www.totusmedicines.com/news\", null, {\"url\": \"https://www.totusmedicines.com/news\", \"pattern\": \"article\\\\?url=\"}, null, null]",
-  "checked": "2026-11-29T12:36:42Z"
+  "checked": "2026-11-29T19:01:45Z"
  },
  "Roche": {
-  "feed": "https://news.google.com/rss/search?q=%22Roche%22+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aroche.com+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "filter": false,
   "sig": "[\"https://www.roche.com/media/releases\", null, null, null, [\"giredestrant\", \"Wilserdly\", \"inavolisib\", \"Itovebi\", \"GDC-4198\", \"RGT-419B\", \"evERA\", \"lidERA\", \"persevERA\", \"INAVO\", \"HR-positive\", \"ESR1\", \"PIK3CA\"]]",
-  "checked": "2026-11-29T12:36:42Z"
+  "checked": "2026-11-29T19:01:45Z"
  }
 }
