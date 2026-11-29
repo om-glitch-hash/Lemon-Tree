@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:22:24Z",
+ "updated": "2026-11-29T03:21:16Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1667,17 +1667,6 @@
    "first_seen": "2026-11-19T18:25:38Z"
   },
   {
-   "id": "8f8dc815c454e79d",
-   "company": "Roche",
-   "title": "FDA approves Roche’s new breast cancer pill - ConsumerAffairs",
-   "summary": "FDA approves Roche’s new breast cancer pill ConsumerAffairs",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDVfT05mSWpZbkRjZUViNzNOM3BtWVAtNkFBYVh5TVNjWS1iaHNlaUF4VlRGMlRXX0sxajZtM0UzMnhidG5SMlU2WDN0RU1ZZnY3R3FCTW9UVG1rRGJmdGhBRjhoMFJMbFhhaldOVFhXY0Z1UVVMa2ZGNlRXVzB0SGJxdENIQVFhQ0NvOTZVU3Bacmd1Wnc?oc=5",
-   "published": "2026-11-18T12:11:03Z",
-   "outlet": "ConsumerAffairs",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
    "id": "683cfce56708c1f6",
    "company": "Roche",
    "title": "Roche breast cancer pill approved by FDA - FemTech World",
@@ -1709,6 +1698,17 @@
    "outlet": "",
    "method": "newsroom rss (configured)",
    "first_seen": null
+  },
+  {
+   "id": "8f8dc815c454e79d",
+   "company": "Roche",
+   "title": "FDA approves Roche’s new breast cancer pill - ConsumerAffairs",
+   "summary": "FDA approves Roche’s new breast cancer pill ConsumerAffairs",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDVfT05mSWpZbkRjZUViNzNOM3BtWVAtNkFBYVh5TVNjWS1iaHNlaUF4VlRGMlRXX0sxajZtM0UzMnhidG5SMlU2WDN0RU1ZZnY3R3FCTW9UVG1rRGJmdGhBRjhoMFJMbFhhaldOVFhXY0Z1UVVMa2ZGNlRXVzB0SGJxdENIQVFhQ0NvOTZVU3Bacmd1Wnc?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "ConsumerAffairs",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
   },
   {
    "id": "27e1d1e23adce7f3",
@@ -2253,7 +2253,7 @@
    "id": "19fea32294ab6183",
    "company": "Roche",
    "title": "Roche wins US nod for oral SERD in ESR1-mutated breast cancer - FirstWord Pharma",
-   "summary": "Roche wins US nod for oral SERD in ESR1-mutated breast cancer FirstWord Pharma",
+   "summary": "Roche wins US nod for oral SERD in ESR1-mutated breast cancer FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DV2V1OUtZdExxT3lNeXFSXy1oem5XdER6d25jS3daN1Z2Q3dIYXB3b2szUFlsN2xkRW9ULWw3eGtnRnR1UnQtSnVmR0JDdENUUktJ?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -2435,6 +2435,17 @@
    "outlet": "Bloomberg.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "0c03a2f0f7091ef9",
+   "company": "Roche",
+   "title": "Roche Plans Wilserdly as Brand Name for Its Breast-Cancer Pill - Bloomberg",
+   "summary": "Roche Plans Wilserdly as Brand Name for Its Breast-Cancer Pill Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTFMblM0d3dvT1lDenFXMGkyNmZiOUJycGhJd1JKTXFxdUMyY3Z1OXJORnRZZ1VsTklCUHZmVm5NazN1OExWeUZ5MlllRmVhU2UtdU1kYjktMWtSNG1FekV0MUVweWVXMGVLS1FjRWRDNWQwcFVlZ0FpSDhXc2hqczZEZVNHVGFOb2toc0U3eTRRMk5uWlQ5WWdoVUYyMXJfZ3NCVEFiVjZ2d2k1anJKTk0wOA?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "Bloomberg",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-29T03:21:16Z"
   },
   {
    "id": "3909b11a1d63df9d",
@@ -4927,7 +4938,7 @@
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates - Relay Therapeutics",
    "summary": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates Relay Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaS1KMHZCVllabDFqcWtmeElyZTJPV0NvX1BSeXlCVnB5Y19kZmdfZVdoN2djYjBfb0hOeTlicHNRN2NRbU43cmUyQzNzSGJfVm96c3BObXFfa0FwYjNnYlkxQWhNWnhneHRMUHgxUjRqdmRycG9EZUEzWmZEMlVCMlJrUnlad0VsRzlGYzE1UzNZTDM5Mzc4cEt1MGNpbkFWT19pSVpOMWJDWjljVkhxYzlfREhfQmFFQkV2cGdHWQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YN0hmYVR3MWtoaFNTVjM1Y2RQam9SbEVmbi1NRzlDcXNCaTNnQU16LXdOdXpEdEhRbjRYWDlPc21CWmlZMzhDUGNIYWp1UQ?oc=5",
    "published": "2026-05-05T07:00:00Z",
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
