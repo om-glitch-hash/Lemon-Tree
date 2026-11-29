@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:26:15Z",
+ "updated": "2026-11-29T16:21:58Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1623,17 +1623,6 @@
    "first_seen": "2026-11-21T19:13:56Z"
   },
   {
-   "id": "24cb3443e39d33eb",
-   "company": "Roche",
-   "title": "Roche Holding (SWX:ROP) Secures FDA Nod For Wilserdly And Expands Lab Testing Reach - Yahoo Finance",
-   "summary": "Roche Holding (SWX:ROP) Secures FDA Nod For Wilserdly And Expands Lab Testing Reach Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXo3T3BwNXdKZEx4anFscC04Z2pTZUtMbTUtRjBFU3pUY19QUTJsU29QekU1SUxzd3lVOHo5VTNoQnhxdmJ1TG9icnRRc2RnWTVxN2NQc25uQkQtZXF1cTctMTlpWlFqNFVTQkdmbE5yamQxejRXMFBjdjhpcGF1OTRPS201dElSbTAwelNDTGZIZXZZ?oc=5",
-   "published": "2026-11-19T23:21:31Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T15:57:04Z"
-  },
-  {
    "id": "98e9e2462e5c8e11",
    "company": "Olema Oncology",
    "title": "Better medicines for breast cancer and beyond – 9th Annual Evercore Healthcare Conference - Olema Oncology",
@@ -1665,6 +1654,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:25:38Z"
+  },
+  {
+   "id": "24cb3443e39d33eb",
+   "company": "Roche",
+   "title": "Roche Holding (SWX:ROP) Secures FDA Nod For Wilserdly And Expands Lab Testing Reach - Yahoo Finance",
+   "summary": "Roche Holding (SWX:ROP) Secures FDA Nod For Wilserdly And Expands Lab Testing Reach Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXo3T3BwNXdKZEx4anFscC04Z2pTZUtMbTUtRjBFU3pUY19QUTJsU29QekU1SUxzd3lVOHo5VTNoQnhxdmJ1TG9icnRRc2RnWTVxN2NQc25uQkQtZXF1cTctMTlpWlFqNFVTQkdmbE5yamQxejRXMFBjdjhpcGF1OTRPS201dElSbTAwelNDTGZIZXZZ?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T15:57:04Z"
   },
   {
    "id": "683cfce56708c1f6",
