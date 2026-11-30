@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:23:22Z",
+ "updated": "2026-11-30T00:17:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1181,6 +1181,17 @@
    "outlet": "MLQ.ai",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T03:38:13Z"
+  },
+  {
+   "id": "5e7866e250aebdc8",
+   "company": "Avenzo Therapeutics",
+   "title": "ARTS-023: A Potent and Selective CDK4 Inhibitor Demonstrating Anti-Tumor Activity in Preclinical ER+ Breast Cancer Models - Avenzo Therapeutics",
+   "summary": "ARTS-023: A Potent and Selective CDK4 Inhibitor Demonstrating Anti-Tumor Activity in Preclinical ER+ Breast Cancer Models Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zX3liRDFSWVZFQjExQ2RFV2Z3VFZlN1RTMjMzUUhueGZ6RlNmS1I4WGZ0QThERF96NW5zNUh4bnZCOWNSZmt6dVIxUmRtQU80R0RrUE5JUl9YQ21mSUtNYzBJbjZuUjNPZVlfOEVFYmJFeGdRQ0NIUTQyWHY2R2c?oc=5",
+   "published": "2026-11-23T20:15:09Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-30T00:17:18Z"
   },
   {
    "id": "717f712c34e269e8",
@@ -2721,6 +2732,17 @@
    "outlet": "Endpoints News",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "61ecec0165113e71",
+   "company": "Roche",
+   "title": "[Ad hoc announcement pursuant to Art. 53 LR] Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates (CER) and +8% in CHF; Group sales increase +6% (CER), +1% in CHF, in the first nine months of 2026 - Roche",
+   "summary": "[Ad hoc announcement pursuant to Art. 53 LR] Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates (CER) and +8% in CHF; Group sales increase +6% (CER), +1% in CHF, in the first nine months of 2026 Roche",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56c2c4Sk45d1JkMThJRW5kME94bXVGOUFZbGFEYXBzVUJpSW1fZ1NwZEdfTmplZ3hnamVMTHg5S1pMS29vOG5uNWY1MzI1NFNtYjhjdWhpUFBfbXJCVDM5Q0ZJaE1NMDNoZG90Nk9B?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-30T00:17:18Z"
   },
   {
    "id": "4096a25beb985695",
@@ -4505,6 +4527,17 @@
    "first_seen": null
   },
   {
+   "id": "a34ed47f6492d8b7",
+   "company": "Roche",
+   "title": "Untitled - Roche",
+   "summary": "Untitled Roche",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkdlT1A1MUk1dWFmVnVhN1pwZWVvMlNlOS02M3dDUG9mcXB4aVh6b2dBWndEc0RFc2FXemlLY0M0OVI5c3ZmNDlYemk4RGdKQWtWeVJjeW4wazVYaDhyUDVBcmFwMEFDTjZYeW56eHRWZXhUdG1RNU9qaVNEemhlRUQzRUwxU1FQMHNzUldURkVIQllZODZMZkdLWQ?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "28b40bea80e503ec",
    "company": "Genentech (Roche US)",
    "title": "FDA Accepts New Drug Application for Genentech’s Giredestrant in ER-Positive Early-Stage Breast Cancer, the First and Only Oral SERD With Positive Phase III Results in the Curative Setting",
@@ -5856,17 +5889,6 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
-   "id": "a34ed47f6492d8b7",
-   "company": "Roche",
-   "title": "Untitled - Roche",
-   "summary": "Untitled Roche",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSHQtdkt5ZXdUX3BHbklhT3hzSkFsUWRPOEplOGVoM0xoVl9qeWJEOENXRmpxc21oV2RLeVJGUEV1Wk05cDBTX2I0al9BYkZ1Y0lwTjVmNUZpTTYzVjBGYTlqdEg2ZnQyS0RQVzhjVQ?oc=5",
-   "published": "2026-01-29T08:00:00Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "1c1f55cad9d104b7",
