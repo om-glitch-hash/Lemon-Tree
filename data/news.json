@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:42:08Z",
+ "updated": "2026-12-01T00:49:58Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4538,6 +4538,17 @@
    "first_seen": null
   },
   {
+   "id": "a34ed47f6492d8b7",
+   "company": "Roche",
+   "title": "Untitled - Roche",
+   "summary": "Untitled Roche",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkdlT1A1MUk1dWFmVnVhN1pwZWVvMlNlOS02M3dDUG9mcXB4aVh6b2dBWndEc0RFc2FXemlLY0M0OVI5c3ZmNDlYemk4RGdKQWtWeVJjeW4wazVYaDhyUDVBcmFwMEFDTjZYeW56eHRWZXhUdG1RNU9qaVNEemhlRUQzRUwxU1FQMHNzUldURkVIQllZODZMZkdLWQ?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "28b40bea80e503ec",
    "company": "Genentech (Roche US)",
    "title": "FDA Accepts New Drug Application for Genentech’s Giredestrant in ER-Positive Early-Stage Breast Cancer, the First and Only Oral SERD With Positive Phase III Results in the Curative Setting",
@@ -5220,17 +5231,6 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
-   "id": "b6a72b53f863b165",
-   "company": "Arvinas",
-   "title": "Congress Presentations - Arvinas",
-   "summary": "Congress Presentations Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yMUpoZVVTX2VzZWlwSEJuWkhKYWV1ZHFyejlyN0VKWXpNcm1QQ0VBaWdHLVRWZnBaR3JoSU43NXdGT2FadnAxbnl5aTVoWVRVTjdmeGRFTEFwVXM0V1hpS1NXM2xzWDJYQklkZE9BcWszbFZ6?oc=5",
-   "published": "2026-04-26T23:06:12Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
    "id": "b95bd0b92fdafc8b",
    "company": "Roche",
    "title": "Roche Earnings: Raising Our Valuations as Broad Giredestrant Launch in 2027 Comes Into Focus - Morningstar",
@@ -5891,17 +5891,6 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
-   "id": "a34ed47f6492d8b7",
-   "company": "Roche",
-   "title": "Untitled - Roche",
-   "summary": "Untitled Roche",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSHQtdkt5ZXdUX3BHbklhT3hzSkFsUWRPOEplOGVoM0xoVl9qeWJEOENXRmpxc21oV2RLeVJGUEV1Wk05cDBTX2I0al9BYkZ1Y0lwTjVmNUZpTTYzVjBGYTlqdEg2ZnQyS0RQVzhjVQ?oc=5",
-   "published": "2026-01-29T08:00:00Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "1c1f55cad9d104b7",
    "company": "Roche",
    "title": "Roche’s Annual Report 2025 - Roche",
@@ -6227,6 +6216,17 @@
    "summary": "Publications Arvinas",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJeG5wMmNicUN4YmM3dUtBUHdLMEVUb1lhTW1UMlZTRE85NmVIZFI4V3dSV2xveUVmS0t4T3dqOFdBdTB1R0xyWHpXZmhnaF93QmRfUk5IVHExUHF2WGc?oc=5",
    "published": "2025-12-06T22:48:22Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "b6a72b53f863b165",
+   "company": "Arvinas",
+   "title": "Congress Presentations - Arvinas",
+   "summary": "Congress Presentations Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14aFEwMmh0MDU1b3YycDJCajg5Mk9UV1RnTzlFTHgzdDRhRGFNRkJuNFBJQlBQcFcxUDYtdzN6Q0ZSaGM1Z0lHMGQwakJFbXN5eU1QVTktVVNyTk5UMVJFSnFrTWxuN1J5d013?oc=5",
+   "published": "2025-12-06T16:56:09Z",
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
