@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:36:44Z",
+ "updated": "2026-12-01T10:19:00Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2360,6 +2360,17 @@
    "first_seen": null
   },
   {
+   "id": "4f3019fb44cc1fd8",
+   "company": "Roche",
+   "title": "Media Investor Release FDA approval Wilserdly (giredestrant) English - Roche",
+   "summary": "Media Investor Release FDA approval Wilserdly (giredestrant) English Roche",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRnRqc2FaYzdTWUQwZlpuUEt4Y0doczVYT0dYcmQ0RmtnZTlJTUE3QXVxSF9TTUlkWWZtb3UtMXZBai16MUF5WVc5UW9OeUNiR3JTalNZQXZpbHJxbE1JS2MwRGV0cElzRGhDWUZzTU1mNzJxMG1vVGs1WjFHT0lNRDRDdXFyRjNkOFRSVkRfUHdaZnpTWGNZVkthMnZPYVE1U2MyY2lNLXNsWUNMVnFjWUxJMmFnZlZacWc?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-01T10:19:00Z"
+  },
+  {
    "id": "69588d4e59178c68",
    "company": "Celcuity",
    "title": "0001493152-26-026761 | 8-K | XBRL Viewer | Celcuity INC - Celcuity",
@@ -2481,28 +2492,6 @@
    "first_seen": "2026-11-29T03:21:16Z"
   },
   {
-   "id": "3909b11a1d63df9d",
-   "company": "Celcuity",
-   "title": "SEC Filings - Celcuity",
-   "summary": "SEC Filings Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnNaV0UzbG9mQjVGVkdNRFRUQXl0d1lXR2NsZFF2NzJka1ExcTNRSkduX0c3U1ZCM2tnZ3pOMnNoZlZRR0RtVE9DbDU2R1BiaE9QTUlIQTlRamlET25qVVpTTnM3VWx6dUEtWEQ3ODBZUmM0Rm1ISU9WeDk4bjEtdUFZbmxUVG9mQ18zVHJXQlhEMHBpeG9NbHVSSzlKd25qcGJNVUdoTzBDbG1JVHBoeTgyV1VjWHN3emFoazBYMGFCRlVOcGR4RXBuaw?oc=5",
-   "published": "2026-11-10T16:59:56Z",
-   "outlet": "Celcuity",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
-   "id": "dd491b711faa2d4b",
-   "company": "Celcuity",
-   "title": "Celcuity Announces FDA Acceptance of sNDA for REVTORPYK™ (gedatolisib) for HR+/HER2-, PIK3CA Mutant Locally Advanced or Metastatic Breast Cancer - Celcuity",
-   "summary": "Celcuity Announces FDA Acceptance of sNDA for REVTORPYK™ (gedatolisib) for HR+/HER2-, PIK3CA Mutant Locally Advanced or Metastatic Breast Cancer Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xQmowNTdRa19ZeUUwUUw0blBIUTRrSk11N05NczBJdmptcWQ5OFNRUzEyTEhzYXJ3QmhYOVZ6eEFnVzR6ZzE1Z1FXamJZcnc?oc=5",
-   "published": "2026-11-09T22:00:26Z",
-   "outlet": "Celcuity",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
    "id": "7631326f38c12357",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics to Participate in the 2026 Jefferies Global Healthcare Conference in London",
@@ -2512,6 +2501,17 @@
    "outlet": "",
    "method": "newsroom rss (configured)",
    "first_seen": null
+  },
+  {
+   "id": "dd491b711faa2d4b",
+   "company": "Celcuity",
+   "title": "Celcuity Announces FDA Acceptance of sNDA for REVTORPYK™ (gedatolisib) for HR+/HER2-, PIK3CA Mutant Locally Advanced or Metastatic Breast Cancer - Celcuity",
+   "summary": "Celcuity Announces FDA Acceptance of sNDA for REVTORPYK™ (gedatolisib) for HR+/HER2-, PIK3CA Mutant Locally Advanced or Metastatic Breast Cancer Celcuity",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEJPMkxhbGR4UFlONUllV3pKMlBQZkNZTmk5aGpJWXRQdUJHU0JPVFdFeVU0MFJ4NFNMZ1RiVEVyT3BQRGQta1ZfMDNqMHllMFZFcTlGMnN2ak90a3d1N3c2SVdBSVlyTVNWbXRVa2FfWElLUUo0RnZyNWJYUllUUmhTVk4tajVqeF9Xd3dpWkVEdzRfX01jUmRnRm9pYW5wZTNrZTBfZmJpV3FpeGQ0eUxoQm1UXzVXS1QwV2pR?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "outlet": "Celcuity",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-19T18:21:53Z"
   },
   {
    "id": "3c207acaaea78b1c",
@@ -2639,8 +2639,8 @@
    "company": "Celcuity",
    "title": "Celcuity Schedules Release of Third Quarter 2026 Financial Results and Webcast/Conference Call - Celcuity",
    "summary": "Celcuity Schedules Release of Third Quarter 2026 Financial Results and Webcast/Conference Call Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnVURDlsZUVPVFZ5dy1KcjhqbUNJdUxmMzNKZEU3X2RfQWhQS1ltV1p2U3dFU1hlSjd0dW1HMGxkUGdwT0hqZk9KU0h2YzJhaTRwUzQ0WldkOTBzUE05UGNaLW96U2NUVkRGX3R0SmF5dzU1UUpvc3JRTlJDdUd0aERVSkFnT1V2emNCdjdBdGFmN1dyekRYMjFVMmxpaHFFVmdrcVc0VWg0dU1ERWZqX3BVZVlmanlkTjZibDg0SQ?oc=5",
-   "published": "2026-10-29T07:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYSGlaUmw0enBIeTR6ODVqRlcwZk9MdDN1ckNudEhZa2QwdWt4Q2JIYklfbE90SkpyMFlCWTU5U1ZwRFF5SzBtYW9vc0pSbWM?oc=5",
+   "published": "2026-10-30T02:03:47Z",
    "outlet": "Celcuity",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:26:04Z"
@@ -2980,7 +2980,7 @@
    "company": "Celcuity",
    "title": "Celcuity Announces That REVTORPYK™ (gedatolisib) Is Now Commercially Available In The United States - Celcuity",
    "summary": "Celcuity Announces That REVTORPYK™ (gedatolisib) Is Now Commercially Available In The United States Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZNUhNT2JYTEM5amFFSkhzRjVvaWM1Y1VlaTdQUUdJNGJId200SGVUSTA3OUkxM0dubGp1bkdRSnBWNmRoUFhCSngzdW9mdE0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa3B2SnQzM256eE52MXk1c0lwNjlUaFdNUkptOEpMRi0yNVIzSG9xRTlGaVUwT1ZRT3NnWHgzNTYxUTlJU2ltUjJZZzRseVhfOFlFUkdiUUd4NDA4OUwxY3dpVVZsYndSWTlfc21KSFhjS2pTS2pHZkMxeDdJODZJRHM4X25Hb1l4el9RRDExbnFJbWc0YTFlS3lnOUlnTEtaTmhNVktWMmFFdXNiSU1aSTJnazRYSURlMFE?oc=5",
    "published": "2026-09-30T07:00:00Z",
    "outlet": "Celcuity",
    "method": "newsroom via Google News (site:) (own feed blocked)",
@@ -3744,6 +3744,17 @@
    "outlet": "Eli Lilly and Company",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "22e61d8be745e3a1",
+   "company": "Eli Lilly",
+   "title": "Preclinical characterization of imlunestrant, an oral brain-penetrant selective estrogen receptor degrader with activity in a b - Eli Lilly",
+   "summary": "Preclinical characterization of imlunestrant, an oral brain-penetrant selective estrogen receptor degrader with activity in a b Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNUWlBUUltT2V1YVgzeGxvVEg3eEVYY2JCU3hZM0xKeVd4MVZIb1NicXMtTUw3bU5uRU1KNjRmUGdkdnVxX0ZRamMwbUtfVUg1VUptYmpZNzFLTTdqWFNyZDYxS0t5aFV0MmxrRWtsMXhWbGg0cHBGWFJ6UkRRQUhmcXJ6MDBDek9XUXZQUmJFcktORjF1RWpya0VCdXN1RlZIdDJrSk1DUjVJa3VsMVJGUjBBRl9SZGZjamxoWGoyWXJVOHVsRTNYeTh1Nk5DX3ZBdkhYWlVwVVJmTlJFYy0tWXBYMndKclpzNFhBVV9pMkRrN1ZINzlCN21yVnJaSjJXdnhTY1h5QllzOGU2cVhwR2NRNUlzT2dqTW0wRUI4Z3Iyczc4YXAwSFJubmJIcGFCOVNIeTUtc0tjVFVWYXpSSGF6bmIyYV9fQzR1MmtBVkZjSy00RUVZaVN6cVhFempHeGtHWWxQUTVQbXA0V0tkZ3hWZV9qbV9XQU8yWE16bnlBd1BRU0xr?oc=5",
+   "published": "2026-08-15T06:49:39Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-01T10:19:00Z"
   },
   {
    "id": "4bc157ecf64e3e22",
@@ -5004,7 +5015,7 @@
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates - Relay Therapeutics",
    "summary": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates Relay Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YN0hmYVR3MWtoaFNTVjM1Y2RQam9SbEVmbi1NRzlDcXNCaTNnQU16LXdOdXpEdEhRbjRYWDlPc21CWmlZMzhDUGNIYWp1UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaS1KMHZCVllabDFqcWtmeElyZTJPV0NvX1BSeXlCVnB5Y19kZmdfZVdoN2djYjBfb0hOeTlicHNRN2NRbU43cmUyQzNzSGJfVm96c3BObXFfa0FwYjNnYlkxQWhNWnhneHRMUHgxUjRqdmRycG9EZUEzWmZEMlVCMlJrUnlad0VsRzlGYzE1UzNZTDM5Mzc4cEt1MGNpbkFWT19pSVpOMWJDWjljVkhxYzlfREhfQmFFQkV2cGdHWQ?oc=5",
    "published": "2026-05-05T07:00:00Z",
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
@@ -6051,6 +6062,17 @@
    "summary": "Corporate Governance Celcuity",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIZjZVWHc1d0xZQVUweFJKazIyaTdwdnpteEo4U2dUVlEtLUg4bWJtSTU4MUdnMzh3NXRCQ01MQWttSGU4MUloeElHUXFlcHhsdFhtSk14MA?oc=5",
    "published": "2025-12-16T08:32:44Z",
+   "outlet": "Celcuity",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "3909b11a1d63df9d",
+   "company": "Celcuity",
+   "title": "SEC Filings - Celcuity",
+   "summary": "SEC Filings Celcuity",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CaTdoYlFoU25LdFVLbmFmYkxVWFhaLW1hQUxrdE52a0F5dDlLdERPbmhGT0lwNU90VmhUeHppeXN6RjJmLWkyMEU5bw?oc=5",
+   "published": "2025-12-16T02:32:40Z",
    "outlet": "Celcuity",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
