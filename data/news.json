@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:20:14Z",
+ "updated": "2026-12-02T02:49:32Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2492,6 +2492,17 @@
    "first_seen": "2026-11-29T03:21:16Z"
   },
   {
+   "id": "dd491b711faa2d4b",
+   "company": "Celcuity",
+   "title": "Celcuity Announces FDA Acceptance of sNDA for REVTORPYK™ (gedatolisib) for HR+/HER2-, PIK3CA Mutant Locally Advanced or Metastatic Breast Cancer - Celcuity",
+   "summary": "Celcuity Announces FDA Acceptance of sNDA for REVTORPYK™ (gedatolisib) for HR+/HER2-, PIK3CA Mutant Locally Advanced or Metastatic Breast Cancer Celcuity",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xQmowNTdRa19ZeUUwUUw0blBIUTRrSk11N05NczBJdmptcWQ5OFNRUzEyTEhzYXJ3QmhYOVZ6eEFnVzR6ZzE1Z1FXamJZcnc?oc=5",
+   "published": "2026-11-09T22:00:26Z",
+   "outlet": "Celcuity",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
    "id": "7631326f38c12357",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics to Participate in the 2026 Jefferies Global Healthcare Conference in London",
@@ -2501,17 +2512,6 @@
    "outlet": "",
    "method": "newsroom rss (configured)",
    "first_seen": null
-  },
-  {
-   "id": "dd491b711faa2d4b",
-   "company": "Celcuity",
-   "title": "Celcuity Announces FDA Acceptance of sNDA for REVTORPYK™ (gedatolisib) for HR+/HER2-, PIK3CA Mutant Locally Advanced or Metastatic Breast Cancer - Celcuity",
-   "summary": "Celcuity Announces FDA Acceptance of sNDA for REVTORPYK™ (gedatolisib) for HR+/HER2-, PIK3CA Mutant Locally Advanced or Metastatic Breast Cancer Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEJPMkxhbGR4UFlONUllV3pKMlBQZkNZTmk5aGpJWXRQdUJHU0JPVFdFeVU0MFJ4NFNMZ1RiVEVyT3BQRGQta1ZfMDNqMHllMFZFcTlGMnN2ak90a3d1N3c2SVdBSVlyTVNWbXRVa2FfWElLUUo0RnZyNWJYUllUUmhTVk4tajVqeF9Xd3dpWkVEdzRfX01jUmRnRm9pYW5wZTNrZTBfZmJpV3FpeGQ0eUxoQm1UXzVXS1QwV2pR?oc=5",
-   "published": "2026-11-09T08:00:00Z",
-   "outlet": "Celcuity",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
   },
   {
    "id": "3c207acaaea78b1c",
@@ -2639,8 +2639,8 @@
    "company": "Celcuity",
    "title": "Celcuity Schedules Release of Third Quarter 2026 Financial Results and Webcast/Conference Call - Celcuity",
    "summary": "Celcuity Schedules Release of Third Quarter 2026 Financial Results and Webcast/Conference Call Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYSGlaUmw0enBIeTR6ODVqRlcwZk9MdDN1ckNudEhZa2QwdWt4Q2JIYklfbE90SkpyMFlCWTU5U1ZwRFF5SzBtYW9vc0pSbWM?oc=5",
-   "published": "2026-10-30T02:03:47Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnVURDlsZUVPVFZ5dy1KcjhqbUNJdUxmMzNKZEU3X2RfQWhQS1ltV1p2U3dFU1hlSjd0dW1HMGxkUGdwT0hqZk9KU0h2YzJhaTRwUzQ0WldkOTBzUE05UGNaLW96U2NUVkRGX3R0SmF5dzU1UUpvc3JRTlJDdUd0aERVSkFnT1V2emNCdjdBdGFmN1dyekRYMjFVMmxpaHFFVmdrcVc0VWg0dU1ERWZqX3BVZVlmanlkTjZibDg0SQ?oc=5",
+   "published": "2026-10-29T07:00:00Z",
    "outlet": "Celcuity",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:26:04Z"
@@ -2980,7 +2980,7 @@
    "company": "Celcuity",
    "title": "Celcuity Announces That REVTORPYK™ (gedatolisib) Is Now Commercially Available In The United States - Celcuity",
    "summary": "Celcuity Announces That REVTORPYK™ (gedatolisib) Is Now Commercially Available In The United States Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa3B2SnQzM256eE52MXk1c0lwNjlUaFdNUkptOEpMRi0yNVIzSG9xRTlGaVUwT1ZRT3NnWHgzNTYxUTlJU2ltUjJZZzRseVhfOFlFUkdiUUd4NDA4OUwxY3dpVVZsYndSWTlfc21KSFhjS2pTS2pHZkMxeDdJODZJRHM4X25Hb1l4el9RRDExbnFJbWc0YTFlS3lnOUlnTEtaTmhNVktWMmFFdXNiSU1aSTJnazRYSURlMFE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZNUhNT2JYTEM5amFFSkhzRjVvaWM1Y1VlaTdQUUdJNGJId200SGVUSTA3OUkxM0dubGp1bkdRSnBWNmRoUFhCSngzdW9mdE0?oc=5",
    "published": "2026-09-30T07:00:00Z",
    "outlet": "Celcuity",
    "method": "newsroom via Google News (site:) (own feed blocked)",
@@ -4560,6 +4560,17 @@
    "first_seen": null
   },
   {
+   "id": "a34ed47f6492d8b7",
+   "company": "Roche",
+   "title": "Untitled - Roche",
+   "summary": "Untitled Roche",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkdlT1A1MUk1dWFmVnVhN1pwZWVvMlNlOS02M3dDUG9mcXB4aVh6b2dBWndEc0RFc2FXemlLY0M0OVI5c3ZmNDlYemk4RGdKQWtWeVJjeW4wazVYaDhyUDVBcmFwMEFDTjZYeW56eHRWZXhUdG1RNU9qaVNEemhlRUQzRUwxU1FQMHNzUldURkVIQllZODZMZkdLWQ?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "28b40bea80e503ec",
    "company": "Genentech (Roche US)",
    "title": "FDA Accepts New Drug Application for Genentech’s Giredestrant in ER-Positive Early-Stage Breast Cancer, the First and Only Oral SERD With Positive Phase III Results in the Curative Setting",
@@ -5385,6 +5396,17 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
+   "id": "13d4129f4f215c96",
+   "company": "Arvinas",
+   "title": "A Relative Bioavailability Study of Vepdegestrant Tablets in Healthy Adult Participants - Arvinas",
+   "summary": "A Relative Bioavailability Study of Vepdegestrant Tablets in Healthy Adult Participants Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFRBSnFjYjYyTWo4MjJFaklBLVhNdU9Cb2FuaGRDWmdadFFGcGtLVzdaWnVkRTVFcjdnT2Y5a1dNSEdyVmFLUThXUFRDRWZLeDgxLTN0V3FzWGF3MDUxSl9seTFSZzR1cXdGV0VpcTNFME1ndkx3ZXRXNk9uTEpxUDQxN2dHYm5GLUR0dFpmM1NOSVMwTlJXaEEtRklJNUVGbmU4a0phNzhvS05BaXdnU0RHY1hGVDFtN0xuTlR5bDg1WXdVbkktSkJlNlJQUQ?oc=5",
+   "published": "2026-04-01T13:52:51Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-02T02:49:32Z"
+  },
+  {
    "id": "8cb8011b6aa28abe",
    "company": "Eli Lilly",
    "title": "FAQs | Inluriyo® (imlunestrant) + Verzenio® (abemaciclib) - Eli Lilly",
@@ -5900,17 +5922,6 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
-   "id": "a34ed47f6492d8b7",
-   "company": "Roche",
-   "title": "Untitled - Roche",
-   "summary": "Untitled Roche",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSHQtdkt5ZXdUX3BHbklhT3hzSkFsUWRPOEplOGVoM0xoVl9qeWJEOENXRmpxc21oV2RLeVJGUEV1Wk05cDBTX2I0al9BYkZ1Y0lwTjVmNUZpTTYzVjBGYTlqdEg2ZnQyS0RQVzhjVQ?oc=5",
-   "published": "2026-01-29T08:00:00Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "1c1f55cad9d104b7",
