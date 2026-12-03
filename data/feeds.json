@@ -14,11 +14,11 @@
   "checked": "2026-11-29T13:50:14Z"
  },
  "Celcuity": {
-  "feed": "https://news.google.com/rss/search?q=site%3Acelcuity.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:) (own feed blocked)",
+  "feed": "https://news.google.com/rss/search?q=%22Celcuity%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.celcuity.com/\", \"https://ir.celcuity.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-12-01T03:05:13Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Avenzo Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Aavenzotx.com&hl=en-US&gl=US&ceid=US:en",
@@ -32,14 +32,14 @@
   "method": "newsroom rss (configured)",
   "filter": true,
   "sig": "[\"https://www.rigel.com/investors/news-events/press-releases\", \"https://www.rigel.com/investors/news-events/press-releases/rss\", null, null, [\"Veppanu\", \"vepdegestrant\", \"breast\", \"ESR1\"]]",
-  "checked": "2026-11-26T18:40:22Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Olema Oncology": {
   "feed": "https://news.google.com/rss/search?q=site%3Aolema.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.olema.com/\", \"https://ir.olema.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-11-29T13:50:14Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Relay Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Arelaytx.com&hl=en-US&gl=US&ceid=US:en",
@@ -53,7 +53,7 @@
   "method": "newsroom rss (configured)",
   "filter": true,
   "sig": "[\"https://www.carricktherapeutics.com/news-media/press-releases\", \"https://www.carricktherapeutics.com/news-media/press-releases/rss\", null, null, null]",
-  "checked": "2026-11-26T18:40:22Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Novartis": {
   "feed": "https://www.novartis.com/news/newsroom",
@@ -63,7 +63,7 @@
   "method": "newsroom page (scraped)",
   "filter": true,
   "sig": "[\"https://www.novartis.com/news/newsroom\", null, {\"url\": \"https://www.novartis.com/news/newsroom\"}, null, [\"SNV4818\", \"ECI830\", \"Pikavation\", \"Synnovation\", \"PI3K\", \"CDK2\", \"Kisqali\", \"ribociclib\", \"HR+\", \"HR-positive\", \"breast\"]]",
-  "checked": "2026-11-26T18:40:22Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Pfizer": {
   "feed": "https://news.google.com/rss/search?q=site%3Apfizer.com+%28%22vepdegestrant%22+OR+%22Veppanu%22+OR+%22atirmociclib%22+OR+%22tegtociclib%22+OR+%22prifetrastat%22+OR+%22PF-07220060%22+OR+%22PF-07104091%22+OR+%22PF-07248144%22+OR+%22CDK4%22+OR+%22CDK2%22+OR+%22KAT6%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -88,7 +88,7 @@
   "method": "newsroom page (scraped)",
   "filter": true,
   "sig": "[\"https://beonemedicines.com/newsroom/\", null, {\"url\": \"https://beonemedicines.com/newsroom/\", \"pattern\": \"ir\\\\.beonemedicines\\\\.com/news/\"}, null, [\"BG-75202\", \"CDK2\", \"CDK4\", \"breast\"]]",
-  "checked": "2026-11-26T18:40:22Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "GenSci (Changchun GeneScience)": {
   "feed": "https://news.google.com/rss/search?q=%22GenSci145%22+OR+%28%22GeneScience%22+%22PI3K%22%29+OR+%28%22GenSci%22+%22PI3K%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -109,7 +109,7 @@
   "method": "newsroom rss (configured)",
   "filter": true,
   "sig": "[\"https://sermonixpharma.com/\", \"https://sermonixpharma.com/feed/\", null, null, null]",
-  "checked": "2026-11-26T18:40:22Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Genentech (Roche US)": {
   "feed": "https://www.gene.com/media/press-releases",
@@ -120,7 +120,7 @@
   "method": "newsroom page (scraped)",
   "filter": true,
   "sig": "[\"https://www.gene.com/media/press-releases\", null, {\"url\": \"https://www.gene.com/media/press-releases\", \"pattern\": \"/media/press-releases/\\\\d+/\"}, null, [\"giredestrant\", \"Wilserdly\", \"inavolisib\", \"Itovebi\", \"GDC-4198\", \"RGT-419B\", \"evERA\", \"lidERA\", \"persevERA\", \"INAVO\", \"HR-positive\", \"ER-positive\", \"ESR1\", \"PIK3CA\"]]",
-  "checked": "2026-11-26T18:40:22Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Menarini Group / Stemline Therapeutics": {
   "feed": "https://www.menarini.com/en-us/news.html",
@@ -131,21 +131,25 @@
   "method": "newsroom page (scraped)",
   "filter": true,
   "sig": "[\"https://www.menarini.com/en-us/news.html\", null, {\"url\": \"https://www.menarini.com/en-us/news.html\", \"pattern\": \"news-detail/\"}, null, [\"elacestrant\", \"Orserdu\", \"MEN2312\", \"KAT6\", \"ELEVATE\", \"ELECTRA\", \"ELCIN\", \"ADELA\", \"breast\"]]",
-  "checked": "2026-11-26T18:40:22Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Junshi Biosciences (TopAlliance)": {
   "feed": "https://www.junshipharma.com/en/feed/",
   "method": "newsroom rss (configured)",
   "filter": true,
   "sig": "[\"https://www.junshipharma.com/en/news-center/\", \"https://www.junshipharma.com/en/feed/\", null, null, [\"JS105\", \"RP903\", \"PI3K\", \"breast\", \"Risen\"]]",
-  "checked": "2026-11-26T18:40:22Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Totus Medicines": {
-  "feed": "https://news.google.com/rss/search?q=site%3Atotusmedicines.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
-  "filter": false,
+  "feed": "https://www.totusmedicines.com/news",
+  "scrape": {
+   "url": "https://www.totusmedicines.com/news",
+   "pattern": "article\\?url="
+  },
+  "method": "newsroom page (scraped)",
+  "filter": true,
   "sig": "[\"https://www.totusmedicines.com/news\", null, {\"url\": \"https://www.totusmedicines.com/news\", \"pattern\": \"article\\\\?url=\"}, null, null]",
-  "checked": "2026-11-29T20:51:48Z"
+  "checked": "2026-12-03T19:30:55Z"
  },
  "Roche": {
   "feed": "https://news.google.com/rss/search?q=site%3Aroche.com+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
