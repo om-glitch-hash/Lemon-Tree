@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:48:34Z",
+ "updated": "2026-12-04T05:50:09Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4439,6 +4439,17 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
+   "id": "eac70e79e13c7384",
+   "company": "Celcuity",
+   "title": "Celcuity Schedules Release of Second Quarter 2026 Financial Results and Webcast/Conference Call - Yahoo Finance",
+   "summary": "Celcuity Schedules Release of Second Quarter 2026 Financial Results and Webcast/Conference Call Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNDdYTjk1TWpRVU1zdnNjdFprSUhYVVlXVTNTNS1HdFZ2X1lUSkx2V2lOX01RbDQya183RlRBb1pyeXA2UTJFRV83MDBBVl9OM243bkFVT3c0b29KZy1xNUp5bS1uZHJMM0ZKaEN4QWJJMmpvX0dZQjR1bE1oUjAwR09zZWwwSlI0dWItcU05WnZ0TzlVclM5Q2RaaFBtMkp3YUNibA?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-04T05:50:09Z"
+  },
+  {
    "id": "ebaf8f874a0fdc49",
    "company": "Roche",
    "title": "Evexta Bio and Roche plan Phase Ib trial of rupitasertib with giredestrant - Clinical Trials Arena",
@@ -5363,17 +5374,6 @@
    "first_seen": "2026-12-03T19:30:55Z"
   },
   {
-   "id": "a34ed47f6492d8b7",
-   "company": "Roche",
-   "title": "Untitled - Roche",
-   "summary": "Untitled Roche",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkdlT1A1MUk1dWFmVnVhN1pwZWVvMlNlOS02M3dDUG9mcXB4aVh6b2dBWndEc0RFc2FXemlLY0M0OVI5c3ZmNDlYemk4RGdKQWtWeVJjeW4wazVYaDhyUDVBcmFwMEFDTjZYeW56eHRWZXhUdG1RNU9qaVNEemhlRUQzRUwxU1FQMHNzUldURkVIQllZODZMZkdLWQ?oc=5",
-   "published": "2026-06-02T07:00:00Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "28b40bea80e503ec",
    "company": "Genentech (Roche US)",
    "title": "FDA Accepts New Drug Application for Genentech’s Giredestrant in ER-Positive Early-Stage Breast Cancer, the First and Only Oral SERD With Positive Phase III Results in the Curative Setting",
@@ -5823,6 +5823,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T20:26:32Z"
+  },
+  {
+   "id": "7926a8294f8bd541",
+   "company": "Pfizer",
+   "title": "Making a Global Impact in Breast Cancer Care - Pfizer",
+   "summary": "Making a Global Impact in Breast Cancer Care Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmNiUFVFWTZ5ekVweGx2REVZYlZyb0xFeUU5RDBQTE5QZFRpeUY0SUdWbFgzTEFBU1B6a1dxZmFZRXItN0k4OXBHTXd5VzdEWWZaekRGc3hsT2RqNUhmdmU5dVViR0EtMEZNV3ozbWdEeGZSNUx3UzBBSzhFVmdDdWNn?oc=5",
+   "published": "2026-05-09T06:41:45Z",
+   "outlet": "Pfizer",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-04T05:50:09Z"
   },
   {
    "id": "c967f7d45c1b6063",
@@ -6901,6 +6912,17 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "a34ed47f6492d8b7",
+   "company": "Roche",
+   "title": "Untitled - Roche",
+   "summary": "Untitled Roche",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSHQtdkt5ZXdUX3BHbklhT3hzSkFsUWRPOEplOGVoM0xoVl9qeWJEOENXRmpxc21oV2RLeVJGUEV1Wk05cDBTX2I0al9BYkZ1Y0lwTjVmNUZpTTYzVjBGYTlqdEg2ZnQyS0RQVzhjVQ?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "1c1f55cad9d104b7",
