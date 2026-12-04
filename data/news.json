@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:45:23Z",
+ "updated": "2026-12-04T22:41:58Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1649,7 +1649,7 @@
    "company": "Roche",
    "title": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years - Roche",
    "summary": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years Roche",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43dFdtWUVyOWM1YmkzMWdtampJSzJwS3RJa1pBdC1hcUlBWmplTVVBd1BPb0dFcUQ5eENuVkNLNzlhWklFa1pfUVFhX2c2Y29VZTRPX1BCQmhWalhOa0JPWWY4MjhFLXlwR2dHckxn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVRHJlQzZiRTJBOTBHdm9wc3ZlZGtiZGw3QWx6RTR0MTlELXRib3dSV2ZBZE1ndDlCTEV2UGVRSXNhMkFsSVdRN1RubDF3WUxEMmtLaHJGY1BSS1dkWktSbExvUldsdw?oc=5",
    "published": "2026-11-23T08:00:00Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
@@ -1689,6 +1689,17 @@
    "first_seen": "2026-11-22T07:57:08Z"
   },
   {
+   "id": "00ebdc63e31dbdee",
+   "company": "Pfizer",
+   "title": "Director, KAT6i (Prifetrastat) Launch Lead, US Breast Cancer - Pfizer",
+   "summary": "Director, KAT6i (Prifetrastat) Launch Lead, US Breast Cancer Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KdkxoLUYzRGlmQ0RjQnpfSEdzR2E4Y2xWWHJzTzU2eUMxRnZseTdvdnVIZFFIVTNiNGlSUzRtSzViQTk4RlBYbmZRXzhBdUhBR2RSUXl1LWozQ1FQ?oc=5",
+   "published": "2026-11-23T03:19:42Z",
+   "outlet": "Pfizer",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T17:44:19Z"
+  },
+  {
    "id": "82cffcffb598ff86",
    "company": "Eli Lilly",
    "title": "Can Inluriyo™ (imlunestrant) be taken with or without food? - Eli Lilly",
@@ -1706,17 +1717,6 @@
    "summary": "Senior Director, Team Lead, CDK4/6 Portfolio, US Breast Cancer Pfizer",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EeFpLbWRveDZ6Z3RUazgwQTFOamo3RDMtQ0xRZ09nY1RIMFpqQURHRlY0dGVqVWtOQVhuMGF6aEMyUHowdnh1RlJTcTV0SnNURUExQ0p2TS11WUox?oc=5",
    "published": "2026-11-22T18:08:50Z",
-   "outlet": "Pfizer",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T17:44:19Z"
-  },
-  {
-   "id": "00ebdc63e31dbdee",
-   "company": "Pfizer",
-   "title": "Director, KAT6i (Prifetrastat) Launch Lead, US Breast Cancer - Pfizer",
-   "summary": "Director, KAT6i (Prifetrastat) Launch Lead, US Breast Cancer Pfizer",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KdkxoLUYzRGlmQ0RjQnpfSEdzR2E4Y2xWWHJzTzU2eUMxRnZseTdvdnVIZFFIVTNiNGlSUzRtSzViQTk4RlBYbmZRXzhBdUhBR2RSUXl1LWozQ1FQ?oc=5",
-   "published": "2026-11-22T07:30:03Z",
    "outlet": "Pfizer",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T17:44:19Z"
@@ -5691,6 +5691,17 @@
    "outlet": "Medscape",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T02:52:09Z"
+  },
+  {
+   "id": "c1e9a037ebd0ae5e",
+   "company": "AstraZeneca",
+   "title": "Enhertu recommended for approval in the EU by CHMP for patients with previously treated HER2-positive metastatic solid tumours - AstraZeneca",
+   "summary": "Enhertu recommended for approval in the EU by CHMP for patients with previously treated HER2-positive metastatic solid tumours AstraZeneca",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjNYQ24xTkxMaTZJS3V1aUVFcmZJcWd5V1B4ODF3U3poUEVjWUVYbVhaRzJEWkFXWWFBZ0g2NjBWeXF1bTRLbXg2YnV1NFl6SUtIcXlKOU51a2llbVBpaWM4UGhNa1hZcWp4bjhNMDh1eWE5dzNEY1ZZOUxvaXh2WmRfR1RzLU51UlBJUmo2TW9wcEdBXzZHTlJOTjdwS09vUHI3WEJaUXdPemx6Q0tKQ0d1aHc?oc=5",
+   "published": "2026-05-22T07:00:00Z",
+   "outlet": "AstraZeneca",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-04T22:41:58Z"
   },
   {
    "id": "40d62f8a17dce7ed",
