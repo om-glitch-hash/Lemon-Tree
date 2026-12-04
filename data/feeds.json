@@ -73,11 +73,11 @@
   "checked": "2026-12-03T17:44:19Z"
  },
  "Arvinas": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aarvinas.com+%28%22vepdegestrant%22+OR+%22Veppanu%22+OR+%22VERITAC%22+OR+%22TACTIVE%22+OR+%22breast%22+OR+%22estrogen+receptor%22+OR+%22ER%2B%22+OR+%22Rigel%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:) (own feed blocked)",
-  "filter": false,
+  "feed": "https://ir.arvinas.com/rss/news-releases.xml",
+  "method": "newsroom rss (configured)",
+  "filter": true,
   "sig": "[\"https://ir.arvinas.com/\", \"https://ir.arvinas.com/rss/news-releases.xml\", null, null, [\"vepdegestrant\", \"Veppanu\", \"VERITAC\", \"TACTIVE\", \"breast\", \"estrogen receptor\", \"ER+\", \"Rigel\"]]",
-  "checked": "2026-11-29T13:50:14Z"
+  "checked": "2026-12-04T13:00:06Z"
  },
  "BeOne Medicines (ex-BeiGene)": {
   "feed": "https://beonemedicines.com/newsroom/",
