@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:41:58Z",
+ "updated": "2026-12-04T23:41:06Z",
  "sources": [
   {
    "company": "Celcuity",
@@ -8,9 +8,9 @@
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "ok": true,
    "items": 60,
-   "latest": "2026-12-01T22:29:42Z",
+   "latest": "2026-12-03T18:08:45Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Eli Lilly",
@@ -21,7 +21,7 @@
    "items": 21,
    "latest": "2026-11-24T02:06:57Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Roche",
@@ -32,7 +32,7 @@
    "items": 19,
    "latest": "2026-11-23T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Genentech (Roche US)",
@@ -43,7 +43,7 @@
    "items": 6,
    "latest": "2026-11-23T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Olema Oncology",
@@ -54,7 +54,7 @@
    "items": 17,
    "latest": "2026-11-23T22:15:15Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -65,7 +65,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "AstraZeneca",
@@ -73,10 +73,10 @@
    "feed": "https://news.google.com/rss/search?q=site%3Aastrazeneca.com+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
    "method": "newsroom via Google News (site:)",
    "ok": true,
-   "items": 22,
-   "latest": "2026-10-15T23:51:32Z",
+   "items": 21,
+   "latest": "2026-10-26T22:51:12Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Pfizer",
@@ -87,7 +87,7 @@
    "items": 15,
    "latest": "2026-12-02T11:45:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Rigel Pharmaceuticals (Veppanu commercial rights)",
@@ -98,7 +98,7 @@
    "items": 2,
    "latest": "2026-11-24T13:05:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Arvinas",
@@ -109,7 +109,7 @@
    "items": 21,
    "latest": "2026-12-03T12:00:41Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
@@ -120,7 +120,7 @@
    "items": 1,
    "latest": "2026-08-12T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Sermonix Pharmaceuticals",
@@ -131,7 +131,7 @@
    "items": 2,
    "latest": "2026-01-09T19:12:42Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Relay Therapeutics",
@@ -142,7 +142,7 @@
    "items": 16,
    "latest": "2026-11-02T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Junshi Biosciences (TopAlliance)",
@@ -153,7 +153,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Novartis",
@@ -164,7 +164,7 @@
    "items": 1,
    "latest": "2026-11-18T06:06:02Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Avenzo Therapeutics",
@@ -172,10 +172,10 @@
    "feed": "https://news.google.com/rss/search?q=site%3Aavenzotx.com&hl=en-US&gl=US&ceid=US:en",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "latest": "2026-11-25T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Carrick Therapeutics",
@@ -186,7 +186,7 @@
    "items": 1,
    "latest": "2025-12-10T18:30:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "Totus Medicines",
@@ -197,7 +197,7 @@
    "items": 6,
    "latest": "2026-05-06T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "GenSci (Changchun GeneScience)",
@@ -208,7 +208,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   },
   {
    "company": "BeOne Medicines (ex-BeiGene)",
@@ -219,7 +219,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-04T22:41:58Z"
+   "checked": "2026-12-04T23:41:06Z"
   }
  ],
  "trials": {
