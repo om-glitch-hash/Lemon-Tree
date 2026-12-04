@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:36:00Z",
+ "updated": "2026-12-04T16:38:54Z",
  "sources": [
   {
    "company": "Celcuity",
@@ -10,7 +10,7 @@
    "items": 60,
    "latest": "2026-12-03T18:08:45Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Eli Lilly",
@@ -18,10 +18,10 @@
    "feed": "https://news.google.com/rss/search?q=site%3Alilly.com+%28%22imlunestrant%22+OR+%22Inluriyo%22+OR+%22tersolisib%22+OR+%22LY4064809%22+OR+%22STX-478%22+OR+%22Scorpion%22+OR+%22EMBER%22+OR+%22PI3K%22+OR+%22SERD%22+OR+%22HR%2B%22+OR+%22HR-positive%22+OR+%22ER%2B%22%29&hl=en-US&gl=US&ceid=US:en",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "ok": true,
-   "items": 21,
-   "latest": "2026-11-24T02:06:57Z",
+   "items": 18,
+   "latest": "2026-12-04T13:59:59Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Roche",
@@ -29,10 +29,10 @@
    "feed": "https://news.google.com/rss/search?q=site%3Aroche.com+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
    "method": "newsroom via Google News (site:)",
    "ok": true,
-   "items": 17,
+   "items": 19,
    "latest": "2026-11-23T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Genentech (Roche US)",
@@ -43,7 +43,7 @@
    "items": 6,
    "latest": "2026-11-23T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Olema Oncology",
@@ -51,10 +51,10 @@
    "feed": "https://news.google.com/rss/search?q=site%3Aolema.com&hl=en-US&gl=US&ceid=US:en",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "ok": true,
-   "items": 16,
-   "latest": "2026-11-12T14:00:23Z",
+   "items": 17,
+   "latest": "2026-11-23T22:15:15Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -65,7 +65,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "AstraZeneca",
@@ -76,7 +76,7 @@
    "items": 21,
    "latest": "2026-10-26T22:51:12Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Pfizer",
@@ -84,10 +84,10 @@
    "feed": "https://news.google.com/rss/search?q=site%3Apfizer.com+%28%22vepdegestrant%22+OR+%22Veppanu%22+OR+%22atirmociclib%22+OR+%22tegtociclib%22+OR+%22prifetrastat%22+OR+%22PF-07220060%22+OR+%22PF-07104091%22+OR+%22PF-07248144%22+OR+%22CDK4%22+OR+%22CDK2%22+OR+%22KAT6%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
    "method": "newsroom via Google News (site:)",
    "ok": true,
-   "items": 16,
+   "items": 17,
    "latest": "2026-12-02T11:45:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Rigel Pharmaceuticals (Veppanu commercial rights)",
@@ -98,7 +98,7 @@
    "items": 2,
    "latest": "2026-11-24T13:05:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Arvinas",
@@ -109,7 +109,7 @@
    "items": 22,
    "latest": "2026-12-03T12:00:41Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
@@ -120,7 +120,7 @@
    "items": 1,
    "latest": "2026-08-12T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Sermonix Pharmaceuticals",
@@ -131,7 +131,7 @@
    "items": 2,
    "latest": "2026-01-09T19:12:42Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Relay Therapeutics",
@@ -142,7 +142,7 @@
    "items": 14,
    "latest": "2026-11-02T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Junshi Biosciences (TopAlliance)",
@@ -153,7 +153,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Novartis",
@@ -164,7 +164,7 @@
    "items": 1,
    "latest": "2026-11-18T06:06:02Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Avenzo Therapeutics",
@@ -172,10 +172,10 @@
    "feed": "https://news.google.com/rss/search?q=site%3Aavenzotx.com&hl=en-US&gl=US&ceid=US:en",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "latest": "2026-11-25T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Carrick Therapeutics",
@@ -186,7 +186,7 @@
    "items": 1,
    "latest": "2025-12-10T18:30:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "Totus Medicines",
@@ -197,7 +197,7 @@
    "items": 6,
    "latest": "2026-05-06T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "GenSci (Changchun GeneScience)",
@@ -208,7 +208,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   },
   {
    "company": "BeOne Medicines (ex-BeiGene)",
@@ -219,7 +219,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-04T15:36:00Z"
+   "checked": "2026-12-04T16:38:54Z"
   }
  ],
  "trials": {
