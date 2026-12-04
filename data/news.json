@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:55:55Z",
+ "updated": "2026-12-04T20:52:03Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3508,8 +3508,8 @@
    "company": "Pfizer",
    "title": "METASTATIC BREAST CANCER - Pfizer",
    "summary": "METASTATIC BREAST CANCER Pfizer",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeTZzX1FPSFp3d2ZBdmtFdUZjdGV2Y185Ti1ocDhqSjZ5OHRxQXJoemlIUzZkQ0g3MFA0VWVOZHQ0UGNxNVh2NlJNcjRwWHRRN0FESndzUWRKWmNJVkp2dkFYTXRQZmJRTTY1RldqN2FUN0J6U191WEtsX05ZVlYzZGM5T0hFTFlSdVdUWm01dkJ2S3FhVDVwcmZDaTE4dGkzY0t0WnJvcGdIUjRpNHFScC1ZZFpnSG9lbm5razBnSzhIOEw5VHRr?oc=5",
-   "published": "2026-09-26T08:03:12Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmxxQUVhM1VacEU4X01UejFYeXMxM2hKaXQ3SkZwbEJnSVJpWng1MTBKc0FrZ1k5bGdaem8xTVcyOG9FLUFtQWhxQm1OblM3dWpGLXR5RUVra1ZUcE9KMk1QaVNWOVJPU2Vyb2poSkdCMDJKRjRfcnNZMG42ZlJxQjFuTEMwSGg1NHFYeVpmaVNQdlV6U2oyNDRFT041THRfWEpMY2RTY3VsYXZIaHdpc2pJZE1oRE5aUExjcG5Td3p4Sll4NjhXdHB3?oc=5",
+   "published": "2026-09-26T09:18:11Z",
    "outlet": "Pfizer",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T17:44:19Z"
@@ -5440,17 +5440,6 @@
    "first_seen": "2026-12-03T19:30:55Z"
   },
   {
-   "id": "a34ed47f6492d8b7",
-   "company": "Roche",
-   "title": "Untitled - Roche",
-   "summary": "Untitled Roche",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkdlT1A1MUk1dWFmVnVhN1pwZWVvMlNlOS02M3dDUG9mcXB4aVh6b2dBWndEc0RFc2FXemlLY0M0OVI5c3ZmNDlYemk4RGdKQWtWeVJjeW4wazVYaDhyUDVBcmFwMEFDTjZYeW56eHRWZXhUdG1RNU9qaVNEemhlRUQzRUwxU1FQMHNzUldURkVIQllZODZMZkdLWQ?oc=5",
-   "published": "2026-06-02T07:00:00Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "28b40bea80e503ec",
    "company": "Genentech (Roche US)",
    "title": "FDA Accepts New Drug Application for Genentech’s Giredestrant in ER-Positive Early-Stage Breast Cancer, the First and Only Oral SERD With Positive Phase III Results in the Curative Setting",
@@ -5983,7 +5972,7 @@
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates - Relay Therapeutics",
    "summary": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates Relay Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaS1KMHZCVllabDFqcWtmeElyZTJPV0NvX1BSeXlCVnB5Y19kZmdfZVdoN2djYjBfb0hOeTlicHNRN2NRbU43cmUyQzNzSGJfVm96c3BObXFfa0FwYjNnYlkxQWhNWnhneHRMUHgxUjRqdmRycG9EZUEzWmZEMlVCMlJrUnlad0VsRzlGYzE1UzNZTDM5Mzc4cEt1MGNpbkFWT19pSVpOMWJDWjljVkhxYzlfREhfQmFFQkV2cGdHWQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YN0hmYVR3MWtoaFNTVjM1Y2RQam9SbEVmbi1NRzlDcXNCaTNnQU16LXdOdXpEdEhRbjRYWDlPc21CWmlZMzhDUGNIYWp1UQ?oc=5",
    "published": "2026-05-05T07:00:00Z",
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
@@ -7000,6 +6989,17 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "a34ed47f6492d8b7",
+   "company": "Roche",
+   "title": "Untitled - Roche",
+   "summary": "Untitled Roche",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSHQtdkt5ZXdUX3BHbklhT3hzSkFsUWRPOEplOGVoM0xoVl9qeWJEOENXRmpxc21oV2RLeVJGUEV1Wk05cDBTX2I0al9BYkZ1Y0lwTjVmNUZpTTYzVjBGYTlqdEg2ZnQyS0RQVzhjVQ?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "1c1f55cad9d104b7",
