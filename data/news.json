@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:34:16Z",
+ "updated": "2026-12-05T16:28:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5284,6 +5284,17 @@
    "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-04T01:35:49Z"
+  },
+  {
+   "id": "724f7e50cccb918a",
+   "company": "Celcuity",
+   "title": "Celcuity Inc. Announces Public Offering of Convertible Senior Notes Due 2032 - Yahoo Finance",
+   "summary": "Celcuity Inc. Announces Public Offering of Convertible Senior Notes Due 2032 Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeFV6N2k0NFBvdjBBbElxVXFYbXhISDN0VGNmZ3N4M2tPSjM0YnlsM3FVbk10VDhjZUZlcnRLNlpoUHA0ZkFTMnkyQ3k3ZGxuU0c0cTg1OVlEUmlISTJDWU1Zem83eU83VnhtSVpSUERpNjRpSnQ3U2dORkg2OVhPaVNyUzZ5Wnh2VTRSSWw1c2tiN0J3RUFkeTR4U2tQM1Y2blFCZEFB?oc=5",
+   "published": "2026-06-03T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-05T16:28:27Z"
   },
   {
    "id": "48636b0536817bec",
