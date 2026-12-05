@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:53:01Z",
+ "updated": "2026-12-05T23:38:54Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "f4bbaa52e4636dd6",
+   "company": "Celcuity",
+   "title": "Form 4 Celcuity LLC: Richard E. Buller (Director) For: 1 December - Investing.com India",
+   "summary": "Form 4 Celcuity LLC: Richard E. Buller (Director) For: 1 December Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMlF0S1JpVU9kRWdEOThfeGZJeWJaWk16MkRhQ1EtVzRidlctMjZzV0toSGM5THN1NzliaUpSb0pLMXMycXBnODJ6cVNUN0s4ZEdRN25rZnVnNnlmYjZUV0NRcHVXNktpYkl2dndDZWI5eGNiTlhKRTgtVmdtZFVqcld0NGZES3dYTlVaNHhoUnA3eXJEd0hJUkp5dWJCV3NLX2lnRi1GQXBPSmRPUzBOalROd0E0QXY0Z0hBZ01B?oc=5",
+   "published": "2026-12-05T22:52:30Z",
+   "outlet": "Investing.com India",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-05T23:38:54Z"
+  },
   {
    "id": "288e864b1a29689f",
    "company": "Celcuity",
@@ -7220,6 +7231,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "9712136680ea49b2",
+   "company": "Pfizer",
+   "title": "PFE 2025 Pipeline Catalysts - Pfizer",
+   "summary": "PFE 2025 Pipeline Catalysts Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yS09YT3NpeW1scEpSNHJrcnFsaURRWHpPbFJVdXQzdFdSczNnZ2ZUdnRvaWhoQmV4QktLZktWcVJNRDVGcVVuWjN4anZoNUxwN0NPdHZVR043RW9jZEZfclFBbWRWb29KNjlOYm5wZjJzcTloREp4Z3ZuNGM3Zlk?oc=5",
+   "published": "2025-12-19T14:02:41Z",
+   "outlet": "Pfizer",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-05T23:38:54Z"
   },
   {
    "id": "7ec362cd205af82f",
