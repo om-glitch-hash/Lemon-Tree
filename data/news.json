@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:41:06Z",
+ "updated": "2026-12-05T00:46:45Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2811,17 +2811,6 @@
    "first_seen": "2026-11-20T00:21:15Z"
   },
   {
-   "id": "e88bed69a84b169a",
-   "company": "Celcuity",
-   "title": "Celcuity To Participate in Upcoming Investor Conferences - Yahoo Finance",
-   "summary": "Celcuity To Participate in Upcoming Investor Conferences Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0NDWGpSUUJsTWpwNTltVTl6V3RoY2E4TGNWVHZ5bE43bXhOMkNnbVFFaEJ0VDU2V0pSYS1ZQ3ZGcS1BVTRUY215SW5lak5vQk0wT25WUDBfRmVnbVFtNm5XTktkUFZjQnJGNFlhRkhvLU81QXBXQWdpeWs0OG9rc05BazZ5bWwySnVXRGw1RkJJbFNhMk1JNGc4MFdHSUdmZk5qeTFUcHF2Q1NNZ2pxUQ?oc=5",
-   "published": "2026-11-03T08:00:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed) (own feed blocked)",
-   "first_seen": "2026-12-03T19:30:55Z"
-  },
-  {
    "id": "931da9aa88554a32",
    "company": "Pfizer",
    "title": "Pfizer Pipeline - Pfizer",
@@ -4096,6 +4085,17 @@
    "outlet": "Avenzo Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-30T09:55:06Z"
+  },
+  {
+   "id": "e88bed69a84b169a",
+   "company": "Celcuity",
+   "title": "Celcuity To Participate in Upcoming Investor Conferences - Yahoo Finance",
+   "summary": "Celcuity To Participate in Upcoming Investor Conferences Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOczQ5cUZsU3pyZ21lRHIwbjJTWnM1OWVCem8yemxRVVRKNjRSX3h5dVR2bmhRVmhqaFdvYnByQ1BmRWJiTlBqUDM4SWo4UHFaWVNkeFhQV081cW0wY2xKYzlEMkxHVUpMN3BVOEJmcFQySUFaMHM5czZFTmVrQzBBWXhVbHhWNmJqNFhjNjRtTlg1YWE4bkstNkVPWWdEWUNHelgybDJMVERQeHhYWV9Lbg?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-03T19:30:55Z"
   },
   {
    "id": "3fca05adbdfebdb4",
