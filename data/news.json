@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:24:08Z",
+ "updated": "2026-12-05T18:15:41Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "8ed55625a4c2755a",
+   "company": "Roche",
+   "title": "HR+ and ER+ Breast Cancer Infographic - Roche",
+   "summary": "HR+ and ER+ Breast Cancer Infographic Roche",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnNWWlFQT20tZmVuZFJ5bU4zTFNHbHZUM2FSdVB4Qm9laW1JQTRlYUtoWkhzal9aOHBJSU5JTWVLY2pWQk9yZG9CS3RpaU1KX3I4WHJQcUw0QXRySjhnWVBLTVJBREpEZXpWZlJLc1hpR1g5Uld2cHlBNUVmQ2xPeGRZWXh1UTJubEZiMEllRQ?oc=5",
+   "published": "2026-12-05T16:42:40Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-05T18:15:41Z"
+  },
   {
    "id": "56f6747ff84b248b",
    "company": "Eli Lilly",
