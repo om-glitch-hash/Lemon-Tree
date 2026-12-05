@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:05:31Z",
+ "updated": "2026-12-05T22:53:01Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "288e864b1a29689f",
+   "company": "Celcuity",
+   "title": "Form 4 Celcuity LLC: Richard E. Buller (Director) For: 1 December - Investing.com Canada",
+   "summary": "Form 4 Celcuity LLC: Richard E. Buller (Director) For: 1 December Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVoxeXJES213YWdPWXZyZVFtZnFjWUk5OEVwekNzOVpjQ1NzU2xBX1hPZG9DZGxpNDBmVmptM215VlV0OGxaamhXQnJCY0cwQklLLWNSa25YX21wek1seTU4endjM3c0VTB5TGxzZVhhZUZzQlJENG1BTzFJS1BJclFjcTVvbkpxVGdsZFhiX3FVU3ZBaEJETmtraDJjRk1XYThGN2JISERXOC0zUmJPSy1ObHFDTzRHUDVZN0l3?oc=5",
+   "published": "2026-12-05T22:48:19Z",
+   "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-05T22:53:01Z"
+  },
   {
    "id": "8ed55625a4c2755a",
    "company": "Roche",
