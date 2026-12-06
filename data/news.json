@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:58:00Z",
+ "updated": "2026-12-06T16:49:41Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -818,17 +818,6 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-30T09:55:06Z"
-  },
-  {
-   "id": "ba6827acf1b51cd4",
-   "company": "Pfizer",
-   "title": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org",
-   "summary": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More Breast Cancer.org",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5",
-   "published": "2026-11-30T08:00:00Z",
-   "outlet": "Breast Cancer.org",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "0a6cb80d141e8298",
@@ -6437,6 +6426,17 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0Z5amF4ZXFUT1lxaE1MblphTXNVbkhZQkFSMzFMdTFrclpFQVdRS25uWGhIeFVfSTROb0pFUlVmOEdMVWpwb3BLNUpQdFgzZTJfcFNDLVJxZFhlc1hRSFRYM2pqMEVzbUlFOGxZUVpINXhoTG12SUxfbTBxTEhfTEpPbUpVaUl1ZXNTOURicVZOa2xhRjJVMjg5UWk2WVVBUlpOVnNMMFZPNG8?oc=5",
    "published": "2026-05-12T07:00:00Z",
    "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "ba6827acf1b51cd4",
+   "company": "Pfizer",
+   "title": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org",
+   "summary": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More Breast Cancer.org",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5",
+   "published": "2026-05-11T19:13:19Z",
+   "outlet": "Breast Cancer.org",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
   },
