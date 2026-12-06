@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:07:50Z",
+ "updated": "2026-12-06T15:58:00Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -941,17 +941,6 @@
    "first_seen": "2026-11-23T23:16:56Z"
   },
   {
-   "id": "6a834fdedea4719c",
-   "company": "Avenzo Therapeutics",
-   "title": "News - Avenzo Therapeutics",
-   "summary": "News Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
-   "published": "2026-11-25T08:00:00Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T17:26:27Z"
-  },
-  {
    "id": "c40bcd9bb2cae134",
    "company": "Roche",
    "title": "Roche's daily breast cancer pill wins FDA approval, prevents recurrence - FlipItMoney",
@@ -1533,6 +1522,17 @@
    "outlet": "Quartz",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T19:25:06Z"
+  },
+  {
+   "id": "6a834fdedea4719c",
+   "company": "Avenzo Therapeutics",
+   "title": "News - Avenzo Therapeutics",
+   "summary": "News Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
+   "published": "2026-11-23T18:13:53Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T17:26:27Z"
   },
   {
    "id": "ed812bf08f48c7e8",
