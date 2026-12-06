@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:05:53Z",
+ "updated": "2026-12-06T13:07:52Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -787,6 +787,17 @@
    "first_seen": "2026-12-04T06:57:34Z"
   },
   {
+   "id": "204d82237641c673",
+   "company": "Roche",
+   "title": "Roche: Wilserdly Approval Strengthens The Blockbuster Flywheel (OTCMKTS:RHHBY) - Seeking Alpha",
+   "summary": "Roche: Wilserdly Approval Strengthens The Blockbuster Flywheel (OTCMKTS:RHHBY) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOEhqQWpxS0E3cE9fMWpVQXNXT1BrODhMc3FCbDlXVDh2RDZkSXdLZDFLU0RRWmNMZUoxN1U2ZGptZ3hiQURwODd6eTVOaWVOZlU4V0oydDctcmNvRkRWSzladXZ3RlhpZWVzYzZDejNnYWxZM2xCVmdhNXJGUld5U0xJQWdBRFVkVnN3QndWWE41MGRUeXFYclBxQ0lTZ2k0eG1XYXJ0QQ?oc=5",
+   "published": "2026-11-30T13:30:57Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "3d4f62647e156402",
    "company": "Celcuity",
    "title": "Celcuity Announces Multiple Presentations at the 2026 San Antonio Breast Cancer Symposium - Yahoo Finance",
@@ -807,6 +818,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-30T09:55:06Z"
+  },
+  {
+   "id": "ba6827acf1b51cd4",
+   "company": "Pfizer",
+   "title": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org",
+   "summary": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More Breast Cancer.org",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "outlet": "Breast Cancer.org",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "0a6cb80d141e8298",
@@ -919,6 +941,17 @@
    "first_seen": "2026-11-23T23:16:56Z"
   },
   {
+   "id": "6a834fdedea4719c",
+   "company": "Avenzo Therapeutics",
+   "title": "News - Avenzo Therapeutics",
+   "summary": "News Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T17:26:27Z"
+  },
+  {
    "id": "c40bcd9bb2cae134",
    "company": "Roche",
    "title": "Roche's daily breast cancer pill wins FDA approval, prevents recurrence - FlipItMoney",
@@ -952,17 +985,6 @@
    "first_seen": "2026-11-25T00:23:38Z"
   },
   {
-   "id": "64ed01a45327951f",
-   "company": "Roche",
-   "title": "Roche expects approved cancer pill to become its best-selling drug - Reuters",
-   "summary": "Roche expects approved cancer pill to become its best-selling drug Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0ZIVTBMSV9JZVhObUNuZ09CNXMwd0lHb083NUNCRmNzdWtDcTRTUVlsZjhLbUZPMm1KR0FQN0VoRW1MQUtWcUxEWllKeWU1TDdaNmlsdk95UE9oUGxOdEU0TXFpSmdXWGxuRHhOSVNidzVJbnNkNFRzTzBBblRqdkh0WU5Ra1kxa3dQRUdjMlZxWU1mVloyZnUyQ1FQLWlyNDZCeThPUk1oTER2dEtfd3RjYmhvRVk?oc=5",
-   "published": "2026-11-24T19:17:27Z",
-   "outlet": "Reuters",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T22:31:52Z"
-  },
-  {
    "id": "280ec438b6f2b09a",
    "company": "Roche",
    "title": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of market - FirstWord Pharma",
@@ -985,17 +1007,6 @@
    "first_seen": "2026-11-24T19:28:47Z"
   },
   {
-   "id": "a384b5fc7f8566f1",
-   "company": "Roche",
-   "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer - BioPharma Dive",
-   "summary": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer BioPharma Dive",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWF5QzBWSTlEbjduV3ctTFFpMHUwcWI5Nzl2bWFtbkFrYTctdUxYeUV3VTlyWGFfTDFxUUd3SnBxV3VRQlRSUGZwNlRJRXNPQUhGOGtKM2ZUXzE4aUJNdkZDVEQweTQ5MVItSFVmNmpEbzdoZWF5QTQwU0JwRlJKUXlFTVZJd2hadlZzUXI1MnBIQ05XQWUzMVo2ajRDZw?oc=5",
-   "published": "2026-11-24T17:30:42Z",
-   "outlet": "BioPharma Dive",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T18:22:02Z"
-  },
-  {
    "id": "9c3461a1540192c5",
    "company": "Roche",
    "title": "FDA nod expands Genentech’s Wilserdly to early breast cancer - BioWorld News",
@@ -1005,17 +1016,6 @@
    "outlet": "BioWorld News",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T03:54:10Z"
-  },
-  {
-   "id": "664f6bbba54402ed",
-   "company": "Roche",
-   "title": "FDA Grants Approval to RHHBY's Wilserdly for Early-Stage Breast Cancer - Yahoo Finance",
-   "summary": "FDA Grants Approval to RHHBY's Wilserdly for Early-Stage Breast Cancer Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0VjOVNKdWIxeUdBb0UxaTlBUDlmQnhXTTFxVVl5LU41Ty1FVlhBRHNkQndNRkhad1oyMDJCR1JWX1BXQ3BVQjlXa05xWHlaQUhYcFIyZUUzM2g1UVJiVk0yRmNpXzRzMTBTSEdmVFh3ZEZNSXp2NS0tZW0wZi03Uk9QMldQYmVLVEIxWXE5aWJRZTBxMDFZaEw0ckxtZw?oc=5",
-   "published": "2026-11-24T15:15:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-26T13:25:07Z"
   },
   {
    "id": "727311e6133e3b6c",
@@ -1029,17 +1029,6 @@
    "first_seen": "2026-11-24T16:24:38Z"
   },
   {
-   "id": "3a861acecfcda679",
-   "company": "Roche",
-   "title": "Roche’s Genentech notches 2nd breast cancer approval for oral SERD in a week - BioSpace",
-   "summary": "Roche’s Genentech notches 2nd breast cancer approval for oral SERD in a week BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZDBzalNaNTlPZTk2Qk5URDRtdEhmTDRRWDJSdktlVml4ZXpxNmpybU5OY1JYVTIwY25GdUowR2tJTjdyZGJZVGJaVE5DSDA5N0lnY0d0YXJLOENLVDhucF83S0s5SGpmdjh0NTJaWXdoNDZJOHVyNC1sdzBGLUJvZXJhemw3cEdxT0NxWnQ1aHkzUlNUakJvLS1LcUNxbU90dW96VWdQMA?oc=5",
-   "published": "2026-11-24T14:50:21Z",
-   "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T15:08:30Z"
-  },
-  {
    "id": "37a0c67a649b5be1",
    "company": "Roche",
    "title": "Roche two for two with breast cancer approval for Wilserdly - pharmaphorum",
@@ -1047,17 +1036,6 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUM3SlR5alQ1T0xqVTgtYVY5Sk5KcERnVVl3cmFsYTVUNnRKcE51dF9MWXJ5RzlkSEEtRFRNRFNYdTRRQzRNejBZUUlXUTBDQUt6V2xsaGlOWlptWjc1X1FvenlOTlFDbHcxVjFiZ0FxYmlPUXpqNEpObndHNWlmbWh3?oc=5",
    "published": "2026-11-24T14:14:13Z",
    "outlet": "pharmaphorum",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T15:08:30Z"
-  },
-  {
-   "id": "0339d8df4e9c1a5a",
-   "company": "Roche",
-   "title": "Roche's Oral Breast Cancer Drug Wilserdly Wins Dual FDA Approvals; CEO Sees It Vying for Best-Selling Drug in History - BigGo Finance",
-   "summary": "Roche's Oral Breast Cancer Drug Wilserdly Wins Dual FDA Approvals; CEO Sees It Vying for Best-Selling Drug in History BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVGRGN09GLXVMYVpicWtpSDlJU1dwTTZibkVoU19YVTlHUngwaUdXYjM4UGM0SHJOcVd2SjQzc0k1RU1rLWtVV19kVFJQMXVYZ09hQ2FhSENXTG82Vl9kanBTWjFkRjdGQmtieVRCel9WQmNmRWc?oc=5",
-   "published": "2026-11-24T13:55:00Z",
-   "outlet": "BigGo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T15:08:30Z"
   },
@@ -1216,15 +1194,81 @@
    "first_seen": "2026-11-24T16:24:38Z"
   },
   {
+   "id": "64ed01a45327951f",
+   "company": "Roche",
+   "title": "Roche expects approved cancer pill to become its best-selling drug - Reuters",
+   "summary": "Roche expects approved cancer pill to become its best-selling drug Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0ZIVTBMSV9JZVhObUNuZ09CNXMwd0lHb083NUNCRmNzdWtDcTRTUVlsZjhLbUZPMm1KR0FQN0VoRW1MQUtWcUxEWllKeWU1TDdaNmlsdk95UE9oUGxOdEU0TXFpSmdXWGxuRHhOSVNidzVJbnNkNFRzTzBBblRqdkh0WU5Ra1kxa3dQRUdjMlZxWU1mVloyZnUyQ1FQLWlyNDZCeThPUk1oTER2dEtfd3RjYmhvRVk?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T22:31:52Z"
+  },
+  {
+   "id": "a384b5fc7f8566f1",
+   "company": "Roche",
+   "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer - BioPharma Dive",
+   "summary": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWF5QzBWSTlEbjduV3ctTFFpMHUwcWI5Nzl2bWFtbkFrYTctdUxYeUV3VTlyWGFfTDFxUUd3SnBxV3VRQlRSUGZwNlRJRXNPQUhGOGtKM2ZUXzE4aUJNdkZDVEQweTQ5MVItSFVmNmpEbzdoZWF5QTQwU0JwRlJKUXlFTVZJd2hadlZzUXI1MnBIQ05XQWUzMVo2ajRDZw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T18:22:02Z"
+  },
+  {
+   "id": "664f6bbba54402ed",
+   "company": "Roche",
+   "title": "FDA Grants Approval to RHHBY's Wilserdly for Early-Stage Breast Cancer - Yahoo Finance",
+   "summary": "FDA Grants Approval to RHHBY's Wilserdly for Early-Stage Breast Cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0VjOVNKdWIxeUdBb0UxaTlBUDlmQnhXTTFxVVl5LU41Ty1FVlhBRHNkQndNRkhad1oyMDJCR1JWX1BXQ3BVQjlXa05xWHlaQUhYcFIyZUUzM2g1UVJiVk0yRmNpXzRzMTBTSEdmVFh3ZEZNSXp2NS0tZW0wZi03Uk9QMldQYmVLVEIxWXE5aWJRZTBxMDFZaEw0ckxtZw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-26T13:25:07Z"
+  },
+  {
+   "id": "3a861acecfcda679",
+   "company": "Roche",
+   "title": "Roche’s Genentech notches 2nd breast cancer approval for oral SERD in a week - BioSpace",
+   "summary": "Roche’s Genentech notches 2nd breast cancer approval for oral SERD in a week BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZDBzalNaNTlPZTk2Qk5URDRtdEhmTDRRWDJSdktlVml4ZXpxNmpybU5OY1JYVTIwY25GdUowR2tJTjdyZGJZVGJaVE5DSDA5N0lnY0d0YXJLOENLVDhucF83S0s5SGpmdjh0NTJaWXdoNDZJOHVyNC1sdzBGLUJvZXJhemw3cEdxT0NxWnQ1aHkzUlNUakJvLS1LcUNxbU90dW96VWdQMA?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T15:08:30Z"
+  },
+  {
+   "id": "0339d8df4e9c1a5a",
+   "company": "Roche",
+   "title": "Roche's Oral Breast Cancer Drug Wilserdly Wins Dual FDA Approvals; CEO Sees It Vying for Best-Selling Drug in History - BigGo Finance",
+   "summary": "Roche's Oral Breast Cancer Drug Wilserdly Wins Dual FDA Approvals; CEO Sees It Vying for Best-Selling Drug in History BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVGRGN09GLXVMYVpicWtpSDlJU1dwTTZibkVoU19YVTlHUngwaUdXYjM4UGM0SHJOcVd2SjQzc0k1RU1rLWtVV19kVFJQMXVYZ09hQ2FhSENXTG82Vl9kanBTWjFkRjdGQmtieVRCel9WQmNmRWc?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T15:08:30Z"
+  },
+  {
    "id": "87ea8ddedee680e1",
    "company": "Roche",
    "title": "Roche says breast cancer pill could be best-selling drug ever - Financial Times",
    "summary": "Roche says breast cancer pill could be best-selling drug ever Financial Times",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkIyVGlIVVMxNEhjeUlNT3pVYWJoZllOaDBYdXFwT3NrZkFDREpoSnUxQnAyVVVWRjhuT2hCUVRucEhaMV9mdHVnN1BkRlhDY0YwTko1UlI3OUdRb05aejhvX2NkeElPd3JlZzI1Qk8wN2RVYkdWWDVhVkR6eWVDV1JyN1Q?oc=5",
-   "published": "2026-11-24T09:51:03Z",
+   "published": "2026-11-24T08:00:00Z",
    "outlet": "Financial Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T19:28:47Z"
+  },
+  {
+   "id": "57891d1238229eae",
+   "company": "Pfizer",
+   "title": "Can Pfizer's Expanding Oncology Portfolio Fuel Long-Term Growth? - TradingView",
+   "summary": "Can Pfizer's Expanding Oncology Portfolio Fuel Long-Term Growth? TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZWlKNkhFUDFySGtobzh4bFJicTlyQlVwczJGbUl1S1ROSkV6bHhFM0tBOUJhQVpianlLZ0lEdXNNZUg2SmZqa2tITGZXUVI0RFVOcWxCZ3ozbE1FNUVwWFpsM01rM091d3hRTHVXNTZoUXpTZG5tN1R5c0hJV2ozeHVVTHhOT29zd0RiQWViWHRxNnV5T1ZqVGJfZEc3OEdlZ0lUNWxCRFBTeWlLRlBzUzhtMDNORjJRRHAw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "7c73cae6a6a87e6a",
@@ -1491,39 +1535,6 @@
    "first_seen": "2026-11-23T19:25:06Z"
   },
   {
-   "id": "5c456b99c975a1e5",
-   "company": "Roche",
-   "title": "US FDA approves Roche's breast cancer pill for early-stage patients - Reuters",
-   "summary": "US FDA approves Roche's breast cancer pill for early-stage patients Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM09SZWl3cUxkSzVnd2xIWTJQS2w2aG9ka2I0bzNhcEVsNEtyYi1IMUJUd1lYSTRTcHc4b0J0ZmlnUEVZUWJibVYzaDIwMjFXQWNBbDU1OFRnUWZwSXJyNGt0UGNaLVhnVTd3S2kzRG5kQmQweDhVR3pZVC10ekhkQ0NhQVR1Vm95VHUwYzZpRWJMX0lqNUJxQXpjVHBaWVlwSHpuVFdiNmVaVVk0dnNkMHBCR0paMmQwTGtqV25xYWdJeklRcXA3a2NHZ2k4Zw?oc=5",
-   "published": "2026-11-23T18:21:33Z",
-   "outlet": "Reuters",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T14:04:31Z"
-  },
-  {
-   "id": "6a834fdedea4719c",
-   "company": "Avenzo Therapeutics",
-   "title": "News - Avenzo Therapeutics",
-   "summary": "News Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
-   "published": "2026-11-23T18:13:53Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T17:26:27Z"
-  },
-  {
-   "id": "d60c68f21d121cd8",
-   "company": "Roche",
-   "title": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use - Bloomberg.com",
-   "summary": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVFyMXlhQ1p6d05PTGY3a1pfSG1DQk0wRldacmdKZTAxXzB2a3gzV1lRN19sUGlxTkVpWkR2UjY3OHM2SzBwRUlTSVRxaHhGdFhMYnZaVEJ2UGloUnlzRmprZkg4b0dDenpnUGtleER6amhJeFNwY3dPanloczlUWWhEdDAtWnBYM2lzLUpMcWJCc2dTOTF2eWlENkVIMWFOQWhwT1VqS3dScGdObXNWdkFfbVJiUQ?oc=5",
-   "published": "2026-11-23T18:10:33Z",
-   "outlet": "Bloomberg.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T03:38:13Z"
-  },
-  {
    "id": "ed812bf08f48c7e8",
    "company": "Roche",
    "title": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use - Bloomberg",
@@ -1566,17 +1577,6 @@
    "outlet": "Avenzo Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T09:34:19Z"
-  },
-  {
-   "id": "1985c779227c4ffd",
-   "company": "Roche",
-   "title": "Roche wins second FDA approval for breast cancer pill, opening up bigger market - Endpoints News",
-   "summary": "Roche wins second FDA approval for breast cancer pill, opening up bigger market Endpoints News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWF0TWRSbERjYW5OVWlFejJsQ3ZsOGxKWWVLT3JTTDk5RDdYdTMwUzdHd3NtUm0zbGFSckJXYUI5cEZ3NjRnRjNUd2pLNEN4dEJFVFlFUURrTU55RVFqVTNKSFN6MDhDVzFkdkpuWExCUHFYaWhNb3BBVmdRT1FhX2FoakZSTHZhY2hPZUk2bkhJNjZOaTlwekp3YXE3QXFwNDh0QQ?oc=5",
-   "published": "2026-11-23T17:44:00Z",
-   "outlet": "Endpoints News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T19:25:06Z"
   },
   {
    "id": "a1c1c7022c0bee67",
@@ -1698,6 +1698,39 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-11-23T17:12:46Z"
+  },
+  {
+   "id": "5c456b99c975a1e5",
+   "company": "Roche",
+   "title": "US FDA approves Roche's breast cancer pill for early-stage patients - Reuters",
+   "summary": "US FDA approves Roche's breast cancer pill for early-stage patients Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM09SZWl3cUxkSzVnd2xIWTJQS2w2aG9ka2I0bzNhcEVsNEtyYi1IMUJUd1lYSTRTcHc4b0J0ZmlnUEVZUWJibVYzaDIwMjFXQWNBbDU1OFRnUWZwSXJyNGt0UGNaLVhnVTd3S2kzRG5kQmQweDhVR3pZVC10ekhkQ0NhQVR1Vm95VHUwYzZpRWJMX0lqNUJxQXpjVHBaWVlwSHpuVFdiNmVaVVk0dnNkMHBCR0paMmQwTGtqV25xYWdJeklRcXA3a2NHZ2k4Zw?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T14:04:31Z"
+  },
+  {
+   "id": "d60c68f21d121cd8",
+   "company": "Roche",
+   "title": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use - Bloomberg.com",
+   "summary": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVFyMXlhQ1p6d05PTGY3a1pfSG1DQk0wRldacmdKZTAxXzB2a3gzV1lRN19sUGlxTkVpWkR2UjY3OHM2SzBwRUlTSVRxaHhGdFhMYnZaVEJ2UGloUnlzRmprZkg4b0dDenpnUGtleER6amhJeFNwY3dPanloczlUWWhEdDAtWnBYM2lzLUpMcWJCc2dTOTF2eWlENkVIMWFOQWhwT1VqS3dScGdObXNWdkFfbVJiUQ?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Bloomberg.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T03:38:13Z"
+  },
+  {
+   "id": "1985c779227c4ffd",
+   "company": "Roche",
+   "title": "Roche wins second FDA approval for breast cancer pill, opening up bigger market - Endpoints News",
+   "summary": "Roche wins second FDA approval for breast cancer pill, opening up bigger market Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWF0TWRSbERjYW5OVWlFejJsQ3ZsOGxKWWVLT3JTTDk5RDdYdTMwUzdHd3NtUm0zbGFSckJXYUI5cEZ3NjRnRjNUd2pLNEN4dEJFVFlFUURrTU55RVFqVTNKSFN6MDhDVzFkdkpuWExCUHFYaWhNb3BBVmdRT1FhX2FoakZSTHZhY2hPZUk2bkhJNjZOaTlwekp3YXE3QXFwNDh0QQ?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T19:25:06Z"
   },
   {
    "id": "7f6a83dc8835c0d2",
@@ -1887,17 +1920,6 @@
    "first_seen": "2026-11-21T19:13:56Z"
   },
   {
-   "id": "24cb3443e39d33eb",
-   "company": "Roche",
-   "title": "Roche Holding (SWX:ROP) Secures FDA Nod For Wilserdly And Expands Lab Testing Reach - Yahoo Finance",
-   "summary": "Roche Holding (SWX:ROP) Secures FDA Nod For Wilserdly And Expands Lab Testing Reach Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXo3T3BwNXdKZEx4anFscC04Z2pTZUtMbTUtRjBFU3pUY19QUTJsU29QekU1SUxzd3lVOHo5VTNoQnhxdmJ1TG9icnRRc2RnWTVxN2NQc25uQkQtZXF1cTctMTlpWlFqNFVTQkdmbE5yamQxejRXMFBjdjhpcGF1OTRPS201dElSbTAwelNDTGZIZXZZ?oc=5",
-   "published": "2026-11-19T23:21:31Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T15:57:04Z"
-  },
-  {
    "id": "98e9e2462e5c8e11",
    "company": "Olema Oncology",
    "title": "Better medicines for breast cancer and beyond – 9th Annual Evercore Healthcare Conference - Olema Oncology",
@@ -1929,6 +1951,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:25:38Z"
+  },
+  {
+   "id": "24cb3443e39d33eb",
+   "company": "Roche",
+   "title": "Roche Holding (SWX:ROP) Secures FDA Nod For Wilserdly And Expands Lab Testing Reach - Yahoo Finance",
+   "summary": "Roche Holding (SWX:ROP) Secures FDA Nod For Wilserdly And Expands Lab Testing Reach Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXo3T3BwNXdKZEx4anFscC04Z2pTZUtMbTUtRjBFU3pUY19QUTJsU29QekU1SUxzd3lVOHo5VTNoQnhxdmJ1TG9icnRRc2RnWTVxN2NQc25uQkQtZXF1cTctMTlpWlFqNFVTQkdmbE5yamQxejRXMFBjdjhpcGF1OTRPS201dElSbTAwelNDTGZIZXZZ?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T15:57:04Z"
   },
   {
    "id": "683cfce56708c1f6",
@@ -2008,46 +2041,13 @@
    "first_seen": null
   },
   {
-   "id": "bf65fa60927d07a5",
-   "company": "Roche",
-   "title": "FDA Approves Cosentyx and Wilserdly | PharmExec - Pharmaceutical Executive",
-   "summary": "FDA Approves Cosentyx and Wilserdly | PharmExec Pharmaceutical Executive",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUcXA4dkx6NlJQNVVaTTNUVGRuaXcxRUZBTkVoRDZsendtRWJVNjRVamtxWGNGb2RrcmJyOFZfOFZuRmpvOHBfLU8xeExzVXdtSUJpMWU2YkdoT05yTHhWWlhpZzA3aS1qWWd0RllsckkwWHRfelR3bQ?oc=5",
-   "published": "2026-11-17T21:43:15Z",
-   "outlet": "Pharmaceutical Executive",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
-   "id": "db19e2d97f08c3d9",
-   "company": "Roche",
-   "title": "Roche Wins Dual FDA Approvals for Breast Cancer and Chronic Kidney Disease Therapies - Yahoo Finance",
-   "summary": "Roche Wins Dual FDA Approvals for Breast Cancer and Chronic Kidney Disease Therapies Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnBBY2U4ZXhjSmtVMnlXUUMtbU9tVDhtRWVXRkhZcnB6dWFGTXV6YVVEcks4WXYzNmtIbnk3WFI3T2FMZi1HWlpkMEUtdTlXRWhCZk9mNlpLdlhMU3VQbzFXcmRETFdOYXREeFJTQkh1Q0Jud0NBVkZzUGdvQXdRVks3dVRpV3Y2M0M1Q3ZadVMwUDNE?oc=5",
-   "published": "2026-11-17T18:49:33Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T20:26:32Z"
-  },
-  {
    "id": "516380b9b0c91964",
    "company": "Roche",
    "title": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer - Dealroom",
    "summary": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer Dealroom",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2RMUVBYQkFxMllZQk1NSXlFOXNMQ0xibXJDUGpXQ3VOVEYzWXFOR0Q4M21IUk53VDRUMDlybXFwektPZWdxVWZjOWY2UWZYVnNYZVQtNzUxMXlQQzFiRFg0aHplUldOX0xqZ2w1S2NsUmpYY1pTQkhUUXdObzBaYTB2VTJxMXVzMFRwM1hieDRocFViTjV1LS1iNk91Y2FoN1BGSG5acG80U3ZMQTY5Tm5ZTjFLbzdH?oc=5",
-   "published": "2026-11-17T18:19:34Z",
+   "published": "2026-11-17T19:19:15Z",
    "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
-   "id": "9964e4c93875725f",
-   "company": "Roche",
-   "title": "Roche breast cancer pill cleared by FDA - Yahoo Finance",
-   "summary": "Roche breast cancer pill cleared by FDA Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVIzMDUtdWprR0s4NHhkMEFFRHdUQS1sYmJ0UkpGRTFpbHVscUdwSVpGbW5OblFpSVgtbnppVjREcHBiUFZaTC1MZGthNU8yUTd4NXFkWURkZ08tREVCcC16ajFHYW5UOVBFVE9Qc19MMGg0TU50djBSWDZES3pUX0J1dW5VQThPOGgwYmIxU2s0eU1lRy13bQ?oc=5",
-   "published": "2026-11-17T17:18:00Z",
-   "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
   },
@@ -2129,24 +2129,57 @@
    "first_seen": "2026-11-21T19:13:56Z"
   },
   {
-   "id": "26400fba4f53af5c",
-   "company": "Roche",
-   "title": "Roche wins US approval for Wilserdly in advanced breast cancer - The Pharma Letter",
-   "summary": "Roche wins US approval for Wilserdly in advanced breast cancer The Pharma Letter",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXBZT0RRdThfRFFOSVAzV0RES2dXMXN5ejRFLXg4MnA5VUdnS3k1X0dNcDlLWXhNQ2dxbFVzMC14UUpFY1RBckE4MVRScWxJdWJNS1RWcEM2X0lBNDkxbnNpRnd6WGpMTUJLX1NlOVp6RTBFUWY4cUpuLUVBRTBRNG5LSzg1ODdLc1N6N2ZaX3hYa0s1SmtxVEN0ZFAycnhHRmNrRENaUDZPdw?oc=5",
-   "published": "2026-11-17T11:03:41Z",
-   "outlet": "The Pharma Letter",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
    "id": "e8b551f94c79001f",
    "company": "Roche",
    "title": "Faeth to test PIKTOR plus Roche's giredestrant in advanced HR+/HER2- breast cancer - Dealroom",
    "summary": "Faeth to test PIKTOR plus Roche's giredestrant in advanced HR+/HER2- breast cancer Dealroom",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNC1qOWhPMzVhaTRfODBjaG01VVZBV2N4bGNoNzFxYmpZMS1VWUFKcVRIaExUVmhPUEpBRU9hUG83bWlYbWQyRkM1U3ZodnhPQWsyOEZLSjVaZXNfeHBaeDNBeXZLNHkySFFxT3VXeW5TOVpMWW45MHhrUTltUFFzR2Q1eEFPYjBrQmpXdXJCNjdEeWxmamhRQzFiQ1A0UDgyTE1sYmdzczZmUnRmM05INk9uTThwZw?oc=5",
-   "published": "2026-11-17T08:47:31Z",
+   "published": "2026-11-17T10:30:10Z",
    "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "bf65fa60927d07a5",
+   "company": "Roche",
+   "title": "FDA Approves Cosentyx and Wilserdly | PharmExec - Pharmaceutical Executive",
+   "summary": "FDA Approves Cosentyx and Wilserdly | PharmExec Pharmaceutical Executive",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUcXA4dkx6NlJQNVVaTTNUVGRuaXcxRUZBTkVoRDZsendtRWJVNjRVamtxWGNGb2RrcmJyOFZfOFZuRmpvOHBfLU8xeExzVXdtSUJpMWU2YkdoT05yTHhWWlhpZzA3aS1qWWd0RllsckkwWHRfelR3bQ?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Pharmaceutical Executive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "db19e2d97f08c3d9",
+   "company": "Roche",
+   "title": "Roche Wins Dual FDA Approvals for Breast Cancer and Chronic Kidney Disease Therapies - Yahoo Finance",
+   "summary": "Roche Wins Dual FDA Approvals for Breast Cancer and Chronic Kidney Disease Therapies Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnBBY2U4ZXhjSmtVMnlXUUMtbU9tVDhtRWVXRkhZcnB6dWFGTXV6YVVEcks4WXYzNmtIbnk3WFI3T2FMZi1HWlpkMEUtdTlXRWhCZk9mNlpLdlhMU3VQbzFXcmRETFdOYXREeFJTQkh1Q0Jud0NBVkZzUGdvQXdRVks3dVRpV3Y2M0M1Q3ZadVMwUDNE?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T20:26:32Z"
+  },
+  {
+   "id": "9964e4c93875725f",
+   "company": "Roche",
+   "title": "Roche breast cancer pill cleared by FDA - Yahoo Finance",
+   "summary": "Roche breast cancer pill cleared by FDA Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVIzMDUtdWprR0s4NHhkMEFFRHdUQS1sYmJ0UkpGRTFpbHVscUdwSVpGbW5OblFpSVgtbnppVjREcHBiUFZaTC1MZGthNU8yUTd4NXFkWURkZ08tREVCcC16ajFHYW5UOVBFVE9Qc19MMGg0TU50djBSWDZES3pUX0J1dW5VQThPOGgwYmIxU2s0eU1lRy13bQ?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "26400fba4f53af5c",
+   "company": "Roche",
+   "title": "Roche wins US approval for Wilserdly in advanced breast cancer - The Pharma Letter",
+   "summary": "Roche wins US approval for Wilserdly in advanced breast cancer The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXBZT0RRdThfRFFOSVAzV0RES2dXMXN5ejRFLXg4MnA5VUdnS3k1X0dNcDlLWXhNQ2dxbFVzMC14UUpFY1RBckE4MVRScWxJdWJNS1RWcEM2X0lBNDkxbnNpRnd6WGpMTUJLX1NlOVp6RTBFUWY4cUpuLUVBRTBRNG5LSzg1ODdLc1N6N2ZaX3hYa0s1SmtxVEN0ZFAycnhHRmNrRENaUDZPdw?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
   },
@@ -2349,6 +2382,17 @@
    "first_seen": "2026-11-28T13:41:48Z"
   },
   {
+   "id": "1de76561e761a501",
+   "company": "Pfizer",
+   "title": "Pfizer CEO Sees Growth Beyond Patent Cliff, Highlights Monthly Obesity Drug Ambitions - TradingView",
+   "summary": "Pfizer CEO Sees Growth Beyond Patent Cliff, Highlights Monthly Obesity Drug Ambitions TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOakFvcklTSUgycnlEcHZzQkxOVnpKYU9xazdqT0RwMUpIaFA2ZXdhYkxkZWNHdjgtZUlONGw3WjVJNUhvLXFjMmdrempTaEtXWlZPVlRJNVNobTZnNEtoQzZjZXZkX1V6NWdrbGZlMjktd3RDZEoxMVJoWVZBdFNyR2Q3LWhVRlJuU3BGMzIwQ282NXdfZXNtY2JTbFEtaTJVMFpQQVd4MUdMS2c5alhkOElOZXk4MDVXM09fT1JLMmNLdkNUWngxdjF3TEJQR3F5a1pBZVdQWkZYZ0s0bXc?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "9f524befebb04621",
    "company": "Roche",
    "title": "Roche: Wilserdly (girédestrant) homologué aux USA en oncologie - TradingView",
@@ -2481,6 +2525,17 @@
    "first_seen": "2026-11-24T15:08:30Z"
   },
   {
+   "id": "11175937e11e094a",
+   "company": "Roche",
+   "title": "Faeth signs Roche supply deal to trial PIKTOR with giredestrant in HR+/HER2- breast cancer - AllSci",
+   "summary": "Faeth signs Roche supply deal to trial PIKTOR with giredestrant in HR+/HER2- breast cancer AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aG5kR2xEWlVKSU9lQkRPMlR2NDNSRDEyd0U5NUxEOHNieV90cDQ0bGpnMmpVNGNCX2FEQ05TeF85NkVrb2YyaG1RVy1GZmdCSEoxSWV6UkhlRVNtU3NLMHNrM0Vqanpjankzclc3ZUNTWTBjVVA2akln?oc=5",
+   "published": "2026-11-16T14:26:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "e5b95298d5700393",
    "company": "Roche",
    "title": "Faeth Therapeutics signs Roche supply deal for breast cancer trial - Mugglehead Investment Magazine",
@@ -2517,7 +2572,7 @@
    "id": "19fea32294ab6183",
    "company": "Roche",
    "title": "Roche wins US nod for oral SERD in ESR1-mutated breast cancer - FirstWord Pharma",
-   "summary": "Roche wins US nod for oral SERD in ESR1-mutated breast cancer FirstWord PHARMA",
+   "summary": "Roche wins US nod for oral SERD in ESR1-mutated breast cancer FirstWord Pharma",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DV2V1OUtZdExxT3lNeXFSXy1oem5XdER6d25jS3daN1Z2Q3dIYXB3b2szUFlsN2xkRW9ULWw3eGtnRnR1UnQtSnVmR0JDdENUUktJ?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -2600,6 +2655,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-01T10:19:00Z"
+  },
+  {
+   "id": "3c552ba604f86e29",
+   "company": "Roche",
+   "title": "Roche wins FDA approval for oral breast cancer treatment - EMJ",
+   "summary": "Roche wins FDA approval for oral breast cancer treatment EMJ",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3pVMVE5Mk1mRTFQV2Fpd0pQNG84U1RRM2ttcXZFN20zTl9LRzNKRVNWLURrc2NBTnl6WURTV0tuTGgtbWJCSFVSY2RZT0w2d25tWFhBWEliSW1zVk8yc3haT1NFRmwxWWxnbGJNODdwX0FiNXNLNk12Nk5GQjJBX1RrVFlBNWZNc05LTkNRWE9sYUhsRkVzTTRmb3dZTmM?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "EMJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "69588d4e59178c68",
@@ -3020,6 +3086,28 @@
    "first_seen": "2026-11-21T19:13:56Z"
   },
   {
+   "id": "e36ec5245eb5edda",
+   "company": "Pfizer",
+   "title": "Pfizer's Atirmociclib Held Off Breast Cancer Progression for 9.4 Months Versus 6.6 After CDK4/6 Drugs Stopped Working - Medical Daily",
+   "summary": "Pfizer's Atirmociclib Held Off Breast Cancer Progression for 9.4 Months Versus 6.6 After CDK4/6 Drugs Stopped Working Medical Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFZMTEFiOWJnTHQtS3hYVTh4SEVvZ3lrclZCOWFsc1dubzFxRXFfLWcwTzZSSnF1dXIwMTUzS1pTSkEtV3hYQ1ljSWk1ZE9GdG1vcXdGM0lKWFZndzVkak9vdTUyQ3N2bklZS3FPUnJiZ3BGU3pPMWhjQWpKeFBlcFlRZ25VMms5MkVTV25UeW95Uzcx?oc=5",
+   "published": "2026-10-25T07:00:00Z",
+   "outlet": "Medical Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "6aa532c73b94f6b5",
+   "company": "Pfizer",
+   "title": "Pfizer Atirmociclib Breast Cancer Research Grants 2027: $8 Million Funding Pool - Oncodaily",
+   "summary": "Pfizer Atirmociclib Breast Cancer Research Grants 2027: $8 Million Funding Pool Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JQjVWR0hZemdoSTAyUGxYdWVVRFlkZTdrMC1iZDMzdV9GSEYtbVFXbU0tS19sdWV3ZFhDNlNaOEV3MUU3T2xtQlEtWDN3TDRuMVlJbU1rUkdMS09TV0tTeXBUUlluMmFx?oc=5",
+   "published": "2026-10-25T07:00:00Z",
+   "outlet": "Oncodaily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "1a3f9b2ad281af2a",
    "company": "Celcuity",
    "title": "Celcuity Presents Updated Results from the PIK3CA MT Cohort of the Phase 3 VIKTORIA-1 Study in Patients with HR+/HER2- Advanced - Celcuity",
@@ -3306,6 +3394,61 @@
    "first_seen": "2026-12-03T19:30:55Z"
   },
   {
+   "id": "8813a10cd8e27a0b",
+   "company": "Pfizer",
+   "title": "FDA approves Pfizer’s Tukysa regimen for metastatic breast cancer - Pharmaceutical Technology",
+   "summary": "FDA approves Pfizer’s Tukysa regimen for metastatic breast cancer Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajktY1lCZnhkYVZxY05URzVJVk1leWhlS3dGOWJFbEJkNGJRNmdHOGtJNTdvMVh6Q25YZE0xZDVCMGtycTExMGhFUXB4aVVBZVJ1Z0ZPNFFuSnNrdlBxN0U2d1V5NE9YRFA1M3Y2ZFd5c1RUVE9KNGpIR2Z0bzdmdEpJVjFhbHJKUk9NSFJOYzNOdUwwYnc?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "Pharmaceutical Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "f6acf39f89c0a7f6",
+   "company": "Pfizer",
+   "title": "Pfizer's Tukysa greenlit for earlier use in breast cancer - pharmaphorum",
+   "summary": "Pfizer's Tukysa greenlit for earlier use in breast cancer pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ1ZqcTB3cUhORTZ2U2RLRzYtV1ltcTZYZGgta01PTjhQVldsaVBHUFFWUWZNNDBIbXFqTTRZT2dmY3ltVEs2T1ZseUVLMVlYTXpYR3c1X2tSMXVlZ21xRENGeGhmbHhTNVdZQzdMMXpuV1I4aEh4Zlo3clpMeUh1SlZiWjgzdw?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "b155d5266378a862",
+   "company": "Pfizer",
+   "title": "Pfizer's Tukysa snags first-line approval in HER2+ breast cancer maintenance - Fierce Pharma",
+   "summary": "Pfizer's Tukysa snags first-line approval in HER2+ breast cancer maintenance Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObnZaU3poRkRtUkZhVy1wWEo5dExvSUVWMHlHeUJMN0dvUXhWUmlxaUZMaDdNMXFrbk12SWozUlBMeWJtSl81X0h2dW16Q2lrZFl5QkFhRDVMcGdWaXNaM1IzWDBfMWJmOTRISzBsUi14dUVEYmtNQk1nV2xDeGhXZHZwN21LeTdVZTJUWW11YjN0MHpsSkhXcXpzdw?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "d84348e4e091c015",
+   "company": "Pfizer",
+   "title": "Pfizer Tukysa Regimen Gets FDA Nod for Maintenance Treatment of HER2+ Metastatic Breast Cancer - Contract Pharma",
+   "summary": "Pfizer Tukysa Regimen Gets FDA Nod for Maintenance Treatment of HER2+ Metastatic Breast Cancer Contract Pharma",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMWlkOUVWUmJ1ZEtxV0tEcTA3TVdCLU5yTngyU3g2Q2JDMlhPNTF6VlJNZ01fV3AwVXc0ZWRZZDZKRHE4VUlOU0phT1o2anN0NkJ2bmlWN2Y1YUhLYVhud2VOY2FBVGdCbWg0TEszSE1hWGxVa01qT0JyMms0ekdSNGJUOEdDaE1zTURSS0s0RDZYVWNib1l2UTFhTGZOdzFZNnFscG4zaEMyUWhYcWlRSC04ODZfbnFFM3FWWnJSdlFZdGxzRWZpYWxLUEJHOVFvdzhuakN3?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "Contract Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "299df6885c3c2727",
+   "company": "Pfizer",
+   "title": "FDA Backs PFE's Tukysa Combo in Front-Line Maintenance Breast Cancer - Yahoo Finance",
+   "summary": "FDA Backs PFE's Tukysa Combo in Front-Line Maintenance Breast Cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcE5OSUR0bmlGY1hlRFhRXzVDVERUN3NVVEowMFdDY3pmMENzVUpkVW1pbHJfVjJ6ajdpSU1NTmR4MUNsenlhVjZiTGRQTE5GZTVMN2xnc3d1VzVnMHBQSkxqRXJaRjRHcGxwSTB2dTlOVFRiV1FCaE41YnNiZUpyeTJIcHZSaVp1LUlmQURjM1NfQQ?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "17a392cb1702f1cf",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics Appoints Herb Cross as Incoming Chief Financial Officer - Avenzo Therapeutics",
@@ -3348,6 +3491,72 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "8dc74fc169d72715",
+   "company": "Pfizer",
+   "title": "FDA clears Pfizer's Tukysa for frontline maintenance setting in breast cancer - FirstWord Pharma",
+   "summary": "FDA clears Pfizer's Tukysa for frontline maintenance setting in breast cancer FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYbjg1N1Zjc0RFYktCYkZ5OU93Smlaa0FqZDRJX004SW0tbENIdFcwQmYza0dIeE9BcGc2UVNpdnJFQXJHRGMtTzlSV0N2VUU2TVNB?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "723965af4a954d32",
+   "company": "Pfizer",
+   "title": "FDA Approves Tucatinib Maintenance for HER2+ Metastatic Breast Cancer - AJMC",
+   "summary": "FDA Approves Tucatinib Maintenance for HER2+ Metastatic Breast Cancer AJMC",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSFdYanNxUFFzNHE0bVlfOXpYVm9ieF96Yi1pQzE0cGVMYVdpLUQ0UTBDcDZyTDNGNnVxdm1FcnJYd0YtaW9PZS1QLXp0M1JNd3JveTJNY1RDQWUtUC15b2liQ2pVRjBaSldjbGxYTGJlcEZKbl9lSjNqN0tEQUwycHpwVm5oV1B2Q0xEcXNTX2VTZUtXQ21CcU1n?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "AJMC",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "da5d441e861e31ac",
+   "company": "Pfizer",
+   "title": "FDA Approves Tukysa Plus Trastuzumab and Pertuzumab as First-Line Maintenance Treatment for HER2-Positive Metastatic Breast Cancer - Pharmaceutical Executive",
+   "summary": "FDA Approves Tukysa Plus Trastuzumab and Pertuzumab as First-Line Maintenance Treatment for HER2-Positive Metastatic Breast Cancer Pharmaceutical Executive",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXhheEFyaG9Zb2xQb2V1ZTZpZ1cyLUY0T0UxN014S2FMQUt3Y1doWGJaR0pTaWRmZGhpX0xzY3ZySjRhT04zeUtKV0JHcktSdFUzc2xHamRJbmRqMVRvTl90clVXRjlieF9aX05aT3R1NTBpWU55ZG5HTlJiRUZSTjlYcGgweG1ZRy01QUdaYVp2VkJ0TVhCOXNYa0k2WFpkX201elpTLWc1MENOcTltMHh3?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "Pharmaceutical Executive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "ac232da14b0f931d",
+   "company": "Pfizer",
+   "title": "FDA Approves Tukysa-Based HER2 Triplet as Maintenance Breast Cancer Therapy - GenomeWeb",
+   "summary": "FDA Approves Tukysa-Based HER2 Triplet as Maintenance Breast Cancer Therapy GenomeWeb",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTV83cUpVNWw3M0hRUFh6ay1RMGl4UEdjS2c1S0p4RXZ6WlZmTkppOFNSZ3dLa3FQRjJxVm9UNVV0TlpXMGdpTzBjWXJRRHNhVG14LUJ2NHN0dE5rbk1sVjZIN0tpZVNIS3hGdUZwZVZsUWNKcnpGSndFSlZGZWlEblVnMGJycWNaZnNiVXJfcDdnakczMm5sY2pFcktBWjZmZUNaYkg3c3ZIbGZ0Y1B6ZHdtR1lremZnRl9oU2dRVl82dXhfLWNXYlVUUTU?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "GenomeWeb",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "f0b6188dc3b00115",
+   "company": "Pfizer",
+   "title": "Why Is Pfizer Stock Trading Higher Today? - Pfizer (NYSE:PFE) - Benzinga",
+   "summary": "Why Is Pfizer Stock Trading Higher Today? - Pfizer (NYSE:PFE) Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT1MtYUY0WW1FbEE0bDRPcXZNclpRd3dxSUE1OVRSaUNBT1FzaF9xaDJsTHB4MGpjaTlYLWlaUmZ6b2ZKX3JjUjBidXh6Tk1PYy1YdmlyYl9RX1JOVnZLUkNmSFFfakZRdjdwTksxcVZhaFdxd0lOREo0S0RiZVBhNHRSWEJSeU0xVTc5SVl4NXR3dGVIaG44RnZSSGU2RnNoLWk2cEgxdTRodE9fVy01MVJZV25yWG1BdXVMcjVhZ1V6ZkhaYzJj?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "Benzinga",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "fc207e4bee488b34",
+   "company": "Pfizer",
+   "title": "FDA approves Pfizer's TUKYSA as front-line maintenance in HER2+ metastatic breast cancer - Dealroom",
+   "summary": "FDA approves Pfizer's TUKYSA as front-line maintenance in HER2+ metastatic breast cancer Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUw2Vkg0QVM1RDh3Q0oxR3d5Z3VLWFZEWGtaTEdpdV9NMnZ2MGttUUdyZ2pBTE9RbVUyN0tuRlZweEowNmVibWczdjZCVXk2MHh4Q0hpYmNBOXRPeVJzVDNrdTRELW9LVDFEaEl3UXBLWmhoUVFRaHdHOHJUYnNEeDRFOEUxVU1HSXlxYm1fZFNnUng4OEZpYll0NVkzZWZlanpfaUlUMm8tU0Y2bDMtWEJCRDRWdHhwaWMtR0pn?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "a242ca1acc57cbdd",
@@ -3579,6 +3788,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-20T06:48:31Z"
+  },
+  {
+   "id": "3bd2838c71803a9a",
+   "company": "Pfizer",
+   "title": "Pfizer to Present 45 Abstracts at ESMO 2026, With Data in Breast, Genitourinary, Lung Cancers and Melanoma - Oncodaily",
+   "summary": "Pfizer to Present 45 Abstracts at ESMO 2026, With Data in Breast, Genitourinary, Lung Cancers and Melanoma Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IejZyY0QyV3EwRDB5M1pvekpDRWtQdWNiQTZLX3pfaU1hUzJxRGFPRWROZ3F2V0VIQVYzUzZiN0lWRDZhRl9uNWJKaTFSbTFUWlZxY1FJWnhneUt5RmI4ZFYtVUZhM3JG?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "outlet": "Oncodaily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "6cf92f07f3a28804",
@@ -4351,6 +4571,17 @@
    "first_seen": "2026-12-03T19:30:55Z"
   },
   {
+   "id": "fab4d547c2d37342",
+   "company": "Pfizer",
+   "title": "Veppanu launch brings new option for advanced breast cancer - PharmaTimes",
+   "summary": "Veppanu launch brings new option for advanced breast cancer PharmaTimes",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1pJWlBKa2RUNzg5WEtMYzRCZnFlSjJ4UUNST1ZCazRRZTRacmFjNlZjM3FheEg5RXRvRHdSR21zZ3JqSUItTlBySkZOaFhINW1lYlpVelZoYzdnWW5uSkF0MWhTN3M3NHpBWklXUkhlbkU3d1FoX3BCRTdlUXhrSFhJUnJ3NG5vdlFNN040X2lhVzg?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "outlet": "PharmaTimes",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "a5bde91821177ffb",
    "company": "Celcuity",
    "title": "Is Celcuity (CELC) A Bargain As Losses Widen Ahead Of Its First Launch? - Yahoo Finance",
@@ -5077,6 +5308,28 @@
    "first_seen": "2026-12-04T01:35:49Z"
   },
   {
+   "id": "e47dbde186e259f6",
+   "company": "Pfizer",
+   "title": "FDA Approves Pfizer’s IBRANCE for HR+/HER2+ Metastatic Breast Cancer - Femtech Insider",
+   "summary": "FDA Approves Pfizer’s IBRANCE for HR+/HER2+ Metastatic Breast Cancer Femtech Insider",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEpXRm1wcEVPSk9QSDdJS1VMYmw1ZVFjWklubk5BS3YzTndtRTI0M2k3R1BFLTlaQ1dHa0FkTFk0VmUza1N1RVJUTjZRNk1lbG94c2tnNDE1ZTVMVUhfQk9EQTNRT3RDdTJ4WEFDWFRKazlVcndYRFZ4TFZlZnA1dEpMdHZlc2o4Wk12bmplRXI4VzFITmhHTA?oc=5",
+   "published": "2026-07-07T07:00:00Z",
+   "outlet": "Femtech Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "95c68a679cb0fab6",
+   "company": "Pfizer",
+   "title": "Pfizer (PFE) Wins FDA Approval For IBRANCE In HER2 Positive Breast Cancer - Yahoo Finance",
+   "summary": "Pfizer (PFE) Wins FDA Approval For IBRANCE In HER2 Positive Breast Cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFtMTFJcUNCTW1qSmY4a24xeDNvMzRTcnF5djVrRHVVSnRDMm16OENMZVNRNlJVaHBjUlZqUG1MUVFDXzNFWkhtaFlqamdJR28wOXhfbWo2M1o1YTBaOE5zM0x3RE5BV2hRaWhqQ2VvM05rV3dDdzBKcVVVc2tNVkZlNEdGMU4yVlVwOG9GLXd3ZVU?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "cf5b9b3256d75f5a",
    "company": "AstraZeneca",
    "title": "Datroway recommended for approval in the EU by CHMP as 1st-line treatment for patients with metastatic triple-negative breast cancer who are not candidates for immunotherapy - AstraZeneca",
@@ -5086,6 +5339,28 @@
    "outlet": "AstraZeneca",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "6d2c64ff785fc06c",
+   "company": "Pfizer",
+   "title": "Ibrance cleared in US for 'double-positive' breast cancer - pharmaphorum",
+   "summary": "Ibrance cleared in US for 'double-positive' breast cancer pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUE0ZDczN09oaElRVTFaMWZBTngtc2dDZDFOb2IwdUlvSkpiSGdMTUNWYkt4SGp2cEtsUzRrRVhKblZFaE5CVXFsOWFnSV90aHoyZjN1VHpMdWNXdVRHdTJNOWYzR1dpYjZmajcyakhpTVNmb29uN2FUV1RkeXVlNFR3cTU?oc=5",
+   "published": "2026-06-25T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "51db36b21a00d3b8",
+   "company": "Pfizer",
+   "title": "Pfizer’s Ibrance Snags Double-Positive Approval As Patent Cliff Looms - insights.citeline.com",
+   "summary": "Pfizer’s Ibrance Snags Double-Positive Approval As Patent Cliff Looms insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY3BuWS1iVmZ2aDBkVVctVDRKdkh1MThMb042dS1SSXJjN2FmbmotakxxeGJzVHpXOUtQTnNKYkN6bHpaZmVjWVFNUkxsRXRmaER6cnpoX0dUbmYzcGNGQlIyZXFONXJZc296WWxfR0I3ZnVjRGMxY3c5ZEp2V00wRk9vc19VX2lmVHFhbl80S2NtUW5KSVZoWFVpTlBzT0ZzR3dqVF9LWHpBWkdfZ256aW1nQVR2cl9RNEVWVmtZeWVHNS1CU3loQ0pZV1UtQ3ducXQxd1FfQzNCUGRYWGJTT2VnRmVmZ2JRV2VUaw?oc=5",
+   "published": "2026-06-25T07:00:00Z",
+   "outlet": "insights.citeline.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "1ebd94f78d1e97d2",
@@ -5207,6 +5482,28 @@
    "outlet": "Pfizer",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-04T01:35:49Z"
+  },
+  {
+   "id": "aeac7d0fd9473b29",
+   "company": "Pfizer",
+   "title": "Pfizer scores 1st expansion in 7 years for breast cancer blockbuster Ibrance - Fierce Pharma",
+   "summary": "Pfizer scores 1st expansion in 7 years for breast cancer blockbuster Ibrance Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUdiNGlMLVlPSjlMX1JPX194dlB4WEpZV3V0WkZsd2hRbUNiQlJKVHFrY2hOdnIxQ1V1UDZoUVppQUlWbW5nVmtEWWc4YWVkdW9YRm0zYmFrX1Bsb1NkNmh4N1NrQW5LS2tGcFFZSkRLcnYxc0ZqSzhoYTNJemljLTFsUzRaM3YzeFZtN0tYS1pRNERKQVVTY2MtVTJpWnUzNHdOdFhNN2xDNDQxSTB4Vg?oc=5",
+   "published": "2026-06-24T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "1ed939ba0b964c24",
+   "company": "Pfizer",
+   "title": "Rigel Acquires First PROTAC Approval in $70M Deal - AllSci",
+   "summary": "Rigel Acquires First PROTAC Approval in $70M Deal AllSci",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZUNmTUU0UTl6UmtRYy1va0N2czhVNG9yNk90TmhXOFRkaGZJUllYMXVmcWlMX29LUzhxeVMwQ01ZcDdoWjFOVEhOeXkwV3Q5cTg3NHZZVzRvbUd2NERmSmY4LXNqQmF1aU5pSzJvaGExb3gwYTlrWjFEVXE0MmlIa0JCNGxiTHk4R2RycnM0LUVwZkpxcEtEek83OHB6RFpnTjFreVlCWFVjUjZ6T2tERF80QzZJSG9wWUo0OHhiQUpSWTQwQ3QzWThEMkxIZEFzQkpzZnNB?oc=5",
+   "published": "2026-06-17T07:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "cf5c5447a75dc3de",
@@ -5374,6 +5671,17 @@
    "first_seen": "2026-12-05T16:28:27Z"
   },
   {
+   "id": "34f2736ff36d09a3",
+   "company": "Roche",
+   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
+   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNm9YSkJaQk12QU5IWHAzdGhwaG9zYUxSbk9YYmE5ZWdRc2hvTDdyYy1HYzRoMnNsdXB0cmRaQV9wSkYtTWZDV2VYVndqRmUxM3hRV1dWU3N0WjktNzAySk5rc0QyUzRKMGMydVE3Qm4wNHBzbHQ4Q2VyaTBrbk5qa19FZmZxcDJsTlVSM1pzZFROdU9pdTRWa0VVSEd0V00zRmdpLWtfU211U1pSU25qdEZYS0I?oc=5",
+   "published": "2026-06-03T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
    "id": "48636b0536817bec",
    "company": "Roche",
    "title": "Roche’s Investor Event at ASCO 2026 - Roche",
@@ -5405,17 +5713,6 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-27T08:08:37Z"
-  },
-  {
-   "id": "34f2736ff36d09a3",
-   "company": "Roche",
-   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
-   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcl84S3ZOSzZFUUdIcGNLR05DRXVZa3NkVTYwU0lkRUVURDluaWY0dW9vdHRrdExQZW81bjR3VVJpQ2N2MUJ4ZTlFbFNzUXN4UWd4LVVmUzRGTHJwVEJRWG12bnEyWnFRbE9hS3FYYkhmN3hyZTRiS2RRRTdIV0RJQ21xZWhvci1nRnVnMGVaWVhXT3J5aHVyR1dQZWNVQkYwVFQ1UWJsYzVHMUhndEUzOWl3?oc=5",
-   "published": "2026-06-02T07:00:00Z",
-   "outlet": "The Clinical Trial Vanguard",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
   },
   {
    "id": "99cbb96e7682485a",
@@ -5548,6 +5845,28 @@
    "outlet": "Investor's Business Daily",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "4cef03d802c1b3fa",
+   "company": "Pfizer",
+   "title": "ASCO26: 'Blunting' effect of CDK4/6 inhibitor may have downed Roche's persevERA study of oral SERD - FirstWord Pharma",
+   "summary": "ASCO26: 'Blunting' effect of CDK4/6 inhibitor may have downed Roche's persevERA study of oral SERD FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pTG1DYUVMcS1felI3blJhUmRSYm92WHZiNkp1dG5kcGtrVTZCX2NJQ0tzODZFRV96aHBUYlZMdlJtOFhtbzNuTElFZUg4WXBxZGhR?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "77b09d9136e6d584",
+   "company": "Pfizer",
+   "title": "ASCO: Pfizer scores in lung, colorectal and prostate cancer but key readouts still to come - BioSpace",
+   "summary": "ASCO: Pfizer scores in lung, colorectal and prostate cancer but key readouts still to come BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTk54dFZoSlpTRVExeFBDM2ZTOXJyRThuaGU3WVNJbFZPMVZmazV3ZHJwT21Qa2x4azJzQW84QWVYZkd1Rm9uTDFEa3RkdjVtRng0UEdBbUloendyU0RaeV8xMmtZZUladkRxV0xSclZDa0QzUmo5cUpKSFBGeDUtWXlud3M5U0ZGSnYxUU5JY2VrY21NZXl2eUp3aEhMM19VR2pPd09tYjVFZjFMbDVOVWs4R0ZpU1hBVU9oci1kVkFvdF9WbmowMFhn?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "28b40bea80e503ec",
@@ -5880,6 +6199,17 @@
    "first_seen": "2026-11-22T09:40:28Z"
   },
   {
+   "id": "5db49d5ef5564d07",
+   "company": "Pfizer",
+   "title": "Pfizer’s VEPPANU License With Rigel Adds New Angle To PFE Story - Yahoo Finance",
+   "summary": "Pfizer’s VEPPANU License With Rigel Adds New Angle To PFE Story Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaE5DdGJtZjFmSV9qbG5VMUhEUmNRZkItVW1zMXhaRnNWR2J1SkZpbG56UnE2MnRWLV9ZNXN0X2Y0RXFEbk1LOEJZUzQ3MjlGZVFpUmtSZTBTRnFSajdVZ1UxWlBrYmJPVEJUVFgyanAzVHo0RFA0cVRQTUlsd2tyV19PS1RYWWE3RzZ1S3BURlhYb1VtUzMtM1NVWEV6S2RNS1FCRw?oc=5",
+   "published": "2026-05-20T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "fe300e399a059904",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Announces Initial Clinical Data Demonstrating That Zovegalisib Has Potential for Differentiated Safety and Efficacy in Patients with PIK3CA-Driven Vascular Anomalies - Relay Therapeutics",
@@ -5946,6 +6276,17 @@
    "first_seen": null
   },
   {
+   "id": "bddf2ca055976171",
+   "company": "Pfizer",
+   "title": "Rigel Pharmaceuticals Inks Breast Cancer Drug Deal With Arvinas, Pfizer - Yahoo Finance",
+   "summary": "Rigel Pharmaceuticals Inks Breast Cancer Drug Deal With Arvinas, Pfizer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUpXczVEX19JVHlzMkNsTlIyVkl3WjlKUWdfUUZvbW5DNkFkZXZ0aUlZZC10bTlPUU5lMzVkQnp6TTJSaEd5UVVwX2duU05scVRPUktySlVjaUpjZk10U0hRYUhXako5ZWxwdlhpX0pVd3lfUlhkVjFMS0tuUWNBck9CWHM2b2lrZ0J4T01VbVRaMlp2cFo1ck5fVzJFUFpkTWwzQ2l4QUF1NkRCUGc?oc=5",
+   "published": "2026-05-15T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "798539976d2f776e",
    "company": "Celcuity",
    "title": "Celcuity’s Phase 3 VIKTORIA-2 Trial of Gedatolisib as a First-Line Treatment for HR+/HER2- Advanced Breast Cancer Expanding to Include Endocrine-Sensitive Patients - Celcuity",
@@ -5966,6 +6307,28 @@
    "outlet": "Celcuity",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "3d67d7007af3afcd",
+   "company": "Pfizer",
+   "title": "Pfizer Shifts VEPPANU Rights To Rigel As Valuation Gap Persists - Yahoo Finance",
+   "summary": "Pfizer Shifts VEPPANU Rights To Rigel As Valuation Gap Persists Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWtIazV0T3Njb05oU0pOUmEyODRtTXZRS0puUDR6M3pva1FMbF9xNFo0ZFNXM203amJSVktuSmhORmJVbFgtSjkyM3NtWVZDeTJobzhSZ1JKQTRaZk9GUzVnNTlwbHdyN2FKRTRMb2kycnpUOFRDUXVuemlJYzRUTHpmMDhBWk0?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "f4faff4339be90ca",
+   "company": "Pfizer",
+   "title": "Rigel Pharmaceuticals Enters an Exclusive Global Licensing Agreement with Arvinas and Pfizer for Veppanu | PharmExec - Pharmaceutical Executive",
+   "summary": "Rigel Pharmaceuticals Enters an Exclusive Global Licensing Agreement with Arvinas and Pfizer for Veppanu | PharmExec Pharmaceutical Executive",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXpwSEt0WGNHSXBrV3VtLXNWbEFIZl9kRzh1ZnJtc0JPS1A1TEw4NVhmbDZwaHBucDFlNkxlbWZqWWdyZ0tPYzVPZEstMHJSLUZ2YWFxSGFQUG9QMDd5VjFYc1lKUUNncXo1aUE2eGFzTlVXTnIwM3p1NG9CMlAyNzlsR1I1am9HUmpYeGNIeGp2M1h5amh2NU5tdV85V19NUzRpVkx0SS1lYWZLRXc?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "outlet": "Pharmaceutical Executive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "5f817131bd4adc7c",
@@ -6010,6 +6373,61 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T20:26:32Z"
+  },
+  {
+   "id": "43d6f284ca65f1b6",
+   "company": "Pfizer",
+   "title": "Arvinas, Pfizer find new partner for ‘Protac’ breast cancer drug - BioPharma Dive",
+   "summary": "Arvinas, Pfizer find new partner for ‘Protac’ breast cancer drug BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDJ4Y1V2VERNYlB3V240UG1Za0R0YlRjQVFhc3JGTmlLa3Q3RXdFWnZzX2VLOUgtMng0YV92UldrSUZrTFk5bnBhd2RaUzVncUNTSTItRmVPV3o2ZWJJNFRRN0hZeXJHQWwtLTlFNFBoZzZ0N1Qwelh1Y2JlbVFFeC1lWlFYQlpZN2YxMlRIdWxXLXdwVUZwNWZndWcxQkRSNVFrbHF0MA?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "c7e6457fb1a2dcaa",
+   "company": "Pfizer",
+   "title": "Pfizer, Arvinas win $85M upfront in Rigel licensing pact for new breast cancer med Veppanu - Fierce Pharma",
+   "summary": "Pfizer, Arvinas win $85M upfront in Rigel licensing pact for new breast cancer med Veppanu Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTE1vZjN5dlZ5VTR1MHZLSHQybmhKSURlN044V1ZJTXJ0Xy0tTUMzNURnZzhkdWhhc1BMU29xNGJEbG13VHV2ZnRrektQSDVBUFNNbS1jTzl5bkNkdkhIYjIzNjI0WXo1NFV4aUcyeE5zZ2FBdXNLdUF3X0FDRWdVVmk4NUhOVHhEZ2FScFE1VUF2cnF0VkFFVFFqelRGRHpadW9ibTdaVy00N25Db1VmQWR5Q1NfRG5QNWtQSUVvdkFuYlBRWlE?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "3aa1bf4ef52db95b",
+   "company": "Pfizer",
+   "title": "Rigel strikes licensing deal for Pfizer and Arvinas' breast cancer drug - Reuters",
+   "summary": "Rigel strikes licensing deal for Pfizer and Arvinas' breast cancer drug Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9ick5FRTVoV3JNRWtDbnluT2xFNTZSdERTU1l3NUhkT1MwaWEwZ3lGaHZveWdoSGc1cmswZXBoMm53TFY2OTU5ajBWX1FfSFdUdWY1UWRGMW1xVGlfU0dGTkdqcE9pM1dob2FwVGpucWpfdnJtajFXOVJOYXlhUUp6N2Rmd2VjY1RSbVUtMUZ3SDAtQTkzOHB0Sk9sVUlRbGgxY0tEMmVNOXF5VzRwYUhTY0dVUQ?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "b3e47ab859e7a6e8",
+   "company": "Pfizer",
+   "title": "Pfizer and Arvinas give disappointing breast cancer drug to Rigel - Endpoints News",
+   "summary": "Pfizer and Arvinas give disappointing breast cancer drug to Rigel Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlN6SjlhU2t0bkJQRTkwaF9BVlZ5ZFZqdl8wT2lSai1OZkYtejQzUzFWQk9IRHJnZERZQ0tLN1pSaW1SSmdsLWVOcVVBTGRkZlJwZnNicTdUZjJWRWFMS09yeW5xQWd4azR4U09NR2FBazNibloyaVhQU01fYWxDMWFQdTd4OHVwdllPaDZYR3pnNVk?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "0c0773e9947af386",
+   "company": "Pfizer",
+   "title": "Arvinas and Pfizer Enter into a Transaction with Rigel Pharmaceuticals for the Exclusive Global Rights of VEPPANU (vepdegestrant) - Yahoo Finance",
+   "summary": "Arvinas and Pfizer Enter into a Transaction with Rigel Pharmaceuticals for the Exclusive Global Rights of VEPPANU (vepdegestrant) Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0Z5amF4ZXFUT1lxaE1MblphTXNVbkhZQkFSMzFMdTFrclpFQVdRS25uWGhIeFVfSTROb0pFUlVmOEdMVWpwb3BLNUpQdFgzZTJfcFNDLVJxZFhlc1hRSFRYM2pqMEVzbUlFOGxZUVpINXhoTG12SUxfbTBxTEhfTEpPbUpVaUl1ZXNTOURicVZOa2xhRjJVMjg5UWk2WVVBUlpOVnNMMFZPNG8?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "b26c8c657196a3cd",
@@ -6100,6 +6518,17 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
+   "id": "8ab084110172cdd1",
+   "company": "Pfizer",
+   "title": "Pfizer Climbing Out of COVID-19 Revenue Declines Pegs Growth to Oncology Products, R&D - GenomeWeb",
+   "summary": "Pfizer Climbing Out of COVID-19 Revenue Declines Pegs Growth to Oncology Products, R&D GenomeWeb",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkQxWU05Skp0alVJZnRmcDd0Z0VQejZjQXZqOEduelphOWZNSHQxZkhsbmJGUWE4dkFkQ3BmNnZ2M1RJX3dpRmtSOWhVaU53UjJ5dGtZTUNGREd2WUZzTkpUdmxfdHZsQVNUSWJ1RzVab1U4YUIwaVFmQU1mRWJMR0FZdWhPRFl6cVF0ZDNTS0FKSWJWOHNHSW5CVktuMTBBQ0lHZDdxYk0yTXBnNHdwVl82dVdaWVB5OGpLNFdRWnBNdw?oc=5",
+   "published": "2026-05-05T07:00:00Z",
+   "outlet": "GenomeWeb",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "96b42729f96a994f",
    "company": "Celcuity",
    "title": "Celcuity’s gedatolisib beats Novartis’ Piqray in phase 3 breast cancer study - Fierce Biotech",
@@ -6133,6 +6562,39 @@
    "first_seen": "2026-12-04T01:35:49Z"
   },
   {
+   "id": "c4c44c10e1e18465",
+   "company": "Pfizer",
+   "title": "FDA clears Pfizer, Arvinas’ novel breast cancer therapy despite mixed data - BioSpace",
+   "summary": "FDA clears Pfizer, Arvinas’ novel breast cancer therapy despite mixed data BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1BzNFlocld3bUpXVDZZNS1VLVA0ZHEwVGwzcEk1NnRDdjE1d0NualFNaTZGVnFTSDh3YnNoRm1fY01VTFktelBwdnpuSlZNQVNMTHNFU0w4RkthRTZtbDZSWm9YajlGa0ZDcUV5cl92bkpIS0dJTTM3blpBRUhGeUZjTUcxenRtck9OblVxRmRfNlpDak1sU1JTS1lmSHhTbWxn?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "009d4b1780401373",
+   "company": "Pfizer",
+   "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "7275960112f04bba",
+   "company": "Pfizer",
+   "title": "Guardant Health Receives FDA Approval for Guardant360® CDx as a Companion Diagnostic for Arvinas and Pfizer’s VEPPANU (vepdegestrant) for Patients with ER+/HER2- Advanced Breast Cancer with ESR1 Mutations - BioSpace",
+   "summary": "Guardant Health Receives FDA Approval for Guardant360® CDx as a Companion Diagnostic for Arvinas and Pfizer’s VEPPANU (vepdegestrant) for Patients with ER+/HER2- Advanced Breast Cancer with ESR1 Mutations BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNY1JoV3BGLVU5c0xmclc0al9tS2R4YjBKU0V5YTJqQmFfaFNmWE45al93SEp1cTBIdWV1SXhaWGVwR3Zuc2F4blAxYUViUHpWb1ZzYjdseW5MR1VIOThDWWM2dU9HSFl5ZEhwNDJtX01UYW5BNnpjV3BJYnBHV2lyVUc3U1lWeHpjTFNRMkNkRmFDMVU2anhxSHJnY0FyOHV0WFJVM0JVcXdBaU9zTW9pdXFQRTQ4MTRaNFBwVk8wNWh3eUMzV3NtamhfVDh4TDZvc2liUWZ3S0JhQ3ZvOWdGaVNMZkEzYVQteURDRzVhQ1RiYXJ4T044LXU3bmxPbVQyM01Ld1FFVjU4NEdqb3JkN2lORkRaWnhoVlpIZzV5bjNfdzJ2Nm1XVlBhN1BsTzJvZzFTOVR0dmJUeDBpS3d0VUtaT3ZQZ19FTE95Snd4eUFfRnNBbVdxSF93?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "03aae2246c5ebbf6",
    "company": "Totus Medicines",
    "title": "Totus Medicines to Present Interim Phase 1b Clinical Data for TOS-358… - Totus Medicines",
@@ -6142,6 +6604,17 @@
    "outlet": "Totus Medicines",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-02T04:54:31Z"
+  },
+  {
+   "id": "b6ec2163c4b76656",
+   "company": "Pfizer",
+   "title": "FDA nod for Arvinas and Pfizer’s Veppanu - The Pharma Letter",
+   "summary": "FDA nod for Arvinas and Pfizer’s Veppanu The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41MVNBVXA4Y19fMnlweUtUQlVYaFV5SjRUbzduT1lOU09IaUtad2luc3hWS1ZlcHMyQVBfNVktSGVXamVmaEtLcW5wdklnd1ZXaGdhTHNLazhEcGRxOVFzUlI2Mzg1UEFWcEJzb1JPem9icnE0OTZaOUZn?oc=5",
+   "published": "2026-05-02T07:00:00Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "12581c80444857d4",
@@ -6241,6 +6714,72 @@
    "outlet": "CNBC",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T06:04:48Z"
+  },
+  {
+   "id": "b36b4beba22238da",
+   "company": "Pfizer",
+   "title": "US FDA approves Pfizer, Arvinas' breast cancer drug - Reuters",
+   "summary": "US FDA approves Pfizer, Arvinas' breast cancer drug Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1JyLWY4QXFONjhRRkJRNUlWbDJ1R0lIdmg5bTh2S25OT2o0M3VPTXZicTNyVWpPdXF4RlJOSTJxMWZRYjJfd3MtMVYxeHF4RXB0Tmtrb0xleHVvU1hqeXFqeEdVZ0l1MW82WWJhRW9tN0sxanV2YkZKVThCaDdrOUtFZUctRm5CSGE4Vjd5UDIzNFhOQ0J5cFhQLUVXYzRoU0x2NmJsS1pTSklvU0JnWTJUZ0tuRTdlOGZwTjZn?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "88c1d7754e18f951",
+   "company": "Pfizer",
+   "title": "FDA Approves Vepdegestrant for ESR1-Mutated ER+/HER2− Advanced Breast Cancer - Targeted Oncology",
+   "summary": "FDA Approves Vepdegestrant for ESR1-Mutated ER+/HER2− Advanced Breast Cancer Targeted Oncology",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHJBMjFKU0NZVGU2QmUxLVYtZ3BqOW1LNzB1Umh5dE5DbFVIZmhIbkppOXA1aFFmdE9qSDVIUGRiU05ZRlRtaWFCZFptUnp6N2ZCRE9WZTdOOWNibWpRQ2xBQVNRemVLRkt6RVRFal8xaDJxRmFJcXYwQTRiRERrUGRhUFJfNGtIQWttb201TGViVDNydGVHWHk4TGNwTm9TYWtIVmtaZFppQU9DTFNxUjU0YlFYX3k5Z2hWdnZPRQ?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Targeted Oncology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "33a948f6ef1514b2",
+   "company": "Pfizer",
+   "title": "FDA hands Pfizer, Arvinas’ Veppanu early approval for breast cancer subtype - Fierce Pharma",
+   "summary": "FDA hands Pfizer, Arvinas’ Veppanu early approval for breast cancer subtype Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcm96WGFKMUhJdkkxeXlPMEFUYzlKeU5IWUp0emJjZFJueWUyek1NLVY2aTNBbFJOTnBBaXp2Y2JsVjU4V2Fic3lrQTRfR3NHSDVpS3MyNG9yaDFvVkY5YkhKa21ic2lNWklCOUFFV2ltc1ZwUVo4dDA1Skl2aGRsV25wLUhfd3g4TC1wSFJYY0otUDBNcVdNRzVSSjZ3cUNCU3pXV083bWQ?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "04f7212a46659c65",
+   "company": "Pfizer",
+   "title": "Arvinas’ ‘Protac’ breast cancer drug cleared by FDA - BioPharma Dive",
+   "summary": "Arvinas’ ‘Protac’ breast cancer drug cleared by FDA BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS01lV0VHSzh1VkJSZVBpeDBYR3dwYzNnWUl5ekNKeXZERlZ2b0gwazBtS2ZaX0xUOEhGWXNTalljcUIzQ2llcElDTkNOcGJpUzg1SVhZRFpveHhDUy0xaHQwaWhxNDF5UnVSdnJWR2JIbjg4ZFc2M3FtUjJZYUhCT1R5OEVjZ1p1eXVwbWpzWjVSU1I3TlBHdTRKTFlOUjRYeTE5dWFGNWU?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "c00828d2c2ebc3d0",
+   "company": "Pfizer",
+   "title": "FDA clears Pfizer, Arvinas' oral PROTAC degrader for breast cancer subtype - FirstWord Pharma",
+   "summary": "FDA clears Pfizer, Arvinas' oral PROTAC degrader for breast cancer subtype FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZTVFQbUpWMEsxSXJaQjJFcTg5OUlDNUV6ZHFvLWNVTnJwRTRpOWlIQkNCLTc2REVaSFpMMUc1eHIxYjNFVUJCa0lXRkN6MTNWbXFZ?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "a2a211d4a9dd4d06",
+   "company": "Pfizer",
+   "title": "FDA approves Pfizer and Arvinas’ breast cancer drug despite underwhelming data - Endpoints News",
+   "summary": "FDA approves Pfizer and Arvinas’ breast cancer drug despite underwhelming data Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTdwWkpYc2pDU0htZDZ6czZaejJZQUZiVTM3QzdfYzNPNnhad1l2dTRVZU9tRVlqSnl6cjRHTzN1bnRXcUliVUx1Q2lWZjRVaVZELTJzaDVMc3c4cEVnX1h2MlRQTElGNHc3LVAzVWtlaTJxUlRsLURKak5XcDMxNTN5Y3hWRnF6bUM2WUNCSU8wdnZDZWtzbWllbGcwOU1NaWRR?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "4c4c375109797813",
@@ -6408,6 +6947,28 @@
    "first_seen": "2026-12-04T01:35:49Z"
   },
   {
+   "id": "a4132c0adb9648e9",
+   "company": "Pfizer",
+   "title": "Relay Therapeutics Unveils Zovegalisib Triplet Data, Signs Pfizer Supply Deal for Phase III Plan - Yahoo Finance",
+   "summary": "Relay Therapeutics Unveils Zovegalisib Triplet Data, Signs Pfizer Supply Deal for Phase III Plan Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2dfaWVLV2tNYTZveWJ1cHRrODk2bm90THlxbTFJSFg1OWpBY0RCYnNWY3MtRXRDdVRBY2xTVHZfYXRyMXo2TnhJU2ltT2FablhFdlFBaVlmd1NBdzdrcHdKNkREMlREa2NiakFPMTBwNHFueGM3N0RTZ0V0N2VzbG5BU0JtVkhOVlFFcVlPd21jcnpPc0FSVlpVZTJyejVWZ2xHUFljNGdzYUJYT1lvMVh3MTdIUQ?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "d595829f15428133",
+   "company": "Pfizer",
+   "title": "Pfizer at ASCO 2026: Expanding the Oncology Pipeline - Oncodaily",
+   "summary": "Pfizer at ASCO 2026: Expanding the Oncology Pipeline Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ydlRtUnZQcFF3aFgtaGNJWV9uWDMzQjVmM1U3SmRDTHpHZFgtSkpTaVRhbkZEeGpHZXRXWDNLc1ZTNE54ak82aEUtQi1xanhRamR6XzNUaVM?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "outlet": "Oncodaily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "b95bd0b92fdafc8b",
    "company": "Roche",
    "title": "Roche Earnings: Raising Our Valuations as Broad Giredestrant Launch in 2027 Comes Into Focus - Morningstar",
@@ -6507,6 +7068,17 @@
    "first_seen": null
   },
   {
+   "id": "ab1587db14d3766c",
+   "company": "Pfizer",
+   "title": "Lucy Liu’s Cancer Misdiagnosis Inspires Her to Promote Pfizer’s Early Screening Campaign - Cancer Health",
+   "summary": "Lucy Liu’s Cancer Misdiagnosis Inspires Her to Promote Pfizer’s Early Screening Campaign Cancer Health",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZDNlM3I0ekVnMFhOUW5WV2dBdkZBZDVCWVR5ejF6MjJYejNpdElBOTczOTBPTVhpaXFSeU05c3F0d05zdGN5NEp0YllodXRsd2pRLWl5QllSOWhEUWpxZTBsei1rSTJJdmUyb3hXdDhJN2RGeFBHR01yUnlXRjhsR25DVS0zOTJwdlhSM1ZjdEVtUkh4ZlNraTdFcU5yamR4UjIzXzM3amZfVXZGaktDdUJPMm4tNnM?oc=5",
+   "published": "2026-04-14T07:00:00Z",
+   "outlet": "Cancer Health",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "3841f149359fe9ef",
    "company": "Celcuity",
    "title": "Is Celcuity (CELC) Still Attractive After Its Strong One Year Share Price Rally - Yahoo Finance",
@@ -6584,6 +7156,28 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
+   "id": "0650f2b532a93313",
+   "company": "Pfizer",
+   "title": "Pfizer Atirmociclib Shows PFS Benefit in Breast Cancer - AllSci",
+   "summary": "Pfizer Atirmociclib Shows PFS Benefit in Breast Cancer AllSci",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQjlrbWNaT1lYMjgwYUUwak5qYlVRV0U1X2xkVUhlYVVhcjZuLXhJZjBuWTM1ZTZ2ZDEtVnBLTWs0eGkwbG40WWt1VW84Tzk1SXN4R1ZvTWR0aXl4dm1ZSkNlUnBtbVZsTTJZaE1vZXB1UlJMa2hyclcyai0tUjh2RHN4bEV1QU5ENVNpdV9ZMW83R2ctSFVlYkhveWhfZHgxMHkwMUczM1VLeUowc3lJLXh0RUFrQVJtRlA1bjR4VQ?oc=5",
+   "published": "2026-03-30T07:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "b8cba08558487793",
+   "company": "Pfizer",
+   "title": "Pfizer's atirmociclib cuts progression risk by 40% in second-line metastatic breast cancer trial - AllSci",
+   "summary": "Pfizer's atirmociclib cuts progression risk by 40% in second-line metastatic breast cancer trial AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQelJjNzdjQTF3aU5aaVNuZFdzakVRRkxvbTZRd1VjSTRNMkRhdklhMVlpUmdjSFpFNnFsSnpaQm1kR2xVSUZuOHFHTzV0cGQ3YUpCc2xNZ0hFcGVJeG5ETVlCR0l4Ui1ra2d5aDV1WjNiNUhWNnZKQjRjN1Y5QjdGOG9lekEtMUtkVWE1MUVIUmdOSGpEYmVsRnY4RXVoUWNhR2J0X2tnbzVNdlk0TU5rVHFYVHJWTk5tWm84QVZ5MFBBUQ?oc=5",
+   "published": "2026-03-30T07:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "274dac41fb3806c2",
    "company": "Celcuity",
    "title": "Why Celcuity Stock Popped Today - The Motley Fool",
@@ -6650,6 +7244,17 @@
    "first_seen": "2026-11-28T09:39:37Z"
   },
   {
+   "id": "7ffcab13175792f7",
+   "company": "Pfizer",
+   "title": "Pfizer’s oral CDK4 inhibitor shows promise in second-line breast cancer - Clinical Trials Arena",
+   "summary": "Pfizer’s oral CDK4 inhibitor shows promise in second-line breast cancer Clinical Trials Arena",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXN1RVptVDZkVV9XRjF0MEpXTmEwUzVMeGkxekNuS21jaTh0T01TMHA3OGdhTUZSSF9zYVFnR003NTFPQnF0dFZPdGF2aDA4Mk5tUFZOOGhYYzIwa2VpUzAtUHhEYVRjeGlaYmFhT3p2NHgzZlZxSHoySmhIVnE3eUF5cnEyb3BtblQ2VnQ0eFZ3c1cySUl1SEN5TzhBRERVRjJzM1Vzb3NlSDRPX0tCNk9B?oc=5",
+   "published": "2026-03-18T07:00:00Z",
+   "outlet": "Clinical Trials Arena",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "ddec7b7ddefaf152",
    "company": "Olema Oncology",
    "title": "Olema Oncology to Present Preclinical Data for Palazestrant and OP-3136 at the 2026 AACR Annual Meeting - Olema Oncology",
@@ -6670,6 +7275,72 @@
    "outlet": "Pfizer",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T17:44:19Z"
+  },
+  {
+   "id": "29837e1140deb0ca",
+   "company": "Pfizer",
+   "title": "Pfizer's hotly tipped breast cancer prospect delivers phase 2 win - Fierce Biotech",
+   "summary": "Pfizer's hotly tipped breast cancer prospect delivers phase 2 win Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTdMeGk4UEwwV25BS0EwTHN5YnhkX3o4RFJsWUJnanp4V2FhRndleVZGM3NKaGpGelAzSHplRVJaRUJLaUlrNTV0RGduY0V6WFZiWm5pZndJV1NUX20xT0JwaFFrMXdOeW9ud0tPcGY0dk1Ha0VaOE8zY3BNY2gwX2R0RzZLSktDTDNiU0pvX2xXbEhLWnpvMmR4YzQzZTNqMnFISA?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "21612dc1b34de44c",
+   "company": "Pfizer",
+   "title": "With eyes on earlier treatment, Pfizer's CDK4 inhibitor notches second-line breast cancer win - FirstWord Pharma",
+   "summary": "With eyes on earlier treatment, Pfizer's CDK4 inhibitor notches second-line breast cancer win FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OcVlyTnVBLUpVdHp6QlJnVXo1ZjZldlhLdkRHaW8wd3lqeF9UbXpOdnd6RUk2cmYyU2JmYmREejBUcHJFMVpTOElvbUg1aEtnSEhv?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "44a0c7c150715f9a",
+   "company": "Pfizer",
+   "title": "Pfizer’s Ibrance successor moves forward with new study data - BioPharma Dive",
+   "summary": "Pfizer’s Ibrance successor moves forward with new study data BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEVBOWl2LWluc0FVQVhjWWNvajNDRnlhMndqYkpfSzE5VlQwNVpQMzk5R1R5YTJyajBSRXhUcGcxb0VPSUR0MmZEOW14emV4YkJwdlNxa0ZnT08tMDhhOEpnLWJNaFhCQjBmVjBhSkNUVjRvaUVhNDljTGFWeTk3QkM4LVg4ai0xS0VoT2pxUHNhUQ?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "ce48860c4b8723dd",
+   "company": "Pfizer",
+   "title": "Pfizer says experimental breast cancer drug cuts risk of disease worsening in mid-stage trial - Reuters",
+   "summary": "Pfizer says experimental breast cancer drug cuts risk of disease worsening in mid-stage trial Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLTFJWU5nTkhUaTI2aGVnNHZHMFBIcGlGd1BlVzVWYjNXRVlWUVVQMTZpb2FzdlRrd1llVS1wR1dBMlhiSFB0Q2ZZNXg3V2xiTEhsNFJvLVhQZ1lYVWFlYVRpc2F3MFlRSUpsT09RR1E5Z0MwUTFpOW94WTZCM1JkMzZNbXpLWjFtaTNRejh4Sklic3hNTjViQ052ODZ2X3hmWXljcGE4NFVIWnpHRlViM3BudmFXOFdrSHh6STEzeS1seGU4ZmZ1SDZKemo4R2VZcXJiOUJCVzcyeGs3bElxbQ?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "8a4afdbab1d33199",
+   "company": "Pfizer",
+   "title": "Pfizer’s Ibrance Heir Reduces Risk of Death in Phase 2 Breast Cancer Test - BioSpace",
+   "summary": "Pfizer’s Ibrance Heir Reduces Risk of Death in Phase 2 Breast Cancer Test BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeTdKeXI2TlNqRjJMUVY4cDB3VnBVRjRZVkg1LXU3bWlxVFltM09UUHZQcmVYYXZaMHZWSG95TUZXVnEzV2V3WmxlNXNJOUdmdVlpSzVONjB2UEZZaW9nTk9lRS1tZE8zeV9rLW41bUdET0xMNXlrazZLTmVGNUVhWmpZUDBxdzdEc09GMlJudERIT1B6VDR6SkpnX3JVMVltMl9xRzEzekpNVGFBY25zaUFTUFg?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "ff102429eec4ccdb",
+   "company": "Pfizer",
+   "title": "Pfizer’s next-gen breast cancer data; Bristol Myers’ PRMT5 candidate - Endpoints News",
+   "summary": "Pfizer’s next-gen breast cancer data; Bristol Myers’ PRMT5 candidate Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2FHa3EwdjhFZnR1Nnp0MTktejBYRE1QU3lVZVRpMFBRdzVfZ1NzVjRIR01mR29TQ2Mza0V0R3RRMW5OZllkOFdrQW0wTzRCWGVCQk1iZlJ6dXlyQTBaWjV5LVdWTFJkUFdfeW1vUXRkMnNzbF8tcmJZZGRCT2tpSkUxenR1ZTd3TVdfdWFLVlpuOGs?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "f98c1d581d12b296",
@@ -7022,6 +7693,17 @@
    "outlet": "Celcuity",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-20T12:31:11Z"
+  },
+  {
+   "id": "3dae6e5ca886edf8",
+   "company": "Pfizer",
+   "title": "New $5 million grant to IU will expand access to breast cancer diagnosis and care in Kenya - News at IU",
+   "summary": "New $5 million grant to IU will expand access to breast cancer diagnosis and care in Kenya News at IU",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDdpbzlMcUpOSWJwem92QVNRV00zVGh2ckZSNGgzUDZOVmdmMjY0enoyODJIbWtVRkxHMGVYU1FlZFg4T0p0My1zWmozTDFRU2lOZmQzU0VJRGZuSEpiWmxCSEFsQmtNMXBNLVVPZFBWa1F3aTVkUnpLUWJKOXhabGVRSkY1WjRCaVU0?oc=5",
+   "published": "2026-02-12T08:00:00Z",
+   "outlet": "News at IU",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "008bf6398b939ae5",
