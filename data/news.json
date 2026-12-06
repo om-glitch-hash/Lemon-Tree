@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:29:11Z",
+ "updated": "2026-12-06T20:25:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2380,6 +2380,17 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "7229157bff7ac763",
+   "company": "Roche",
+   "title": "FDA approves new oral breast cancer drug combo that cut progression risk 62%: 6 notes - Becker's Hospital Review",
+   "summary": "FDA approves new oral breast cancer drug combo that cut progression risk 62%: 6 notes Becker's Hospital Review",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0pjanlraG5DNXVZQUNFRmtoUUZVREhEWTZpeWZxT2VIZGdPaGZ6LWRtT1REa3dCc0plVGxKaVlnMmxYcWNrS3FGTDhOX2dWVDE5SnhqWlYyN2s5cTJVU0FJYmpaVTY0emJFaHdXcWRBYnRvWFFjeVBwSy1QSG9VUkV3bG9QNnJDTDNPS04tdEZjNkFPaDQ3RDI5T0xHQ0JZZ0FhRmExeXBfaHNfejRMYkd5ZmxlMHdOc3lVMk1PR2xGNVNpZnJ5WUZSOA?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Becker's Hospital Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T20:25:19Z"
   },
   {
    "id": "9f524befebb04621",
