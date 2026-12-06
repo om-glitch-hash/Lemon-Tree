@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:49:41Z",
+ "updated": "2026-12-06T17:35:25Z",
  "assets": {
   "Gedatolisib": {
    "company": "Celcuity",
@@ -9,7 +9,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Imlunestrant": {
    "company": "Eli Lilly",
@@ -19,7 +19,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Tersolisib": {
    "company": "Eli Lilly",
@@ -30,7 +30,7 @@
    ],
    "ok": true,
    "count": 11,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Giredestrant": {
    "company": "Roche",
@@ -40,7 +40,7 @@
    ],
    "ok": true,
    "count": 31,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Inavolisib": {
    "company": "Roche",
@@ -50,7 +50,7 @@
    ],
    "ok": true,
    "count": 37,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "GDC-4198": {
    "company": "Roche",
@@ -61,7 +61,7 @@
    ],
    "ok": true,
    "count": 5,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Palazestrant": {
    "company": "Olema Oncology",
@@ -71,7 +71,7 @@
    ],
    "ok": true,
    "count": 6,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "OP-3136": {
    "company": "Olema Oncology",
@@ -80,7 +80,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Elacestrant": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -90,7 +90,7 @@
    ],
    "ok": true,
    "count": 43,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "MEN2312": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -99,7 +99,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Camizestrant": {
    "company": "AstraZeneca",
@@ -109,7 +109,7 @@
    ],
    "ok": true,
    "count": 24,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Vepdegestrant": {
    "company": "Pfizer / Arvinas / Rigel",
@@ -120,7 +120,7 @@
    ],
    "ok": true,
    "count": 26,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Atirmociclib": {
    "company": "Pfizer",
@@ -130,7 +130,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Tegtociclib": {
    "company": "Pfizer",
@@ -140,7 +140,7 @@
    ],
    "ok": true,
    "count": 4,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Prifetrastat": {
    "company": "Pfizer",
@@ -150,7 +150,7 @@
    ],
    "ok": true,
    "count": 12,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Lasofoxifene": {
    "company": "LeonaBio / Sermonix",
@@ -159,7 +159,7 @@
    ],
    "ok": true,
    "count": 9,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Zovegalisib": {
    "company": "Relay Therapeutics",
@@ -169,7 +169,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "JS105": {
    "company": "Junshi Biosciences",
@@ -179,7 +179,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "SNV4818": {
    "company": "Novartis",
@@ -188,7 +188,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "ECI830": {
    "company": "Novartis",
@@ -197,7 +197,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "ARTS-021": {
    "company": "Avenzo Therapeutics",
@@ -208,7 +208,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "Samuraciclib": {
    "company": "Carrick Therapeutics",
@@ -218,7 +218,7 @@
    ],
    "ok": true,
    "count": 8,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "TOS-358": {
    "company": "Totus Medicines",
@@ -227,7 +227,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "GenSci145": {
    "company": "GenSci",
@@ -236,7 +236,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   },
   "BG-75202": {
    "company": "BeOne Medicines",
@@ -245,7 +245,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-06T16:49:41Z"
+   "checked": "2026-12-06T17:35:25Z"
   }
  },
  "trials": {

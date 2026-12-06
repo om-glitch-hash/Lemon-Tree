@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:49:41Z",
+ "updated": "2026-12-06T17:35:25Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5682,6 +5682,17 @@
    "first_seen": "2026-11-21T19:13:56Z"
   },
   {
+   "id": "2166eeecb39dc756",
+   "company": "Pfizer",
+   "title": "ASCO26: Celcuity punished as trial disappoints investors - pharmaphorum",
+   "summary": "ASCO26: Celcuity punished as trial disappoints investors pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLUYzRFlLWW9qS2F2WjBfRk1LMXY5R1ZDUFJoSUZQRXB2Q092eWlyeHdNNHpKUEZiTUZuVjRlODcxNVFxMkhRV3Y4Z2d3UXQ0VmhuSDZNS0UtN2laSGlKUVRYVjgxRnFFTWxLOFlTZmFhX21iSlYwa2VFbi1SUUdFd1hCejJ3WEcwclE?oc=5",
+   "published": "2026-06-03T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T17:35:25Z"
+  },
+  {
    "id": "48636b0536817bec",
    "company": "Roche",
    "title": "Roche’s Investor Event at ASCO 2026 - Roche",
@@ -8218,17 +8229,6 @@
    "summary": "Publications Arvinas",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJeG5wMmNicUN4YmM3dUtBUHdLMEVUb1lhTW1UMlZTRE85NmVIZFI4V3dSV2xveUVmS0t4T3dqOFdBdTB1R0xyWHpXZmhnaF93QmRfUk5IVHExUHF2WGc?oc=5",
    "published": "2025-12-06T22:48:22Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
-   "id": "b6a72b53f863b165",
-   "company": "Arvinas",
-   "title": "Congress Presentations - Arvinas",
-   "summary": "Congress Presentations Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14aFEwMmh0MDU1b3YycDJCajg5Mk9UV1RnTzlFTHgzdDRhRGFNRkJuNFBJQlBQcFcxUDYtdzN6Q0ZSaGM1Z0lHMGQwakJFbXN5eU1QVTktVVNyTk5UMVJFSnFrTWxuN1J5d013?oc=5",
-   "published": "2025-12-06T16:56:09Z",
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
