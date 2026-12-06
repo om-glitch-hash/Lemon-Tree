@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:35:25Z",
+ "updated": "2026-12-06T18:25:10Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -930,6 +930,17 @@
    "first_seen": "2026-11-23T23:16:56Z"
   },
   {
+   "id": "6a834fdedea4719c",
+   "company": "Avenzo Therapeutics",
+   "title": "News - Avenzo Therapeutics",
+   "summary": "News Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T17:26:27Z"
+  },
+  {
    "id": "c40bcd9bb2cae134",
    "company": "Roche",
    "title": "Roche's daily breast cancer pill wins FDA approval, prevents recurrence - FlipItMoney",
@@ -1370,17 +1381,6 @@
    "first_seen": "2026-11-28T18:03:47Z"
   },
   {
-   "id": "9a81be690d86ea79",
-   "company": "Roche",
-   "title": "Early Breast Cancer Approval Expands Giredestrant's Oral Solid-Dose Demand - PharmTech.com",
-   "summary": "Early Breast Cancer Approval Expands Giredestrant's Oral Solid-Dose Demand PharmTech.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHdSUVZWSG9DMElRSkdWQ3ItMFBGYUh4Vmh1QnduZjhJLWhfbk5ZV0pEaDdWV2hWNS1uYkRVS1E1Z0Rqd2xsTHNGTzZyQ0VWRXNXdmt0TjhQN2xWVGx6WnhGSnZsYWhEQ2Jya05WeEtNelk1cUpzVjNrb3hnSWR6SXFKVUVfNFdwV3B3UGlYb2M0SG5BS29uR21qVGxuRFFrZnpvUng1cw?oc=5",
-   "published": "2026-11-23T21:35:59Z",
-   "outlet": "PharmTech.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T22:16:04Z"
-  },
-  {
    "id": "c525b2e23cf78a4e",
    "company": "Avenzo Therapeutics",
    "title": "Investors - Events & Presentations - Avenzo Therapeutics",
@@ -1511,17 +1511,6 @@
    "outlet": "Quartz",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T19:25:06Z"
-  },
-  {
-   "id": "6a834fdedea4719c",
-   "company": "Avenzo Therapeutics",
-   "title": "News - Avenzo Therapeutics",
-   "summary": "News Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
-   "published": "2026-11-23T18:13:53Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T17:26:27Z"
   },
   {
    "id": "ed812bf08f48c7e8",
@@ -1687,6 +1676,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-11-23T17:12:46Z"
+  },
+  {
+   "id": "9a81be690d86ea79",
+   "company": "Roche",
+   "title": "Early Breast Cancer Approval Expands Giredestrant's Oral Solid-Dose Demand - PharmTech.com",
+   "summary": "Early Breast Cancer Approval Expands Giredestrant's Oral Solid-Dose Demand PharmTech.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHdSUVZWSG9DMElRSkdWQ3ItMFBGYUh4Vmh1QnduZjhJLWhfbk5ZV0pEaDdWV2hWNS1uYkRVS1E1Z0Rqd2xsTHNGTzZyQ0VWRXNXdmt0TjhQN2xWVGx6WnhGSnZsYWhEQ2Jya05WeEtNelk1cUpzVjNrb3hnSWR6SXFKVUVfNFdwV3B3UGlYb2M0SG5BS29uR21qVGxuRFFrZnpvUng1cw?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "PharmTech.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T22:16:04Z"
   },
   {
    "id": "5c456b99c975a1e5",
@@ -2085,17 +2085,6 @@
    "first_seen": "2026-11-21T20:01:54Z"
   },
   {
-   "id": "847fbe269c5204e5",
-   "company": "Roche",
-   "title": "Roche’s breast cancer pill Wilserdly approved in the U.S. - Seeking Alpha",
-   "summary": "Roche’s breast cancer pill Wilserdly approved in the U.S. Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnFYWVByLXl5MnZpeko2enJ5bllXTElYdVlTZGd2WVZrcXJ6dzNYUzQ5Tm0yQ21MRmN0SE8zam9wLXp3ZFVvcWtQSEV6bkxVMkdOeFU3ZGlTUFQzblF3S3JYQ1ZFbl9tRDF5SnR3SkM3TWhGX0hNc1dyM2VGVGViTQ?oc=5",
-   "published": "2026-11-17T12:36:15Z",
-   "outlet": "Seeking Alpha",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
    "id": "c1603c5022bc7a5c",
    "company": "Roche",
    "title": "Roche enters the SERD market with FDA approval in late-stage breast cancer - Endpoints News",
@@ -2125,6 +2114,17 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNC1qOWhPMzVhaTRfODBjaG01VVZBV2N4bGNoNzFxYmpZMS1VWUFKcVRIaExUVmhPUEpBRU9hUG83bWlYbWQyRkM1U3ZodnhPQWsyOEZLSjVaZXNfeHBaeDNBeXZLNHkySFFxT3VXeW5TOVpMWW45MHhrUTltUFFzR2Q1eEFPYjBrQmpXdXJCNjdEeWxmamhRQzFiQ1A0UDgyTE1sYmdzczZmUnRmM05INk9uTThwZw?oc=5",
    "published": "2026-11-17T10:30:10Z",
    "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "847fbe269c5204e5",
+   "company": "Roche",
+   "title": "Roche’s breast cancer pill Wilserdly approved in the U.S. - Seeking Alpha",
+   "summary": "Roche’s breast cancer pill Wilserdly approved in the U.S. Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnFYWVByLXl5MnZpeko2enJ5bllXTElYdVlTZGd2WVZrcXJ6dzNYUzQ5Tm0yQ21MRmN0SE8zam9wLXp3ZFVvcWtQSEV6bkxVMkdOeFU3ZGlTUFQzblF3S3JYQ1ZFbl9tRDF5SnR3SkM3TWhGX0hNc1dyM2VGVGViTQ?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
   },
