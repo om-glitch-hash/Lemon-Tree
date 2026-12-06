@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:13:52Z",
+ "updated": "2026-12-06T15:07:50Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -941,6 +941,17 @@
    "first_seen": "2026-11-23T23:16:56Z"
   },
   {
+   "id": "6a834fdedea4719c",
+   "company": "Avenzo Therapeutics",
+   "title": "News - Avenzo Therapeutics",
+   "summary": "News Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T17:26:27Z"
+  },
+  {
    "id": "c40bcd9bb2cae134",
    "company": "Roche",
    "title": "Roche's daily breast cancer pill wins FDA approval, prevents recurrence - FlipItMoney",
@@ -1522,17 +1533,6 @@
    "outlet": "Quartz",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T19:25:06Z"
-  },
-  {
-   "id": "6a834fdedea4719c",
-   "company": "Avenzo Therapeutics",
-   "title": "News - Avenzo Therapeutics",
-   "summary": "News Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
-   "published": "2026-11-23T18:13:53Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T17:26:27Z"
   },
   {
    "id": "ed812bf08f48c7e8",
@@ -5363,6 +5363,17 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "d6729a6b5670b6d8",
+   "company": "Pfizer",
+   "title": "FDA Approves Pfizer’s Breast Cancer Treatment - PharmTech.com",
+   "summary": "FDA Approves Pfizer’s Breast Cancer Treatment PharmTech.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWFI1cnlURkVhcHZ2XzF2UDZPTUxEeXV2RFpRYXhrX0xtUi1Sd21yNlNnT0U4Zk1sc19NNzNZRTdHSWZOMk14MG9uUUcyMXJsSE5CSW1sYlR6MGlXTVN1OGlxeDZrbzVKN1RySmp0Q3JUQ1JPWUJIMTUySmJlcGgxT0pn?oc=5",
+   "published": "2026-06-25T07:00:00Z",
+   "outlet": "PharmTech.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T15:07:50Z"
+  },
+  {
    "id": "1ebd94f78d1e97d2",
    "company": "Celcuity",
    "title": "Bernhard Lampert, Ph.D. - Celcuity",
@@ -6780,6 +6791,17 @@
    "outlet": "Endpoints News",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "08f37b0ede48286b",
+   "company": "Pfizer",
+   "title": "Arvinas Announces FDA Approval of VEPPANU (vepdegestrant) for the Treatment of ESR1m, ER+/HER2- Advanced Breast Cancer - Yahoo Finance",
+   "summary": "Arvinas Announces FDA Approval of VEPPANU (vepdegestrant) for the Treatment of ESR1m, ER+/HER2- Advanced Breast Cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWhfLU10Q3JIMmo3RURtOTdJcnB6SmgyM3o0bjJlbHlURHdTVFRLWXhRS00xdGNTYmdvSVNKN1hzYnZHczhOS0EtU29TMEYxN0FkdmhHa1lhVV9iWDdYYk5tLUZTWnEtejZfZHhfX0V2TGo0UXdHeUU2NncwZUNfcUNxRmZsMkJjeUZHOVZZWWRfM19tcDI2VEpWWF82QWFzaUxlN19HQUJ5Y0E?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T15:07:50Z"
   },
   {
    "id": "4c4c375109797813",
