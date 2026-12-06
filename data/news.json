@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:19:22Z",
+ "updated": "2026-12-06T23:11:14Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -8232,17 +8232,6 @@
    "outlet": "Pfizer",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T17:44:19Z"
-  },
-  {
-   "id": "26ce1f819fa5c1e6",
-   "company": "Arvinas",
-   "title": "Publications - Arvinas",
-   "summary": "Publications Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJeG5wMmNicUN4YmM3dUtBUHdLMEVUb1lhTW1UMlZTRE85NmVIZFI4V3dSV2xveUVmS0t4T3dqOFdBdTB1R0xyWHpXZmhnaF93QmRfUk5IVHExUHF2WGc?oc=5",
-   "published": "2025-12-06T22:48:22Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
   }
  ]
 }
