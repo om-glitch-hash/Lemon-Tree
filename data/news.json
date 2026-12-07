@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:12:43Z",
+ "updated": "2026-12-07T08:01:48Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -840,6 +840,17 @@
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-27T23:53:34Z"
+  },
+  {
+   "id": "86ac9a974c42358d",
+   "company": "Arvinas",
+   "title": "Arvinas: Why I'm Upholding Buy Rating Despite Recent Stock Declines (NASDAQ:ARVN) - Seeking Alpha",
+   "summary": "Arvinas: Why I'm Upholding Buy Rating Despite Recent Stock Declines (NASDAQ:ARVN) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSDJLRHZCTm5UZWY0ZzdqNDNVcGU0ZVQzS0YtSGR4Ui1aa2FPakx6aWlTXzhUTHZLcFpmVVJhUHBNVzdteHRfTkhtUU10dWxGWVh2aGF1dV8zaFlRYzItQWYwbXVwTEQybm12a0VkMlVxUVgyZFhraFpGa3lXRW1YbFkxUTlrTVVHMGliSk5YaWk4c01KREpPbkdaaC1EVHVhaGNleHYzOXAtUQ?oc=5",
+   "published": "2026-11-27T18:20:35Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
   },
   {
    "id": "30337e6e76ddb21c",
@@ -2910,6 +2921,17 @@
    "first_seen": "2026-12-04T01:35:49Z"
   },
   {
+   "id": "b630a843fbc7041c",
+   "company": "Pfizer",
+   "title": "Pfizer Q3'26 earnings: Second Elrexfio Phase III win, pipeline cuts, and raised full-year guidance - AllSci",
+   "summary": "Pfizer Q3'26 earnings: Second Elrexfio Phase III win, pipeline cuts, and raised full-year guidance AllSci",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazJwRHU0cE52dmtLTWV0RWVWS0NiZ19EN0JNcFliMmlUZHlJZTRCTlVoZ1RXOF9xMVhZUF80VGk4V194Y3p0RTA0bVE2LThpVnpfblZMXzI2R1FhUFg2TGhBZjJpRE9mVjRmcmpDdEdZbUp4a1JDbGhLTUQyWWx6Y1dwNEYyX1A4VzRBQlMtT0pPTy1fb3JUamJfRQ?oc=5",
+   "published": "2026-11-04T11:37:41Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
    "id": "1e59d30985cb03b8",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics to Participate at Upcoming Investor Conferences",
@@ -4417,6 +4439,17 @@
    "first_seen": "2026-11-30T09:55:06Z"
   },
   {
+   "id": "61d0cb5873b34bb8",
+   "company": "Arvinas",
+   "title": "Arvinas: Veppanu Approval Underlines Degrader Platform Promise - I'm Bullish (NASDAQ:ARVN) - Seeking Alpha",
+   "summary": "Arvinas: Veppanu Approval Underlines Degrader Platform Promise - I'm Bullish (NASDAQ:ARVN) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2lPRTRIVlM2V3lGRG8weUluVnVMbXhMNjN5RDR0aGNEdmdzd0lFYTNCeEw3TTBGYkpNa1BEMWtuOW1iOW1xelpRdEdmMHQ1SThycEkyajBrMUJQRzVQWlc1OGMzUmRuV3hlYnRCSlZkOVBiVXVzUHphaElSMlRBUlgwTU1HXzRMNVBtTnN0SlhlbUQyUHhRVVItOWpJc1NncUNNWGpJOWNLUFFLZndTUzV6VW40UQ?oc=5",
+   "published": "2026-08-28T07:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
    "id": "3fca05adbdfebdb4",
    "company": "Celcuity",
    "title": "Celcuity (CELC): Landmark Approval Collides With A Costly Launch - Yahoo Finance",
@@ -4877,6 +4910,17 @@
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T11:23:55Z"
+  },
+  {
+   "id": "820d0606d40835d5",
+   "company": "Arvinas",
+   "title": "Arvinas reports $249.7M Q2 revenue, $169.4M net income and guidance into H2 2028 - TradingView",
+   "summary": "Arvinas reports $249.7M Q2 revenue, $169.4M net income and guidance into H2 2028 TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaU4wbXNTQnB5MnZJRFF6dTlWNGd5OWpkNFBfZVZYMk5JTE9RZXJtR21JYmpOcUZQcWtBYjJ5R3pwb3g3OU1KbkdHOWlmMlVna216UGVrVTBTZmJVVTNNN1ZlVWU5RnVrSUx2aUFtVV90Mjl3RmRXWnZmcVRpZXpDN09Rc0RsT3pySVd0VDVZUXNmV1l4RklEdFdCWEN0S2szeUVXZm05ME05U1FScFNyeEQxdldsbkd4bDRkTG4yOUxwaWlKd3cyT0loLWxjVUFiTWFLbWpR?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
   },
   {
    "id": "158ef3a520d3c9db",
@@ -5517,6 +5561,17 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "03db7aa4d5253b71",
+   "company": "Arvinas",
+   "title": "Rigel Acquires First PROTAC Approval in $70M Deal - AllSci",
+   "summary": "Rigel Acquires First PROTAC Approval in $70M Deal AllSci",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZUNmTUU0UTl6UmtRYy1va0N2czhVNG9yNk90TmhXOFRkaGZJUllYMXVmcWlMX29LUzhxeVMwQ01ZcDdoWjFOVEhOeXkwV3Q5cTg3NHZZVzRvbUd2NERmSmY4LXNqQmF1aU5pSzJvaGExb3gwYTlrWjFEVXE0MmlIa0JCNGxiTHk4R2RycnM0LUVwZkpxcEtEek83OHB6RFpnTjFreVlCWFVjUjZ6T2tERF80QzZJSG9wWUo0OHhiQUpSWTQwQ3QzWThEMkxIZEFzQkpzZnNB?oc=5",
+   "published": "2026-06-17T07:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
    "id": "cf5c5447a75dc3de",
    "company": "Roche",
    "title": "Physician Views Preview: How quickly will oncologists adopt Roche's giredestrant in early-stage breast cancer? - FirstWord Pharma",
@@ -5548,6 +5603,17 @@
    "outlet": "yespress.io",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-28T09:39:37Z"
+  },
+  {
+   "id": "6cfc3c23969ffb24",
+   "company": "Arvinas",
+   "title": "Arvinas Sharpens Pipeline Focus After First PROTAC Approval, Eyes Key Trial Data - TradingView",
+   "summary": "Arvinas Sharpens Pipeline Focus After First PROTAC Approval, Eyes Key Trial Data TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbDRKeXFSUVB1eDZLUHNiWHZaZjhXVm5SbVJ2dFA1ZW5RcnJNcEp1UFJFOGFEYnpaUHZYbjViWmxlcjA5RllCZmpjVUxwczl4UUEtUkxMREFSb21uS1ZmTlFIMTVvUk9EcUZHS29ZYVBIZ1JlajBCXzlIWDc3SW83ZTlsN1RSQXJ0bHZhaHhJUFlxWGpKTWNoOVg5MHgtSjd0cmdBSTlfY2NDbGdLaVh4b19Vbk55emhHR3M5LUhJWkRtT0VWcXlmV2YwcFE3TnFqMzQ3RUZHNA?oc=5",
+   "published": "2026-06-05T07:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
   },
   {
    "id": "cb61d59c856d159c",
@@ -6353,6 +6419,28 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "063d558531c82def",
+   "company": "Arvinas",
+   "title": "Rigel Pharmaceuticals Enters an Exclusive Global Licensing Agreement with Arvinas and Pfizer for Veppanu | PharmExec - Pharmaceutical Executive",
+   "summary": "Rigel Pharmaceuticals Enters an Exclusive Global Licensing Agreement with Arvinas and Pfizer for Veppanu | PharmExec Pharmaceutical Executive",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXpwSEt0WGNHSXBrV3VtLXNWbEFIZl9kRzh1ZnJtc0JPS1A1TEw4NVhmbDZwaHBucDFlNkxlbWZqWWdyZ0tPYzVPZEstMHJSLUZ2YWFxSGFQUG9QMDd5VjFYc1lKUUNncXo1aUE2eGFzTlVXTnIwM3p1NG9CMlAyNzlsR1I1am9HUmpYeGNIeGp2M1h5amh2NU5tdV85V19NUzRpVkx0SS1lYWZLRXc?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "outlet": "Pharmaceutical Executive",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "f289ff426d355ba7",
+   "company": "Arvinas",
+   "title": "Rigel Pharmaceuticals (RIGL) Is Up 20.5% After Global VEPPANU Rights Deal With Pfizer, Arvinas - Has The Bull Case Changed? - Yahoo Finance",
+   "summary": "Rigel Pharmaceuticals (RIGL) Is Up 20.5% After Global VEPPANU Rights Deal With Pfizer, Arvinas - Has The Bull Case Changed? Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzgwVjAyNldDNlo4Tk4wZURIN0dvMVM0azBXOExMRnhLVzQ1QV9WWEpDRjRiUWhqQXU1UmNWaDhtUDhmaHhrZksxVnI2aFBPLW1BRWtjeVVkM3o3cjZXOHNJdnUwaVFHVnBPSVFYRXlzQTNGTEtJU3FoV0xNcm1MakZvU1IyamExSmk0YVBZZ2JFR1dmMkpQVTlEa1hUSTVya2c?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
    "id": "5f817131bd4adc7c",
    "company": "Olema Oncology",
    "title": "Olema Oncology Reports First Quarter 2026 Financial and Operating Results - Olema Oncology",
@@ -6452,6 +6540,72 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "ace749b4ba0328d1",
+   "company": "Arvinas",
+   "title": "Pfizer, Arvinas win $85M upfront in Rigel licensing pact for new breast cancer med Veppanu - Fierce Pharma",
+   "summary": "Pfizer, Arvinas win $85M upfront in Rigel licensing pact for new breast cancer med Veppanu Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTE1vZjN5dlZ5VTR1MHZLSHQybmhKSURlN044V1ZJTXJ0Xy0tTUMzNURnZzhkdWhhc1BMU29xNGJEbG13VHV2ZnRrektQSDVBUFNNbS1jTzl5bkNkdkhIYjIzNjI0WXo1NFV4aUcyeE5zZ2FBdXNLdUF3X0FDRWdVVmk4NUhOVHhEZ2FScFE1VUF2cnF0VkFFVFFqelRGRHpadW9ibTdaVy00N25Db1VmQWR5Q1NfRG5QNWtQSUVvdkFuYlBRWlE?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "66b74dd4e7c76af3",
+   "company": "Arvinas",
+   "title": "Arvinas, Pfizer find new partner for ‘Protac’ breast cancer drug - BioPharma Dive",
+   "summary": "Arvinas, Pfizer find new partner for ‘Protac’ breast cancer drug BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDJ4Y1V2VERNYlB3V240UG1Za0R0YlRjQVFhc3JGTmlLa3Q3RXdFWnZzX2VLOUgtMng0YV92UldrSUZrTFk5bnBhd2RaUzVncUNTSTItRmVPV3o2ZWJJNFRRN0hZeXJHQWwtLTlFNFBoZzZ0N1Qwelh1Y2JlbVFFeC1lWlFYQlpZN2YxMlRIdWxXLXdwVUZwNWZndWcxQkRSNVFrbHF0MA?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "497405d1c10e76cf",
+   "company": "Arvinas",
+   "title": "Rigel strikes licensing deal for Pfizer and Arvinas' breast cancer drug - Reuters",
+   "summary": "Rigel strikes licensing deal for Pfizer and Arvinas' breast cancer drug Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9ick5FRTVoV3JNRWtDbnluT2xFNTZSdERTU1l3NUhkT1MwaWEwZ3lGaHZveWdoSGc1cmswZXBoMm53TFY2OTU5ajBWX1FfSFdUdWY1UWRGMW1xVGlfU0dGTkdqcE9pM1dob2FwVGpucWpfdnJtajFXOVJOYXlhUUp6N2Rmd2VjY1RSbVUtMUZ3SDAtQTkzOHB0Sk9sVUlRbGgxY0tEMmVNOXF5VzRwYUhTY0dVUQ?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "d96dc3cae54a2430",
+   "company": "Arvinas",
+   "title": "Arvinas and Pfizer Enter into a Transaction with Rigel Pharmaceuticals for the Exclusive Global Rights of VEPPANU (vepdegestrant) - Yahoo Finance",
+   "summary": "Arvinas and Pfizer Enter into a Transaction with Rigel Pharmaceuticals for the Exclusive Global Rights of VEPPANU (vepdegestrant) Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0Z5amF4ZXFUT1lxaE1MblphTXNVbkhZQkFSMzFMdTFrclpFQVdRS25uWGhIeFVfSTROb0pFUlVmOEdMVWpwb3BLNUpQdFgzZTJfcFNDLVJxZFhlc1hRSFRYM2pqMEVzbUlFOGxZUVpINXhoTG12SUxfbTBxTEhfTEpPbUpVaUl1ZXNTOURicVZOa2xhRjJVMjg5UWk2WVVBUlpOVnNMMFZPNG8?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "16b3942310076363",
+   "company": "Arvinas",
+   "title": "Arvinas: FDA Approval Validates The Platform, But Does Not Signal Near-Term Profitability - Seeking Alpha",
+   "summary": "Arvinas: FDA Approval Validates The Platform, But Does Not Signal Near-Term Profitability Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnlneGMxeDRTcFhuZ01PdUN3dm1valF2bGg1SFM3SU1mcHcxbjZZWVZBcExLTVlXZDljd19FU2hhNmVxdnEtZDNZUlI2RzJGaTZMUmQzLVRoang2ZnNzcVB6M05NcFM1ZE9ZYzR2UkdVNGJ3aWVlbW03UWZBbVpQS2J6Y2lUNmZPcUR2RVhjYkloeHZYMjVRa21pUXJrNnNUWnJDM2JLaHFMa0N3a1dvOTBVcTdrc0JXMVBGQ01QZDRvMk9OeUdV?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "16b1093f8508e5ba",
+   "company": "Arvinas",
+   "title": "Rigel Enters Exclusive Global Licensing Agreement for VEPPANU™ (vepdegestrant), an oral PROTAC, for the Treatment of 2L+ ER+/HER2-, ESR1m Advanced or Metastatic Breast Cancer - PR Newswire",
+   "summary": "Rigel Enters Exclusive Global Licensing Agreement for VEPPANU™ (vepdegestrant), an oral PROTAC, for the Treatment of 2L+ ER+/HER2-, ESR1m Advanced or Metastatic Breast Cancer PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQdWMwVWVOMklXanY5Y2EwNUlUeWpiT2V3bjBHRHB4d1lvUllUSmExSnBMdERVdXRQajlDb2xlQXg5SDBjUnE2LVctMUpfZHQ3TXhZMl9heDdtWkdxMkFUaEl2S0F0bVpJWmo2RzF0emlpSmVUc3RrZ0xPODhpanVsQVhZQm41UUlZMXg0cUtaWEtVNnU4WFFHWmR3cW1Zc1BHcHJQNXhmaUYxMFQ3RW9WSXhobFJnZ3RNZ3A0Rkh1TnhuMHVXLV9taW1IVkNaMFdFUlhtVEZyWU9EZGtwSGE1TnpkamNzc2ZRQjA0QmN1MEdqTE1pcnJkQk15SVI1dkYyd0gxTG0xcnhNdE9Cbm04dHZYclhqOWNrSUZybzNXNmE1UjFKbGt1YVlWWDVsbjZNUTBUd2Y5NlhjLV8xYTN6ajlLRQ?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "PR Newswire",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
    "id": "ba6827acf1b51cd4",
    "company": "Pfizer",
    "title": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org",
@@ -6527,6 +6681,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "b18a4b1f7a08b484",
+   "company": "Arvinas",
+   "title": "Yale-led technology receives FDA approval for breast cancer treatment - YaleNews",
+   "summary": "Yale-led technology receives FDA approval for breast cancer treatment YaleNews",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFNTSzVYcG81Z0ljd0ExOFlWVURCS2NqUkwtQ0tqOWxDWFppOXdoLU5JVGtRV2g4RUFWUFZVU21fbkctcXBtaGI0UEZ2UU1LLXJDZ1FpOTlpdWNzSVN1aHIwRDFua1Bqb3QyZjRTcWdadXB4ZUFHR2QzY3JnSkVIRWFFdHhNU0w3Vmd3M0tFT2lOb1d2T2FaYU94NFR2em8?oc=5",
+   "published": "2026-05-07T07:00:00Z",
+   "outlet": "YaleNews",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
   },
   {
    "id": "f1541ac8abe865f9",
@@ -6628,6 +6793,39 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "73436b7c6071fd4f",
+   "company": "Arvinas",
+   "title": "FDA clears Pfizer, Arvinas’ novel breast cancer therapy despite mixed data - BioSpace",
+   "summary": "FDA clears Pfizer, Arvinas’ novel breast cancer therapy despite mixed data BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1BzNFlocld3bUpXVDZZNS1VLVA0ZHEwVGwzcEk1NnRDdjE1d0NualFNaTZGVnFTSDh3YnNoRm1fY01VTFktelBwdnpuSlZNQVNMTHNFU0w4RkthRTZtbDZSWm9YajlGa0ZDcUV5cl92bkpIS0dJTTM3blpBRUhGeUZjTUcxenRtck9OblVxRmRfNlpDak1sU1JTS1lmSHhTbWxn?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "d5062dbd2ab77e53",
+   "company": "Arvinas",
+   "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "41e2b747188817b0",
+   "company": "Arvinas",
+   "title": "Guardant Health Receives FDA Approval for Guardant360® CDx as a Companion Diagnostic for Arvinas and Pfizer’s VEPPANU (vepdegestrant) for Patients with ER+/HER2- Advanced Breast Cancer with ESR1 Mutations - BioSpace",
+   "summary": "Guardant Health Receives FDA Approval for Guardant360® CDx as a Companion Diagnostic for Arvinas and Pfizer’s VEPPANU (vepdegestrant) for Patients with ER+/HER2- Advanced Breast Cancer with ESR1 Mutations BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNY1JoV3BGLVU5c0xmclc0al9tS2R4YjBKU0V5YTJqQmFfaFNmWE45al93SEp1cTBIdWV1SXhaWGVwR3Zuc2F4blAxYUViUHpWb1ZzYjdseW5MR1VIOThDWWM2dU9HSFl5ZEhwNDJtX01UYW5BNnpjV3BJYnBHV2lyVUc3U1lWeHpjTFNRMkNkRmFDMVU2anhxSHJnY0FyOHV0WFJVM0JVcXdBaU9zTW9pdXFQRTQ4MTRaNFBwVk8wNWh3eUMzV3NtamhfVDh4TDZvc2liUWZ3S0JhQ3ZvOWdGaVNMZkEzYVQteURDRzVhQ1RiYXJ4T044LXU3bmxPbVQyM01Ld1FFVjU4NEdqb3JkN2lORkRaWnhoVlpIZzV5bjNfdzJ2Nm1XVlBhN1BsTzJvZzFTOVR0dmJUeDBpS3d0VUtaT3ZQZ19FTE95Snd4eUFfRnNBbVdxSF93?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
    "id": "03aae2246c5ebbf6",
    "company": "Totus Medicines",
    "title": "Totus Medicines to Present Interim Phase 1b Clinical Data for TOS-358… - Totus Medicines",
@@ -6648,6 +6846,28 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "0a0f318691a23924",
+   "company": "Arvinas",
+   "title": "FDA nod for Arvinas and Pfizer’s Veppanu - The Pharma Letter",
+   "summary": "FDA nod for Arvinas and Pfizer’s Veppanu The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41MVNBVXA4Y19fMnlweUtUQlVYaFV5SjRUbzduT1lOU09IaUtad2luc3hWS1ZlcHMyQVBfNVktSGVXamVmaEtLcW5wdklnd1ZXaGdhTHNLazhEcGRxOVFzUlI2Mzg1UEFWcEJzb1JPem9icnE0OTZaOUZn?oc=5",
+   "published": "2026-05-02T07:00:00Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "be13d757aceb2a18",
+   "company": "Arvinas",
+   "title": "US FDA approves Pfizer, Arvinas' breast cancer drug - ETPharma",
+   "summary": "US FDA approves Pfizer, Arvinas' breast cancer drug ETPharma",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRV8ycy1hOFRESVRtdUIzaTMwaTE3NFhycnNXdVBkLTQ5VlQxaWJqbTFka2M1bTFsYkN4Umo1ZVJVZmpGb2l2V0dlOU5ZbTBKLU05SFFjeEZZaDgzMnBrajAtRTkxNGV2ZUR2X3NUdFFQTkxXNXR6OTYtemIxX055ckFZZUJ0SXdYUDJoajFGYWg3OUdDMmkwdjhLYjNsYlhxVFpEMVY2c0Vzd0l2ZGd6bDdEM0lVQnJ2dzN6VUtIb25TMjJSRmVJeVAxTVJWd3VtcEHSAdcBQVVfeXFMUC1lTTdGRURuclVESmdvZzUyMm1ibm1xeFRkdHYwaWFqWVBvT01PSWNFWUt1VkV1eXV1dExYNDZxUnN5ejdFY3ZJQTRwTmU2NG5nejNobERQclJZSlFYQzl5d2h1UVZSRjRuRGZtamJwcFlSNWhEeS1wckhDbGREaXZaaDUtamhVQ1JnZzJjNkprV2k0NnlmUGNCOUZHZkU3LThxY2FweHdQVV9xV2pmdEpNaE5DTm5iQWxaNTVaSWdqd0xmLUhsRHp4QzRaeE9EcGFQcGF3VVE?oc=5",
+   "published": "2026-05-02T07:00:00Z",
+   "outlet": "ETPharma",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
   },
   {
    "id": "12581c80444857d4",
@@ -6824,6 +7044,72 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T15:07:50Z"
+  },
+  {
+   "id": "6532c2a2e441d19b",
+   "company": "Arvinas",
+   "title": "Arvinas’ ‘Protac’ breast cancer drug cleared by FDA - BioPharma Dive",
+   "summary": "Arvinas’ ‘Protac’ breast cancer drug cleared by FDA BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS01lV0VHSzh1VkJSZVBpeDBYR3dwYzNnWUl5ekNKeXZERlZ2b0gwazBtS2ZaX0xUOEhGWXNTalljcUIzQ2llcElDTkNOcGJpUzg1SVhZRFpveHhDUy0xaHQwaWhxNDF5UnVSdnJWR2JIbjg4ZFc2M3FtUjJZYUhCT1R5OEVjZ1p1eXVwbWpzWjVSU1I3TlBHdTRKTFlOUjRYeTE5dWFGNWU?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "869f4c69527d9d0a",
+   "company": "Arvinas",
+   "title": "FDA hands Pfizer, Arvinas’ Veppanu early approval for breast cancer subtype - Fierce Pharma",
+   "summary": "FDA hands Pfizer, Arvinas’ Veppanu early approval for breast cancer subtype Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcm96WGFKMUhJdkkxeXlPMEFUYzlKeU5IWUp0emJjZFJueWUyek1NLVY2aTNBbFJOTnBBaXp2Y2JsVjU4V2Fic3lrQTRfR3NHSDVpS3MyNG9yaDFvVkY5YkhKa21ic2lNWklCOUFFV2ltc1ZwUVo4dDA1Skl2aGRsV25wLUhfd3g4TC1wSFJYY0otUDBNcVdNRzVSSjZ3cUNCU3pXV083bWQ?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "cb669376e3b69547",
+   "company": "Arvinas",
+   "title": "US FDA approves Pfizer, Arvinas' breast cancer drug - Reuters",
+   "summary": "US FDA approves Pfizer, Arvinas' breast cancer drug Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1JyLWY4QXFONjhRRkJRNUlWbDJ1R0lIdmg5bTh2S25OT2o0M3VPTXZicTNyVWpPdXF4RlJOSTJxMWZRYjJfd3MtMVYxeHF4RXB0Tmtrb0xleHVvU1hqeXFqeEdVZ0l1MW82WWJhRW9tN0sxanV2YkZKVThCaDdrOUtFZUctRm5CSGE4Vjd5UDIzNFhOQ0J5cFhQLUVXYzRoU0x2NmJsS1pTSklvU0JnWTJUZ0tuRTdlOGZwTjZn?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "17c5c9b31b593faa",
+   "company": "Arvinas",
+   "title": "FDA clears Pfizer, Arvinas' oral PROTAC degrader for breast cancer subtype - FirstWord Pharma",
+   "summary": "FDA clears Pfizer, Arvinas' oral PROTAC degrader for breast cancer subtype FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZTVFQbUpWMEsxSXJaQjJFcTg5OUlDNUV6ZHFvLWNVTnJwRTRpOWlIQkNCLTc2REVaSFpMMUc1eHIxYjNFVUJCa0lXRkN6MTNWbXFZ?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "1e52f1f6d9b34e8a",
+   "company": "Arvinas",
+   "title": "FDA approves Pfizer and Arvinas’ breast cancer drug despite underwhelming data - Endpoints News",
+   "summary": "FDA approves Pfizer and Arvinas’ breast cancer drug despite underwhelming data Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTdwWkpYc2pDU0htZDZ6czZaejJZQUZiVTM3QzdfYzNPNnhad1l2dTRVZU9tRVlqSnl6cjRHTzN1bnRXcUliVUx1Q2lWZjRVaVZELTJzaDVMc3c4cEVnX1h2MlRQTElGNHc3LVAzVWtlaTJxUlRsLURKak5XcDMxNTN5Y3hWRnF6bUM2WUNCSU8wdnZDZWtzbWllbGcwOU1NaWRR?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "64a9fbe4b2f0231c",
+   "company": "Arvinas",
+   "title": "Arvinas Announces FDA Approval of VEPPANU (vepdegestrant) for the Treatment of ESR1m, ER+/HER2- Advanced Breast Cancer - Yahoo Finance",
+   "summary": "Arvinas Announces FDA Approval of VEPPANU (vepdegestrant) for the Treatment of ESR1m, ER+/HER2- Advanced Breast Cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWhfLU10Q3JIMmo3RURtOTdJcnB6SmgyM3o0bjJlbHlURHdTVFRLWXhRS00xdGNTYmdvSVNKN1hzYnZHczhOS0EtU29TMEYxN0FkdmhHa1lhVV9iWDdYYk5tLUZTWnEtejZfZHhfX0V2TGo0UXdHeUU2NncwZUNfcUNxRmZsMkJjeUZHOVZZWWRfM19tcDI2VEpWWF82QWFzaUxlN19HQUJ5Y0E?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
   },
   {
    "id": "4c4c375109797813",
@@ -7585,6 +7871,17 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
+   "id": "4dc4ed1f1d187e84",
+   "company": "Arvinas",
+   "title": "New CEO at local biotech firm is leading shift to early-stage drugs - Yale Daily News",
+   "summary": "New CEO at local biotech firm is leading shift to early-stage drugs Yale Daily News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXFuTjFQRGZydnNJaHZCZjVQVzFpTVVkcmxyVkJJX1k0Tl9pamdSTWlWNFZNUGo1LTJPQnhvS3ZUZnRtYlJLNUVEMVk4M2FjbkRnUGhqWmhDYXNUZ0RMNmNyTDkxSzZ4Tkstb1dtQ05sRWNDb2ZxOTc1YzNSV2FUbkl6MUh0a05qWFNuUy05MFh1amU0anhELVlCZEF6YVRtWEpWXw?oc=5",
+   "published": "2026-02-25T08:00:00Z",
+   "outlet": "Yale Daily News",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
    "id": "418b430afe2d6429",
    "company": "AstraZeneca",
    "title": "97 $58.7bn - AstraZeneca",
@@ -7902,6 +8199,17 @@
    "outlet": "Lilly Trials",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "1428ecf251cc9ced",
+   "company": "Arvinas",
+   "title": "Rigel Pharmaceuticals, Inc. Common Stock (RIGL) Stock Price: Nov 27 Close $45.68 - Gotrade",
+   "summary": "Rigel Pharmaceuticals, Inc. Common Stock (RIGL) Stock Price: Nov 27 Close $45.68 Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zYUpUalBOenFLX3lPVEtqdkY2LS1kY0RRc0VGWGt1Y3FFM3NFMnFOWnNzWEI4Sk5Qemo5LWNsOUZ0M0FVNTBNTmsyc3ItSENkNk1WLXgwMA?oc=5",
+   "published": "2026-01-13T02:21:28Z",
+   "outlet": "Gotrade",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T08:01:48Z"
   },
   {
    "id": "6212f6ac64888ca5",
