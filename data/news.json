@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:34:34Z",
+ "updated": "2026-12-07T10:53:01Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -7539,6 +7539,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T15:08:30Z"
+  },
+  {
+   "id": "c6b77400c0295169",
+   "company": "Pfizer",
+   "title": "Pfizer’s breast cancer therapy demonstrates 40% efficacy - Новости GxP",
+   "summary": "Pfizer’s breast cancer therapy demonstrates 40% efficacy Новости GxP",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0ZKcnlEZ3BsajkzLU0yV1U3eUpBbHFFR1IzSExSQmd2ZzhGSmtjN0VkeHhtd0daZ0ppaTN6T1lkLUNPcEVoa0VZdTg3U2ZoWjZIa2ZLZHZTX3NRTXJUY1NkU0N6b1NEc3hrd21YcmpnX2x5Y29VNGhEbTFKdmI0R1FicGZLUEx1TTBNMHQyNNIBjwFBVV95cUxNV0ZKcnlEZ3BsajkzLU0yV1U3eUpBbHFFR1IzSExSQmd2ZzhGSmtjN0VkeHhtd0daZ0ppaTN6T1lkLUNPcEVoa0VZdTg3U2ZoWjZIa2ZLZHZTX3NRTXJUY1NkU0N6b1NEc3hrd21YcmpnX2x5Y29VNGhEbTFKdmI0R1FicGZLUEx1TTBNMHQyNA?oc=5",
+   "published": "2026-03-19T07:00:00Z",
+   "outlet": "Новости GxP",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T10:53:01Z"
   },
   {
    "id": "c543261b73780418",
