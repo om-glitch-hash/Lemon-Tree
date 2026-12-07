@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:45:22Z",
+ "updated": "2026-12-07T20:00:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3579,6 +3579,17 @@
    "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "3631f8176e4688b5",
+   "company": "Pfizer",
+   "title": "Pfizer’s TUKYSA Regimen Receives FDA Approval as Front-Line Maintenance Treatment for HER2+ Metastatic Breast Cancer - finchannel",
+   "summary": "Pfizer’s TUKYSA Regimen Receives FDA Approval as Front-Line Maintenance Treatment for HER2+ Metastatic Breast Cancer finchannel",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPS2xRZnJoY2kzRUdXVFhrOWFrdFdWT1lmQldTWU40ZzVISEpYVWlwejAyZ2xvVDV3a1JJSHBkMVVYNWRRV0hvM19qNlZXOUN1VjRYT3YwWGx5OVJNUGpBQ21UTjg0amtmR1FvdGVNYXZuTV9GUlVGd2JjRWNqdXlzVDFYNkh6QXcyYjVUc3JKMFBwUTVMU0lwREtEZkJyaFdyNGFRQkZFUGxuWS1mRlIyVVVQTngyd0xUZ0xVZnNFUHZqZUlUdlF4TGpsYm1IVy0zWl9sajRONjFLUml6cThpdVVBZ2RSQzdFaDVmaXFQWG4xZnhWVzBlWU1XOA?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "finchannel",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T20:00:27Z"
   },
   {
    "id": "a242ca1acc57cbdd",
