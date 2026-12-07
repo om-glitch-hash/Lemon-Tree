@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:04:36Z",
+ "updated": "2026-12-07T14:32:06Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -6373,6 +6373,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "61cb4ea29b4d8433",
+   "company": "Arvinas",
+   "title": "Rigel Pharmaceuticals Inks Breast Cancer Drug Deal With Arvinas, Pfizer - Yahoo Finance",
+   "summary": "Rigel Pharmaceuticals Inks Breast Cancer Drug Deal With Arvinas, Pfizer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUpXczVEX19JVHlzMkNsTlIyVkl3WjlKUWdfUUZvbW5DNkFkZXZ0aUlZZC10bTlPUU5lMzVkQnp6TTJSaEd5UVVwX2duU05scVRPUktySlVjaUpjZk10U0hRYUhXako5ZWxwdlhpX0pVd3lfUlhkVjFMS0tuUWNBck9CWHM2b2lrZ0J4T01VbVRaMlp2cFo1ck5fVzJFUFpkTWwzQ2l4QUF1NkRCUGc?oc=5",
+   "published": "2026-05-15T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-07T14:32:06Z"
   },
   {
    "id": "798539976d2f776e",

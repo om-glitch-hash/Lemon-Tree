@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:04:36Z",
+ "updated": "2026-12-07T14:32:06Z",
  "assets": {
   "Gedatolisib": {
    "company": "Celcuity",
@@ -9,7 +9,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Imlunestrant": {
    "company": "Eli Lilly",
@@ -19,7 +19,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Tersolisib": {
    "company": "Eli Lilly",
@@ -30,7 +30,7 @@
    ],
    "ok": true,
    "count": 11,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Giredestrant": {
    "company": "Roche",
@@ -40,7 +40,7 @@
    ],
    "ok": true,
    "count": 31,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Inavolisib": {
    "company": "Roche",
@@ -50,7 +50,7 @@
    ],
    "ok": true,
    "count": 37,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "GDC-4198": {
    "company": "Roche",
@@ -61,7 +61,7 @@
    ],
    "ok": true,
    "count": 5,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Palazestrant": {
    "company": "Olema Oncology",
@@ -71,7 +71,7 @@
    ],
    "ok": true,
    "count": 6,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "OP-3136": {
    "company": "Olema Oncology",
@@ -80,7 +80,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Elacestrant": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -90,7 +90,7 @@
    ],
    "ok": true,
    "count": 43,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "MEN2312": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -99,7 +99,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Camizestrant": {
    "company": "AstraZeneca",
@@ -109,7 +109,7 @@
    ],
    "ok": true,
    "count": 24,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Vepdegestrant": {
    "company": "Pfizer / Arvinas / Rigel",
@@ -120,7 +120,7 @@
    ],
    "ok": true,
    "count": 26,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Atirmociclib": {
    "company": "Pfizer",
@@ -130,7 +130,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Tegtociclib": {
    "company": "Pfizer",
@@ -140,7 +140,7 @@
    ],
    "ok": true,
    "count": 4,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Prifetrastat": {
    "company": "Pfizer",
@@ -150,7 +150,7 @@
    ],
    "ok": true,
    "count": 12,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Lasofoxifene": {
    "company": "LeonaBio / Sermonix",
@@ -159,7 +159,7 @@
    ],
    "ok": true,
    "count": 9,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Zovegalisib": {
    "company": "Relay Therapeutics",
@@ -169,7 +169,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "JS105": {
    "company": "Junshi Biosciences",
@@ -179,7 +179,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "SNV4818": {
    "company": "Novartis",
@@ -188,7 +188,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "ECI830": {
    "company": "Novartis",
@@ -197,7 +197,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "ARTS-021": {
    "company": "Avenzo Therapeutics",
@@ -208,7 +208,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "Samuraciclib": {
    "company": "Carrick Therapeutics",
@@ -218,7 +218,7 @@
    ],
    "ok": true,
    "count": 8,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "TOS-358": {
    "company": "Totus Medicines",
@@ -227,7 +227,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "GenSci145": {
    "company": "GenSci",
@@ -236,7 +236,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   },
   "BG-75202": {
    "company": "BeOne Medicines",
@@ -245,7 +245,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-07T13:04:36Z"
+   "checked": "2026-12-07T14:32:06Z"
   }
  },
  "trials": {
@@ -1637,7 +1637,7 @@
    "start": "2018-03-30",
    "primary_completion": "2030-09-30",
    "first_posted": "2018-02-06",
-   "last_update": "2026-11-06",
+   "last_update": "2026-12-07",
    "enrollment": 1132,
    "first_seen": null,
    "changed": null,
@@ -2197,7 +2197,7 @@
    "start": "2021-10-07",
    "primary_completion": "2028-02-28",
    "first_posted": "2021-06-18",
-   "last_update": "2026-09-10",
+   "last_update": "2026-12-07",
    "enrollment": 176,
    "first_seen": null,
    "changed": null,
@@ -2360,7 +2360,7 @@
    "start": "2021-01-18",
    "primary_completion": "2032-09-25",
    "first_posted": "2020-10-19",
-   "last_update": "2026-09-04",
+   "last_update": "2026-12-07",
    "enrollment": 920,
    "first_seen": null,
    "changed": null,
@@ -2452,7 +2452,7 @@
    "start": "2021-10-22",
    "primary_completion": "2030-08-31",
    "first_posted": "2021-06-18",
-   "last_update": "2026-11-06",
+   "last_update": "2026-12-07",
    "enrollment": 542,
    "first_seen": null,
    "changed": null,
@@ -2786,7 +2786,7 @@
    "start": "2026-03-11",
    "primary_completion": "2028-03-31",
    "first_posted": "2025-12-17",
-   "last_update": "2026-11-06",
+   "last_update": "2026-12-07",
    "enrollment": 100,
    "first_seen": null,
    "changed": null,
@@ -4499,7 +4499,7 @@
    "start": "2020-11-12",
    "primary_completion": "2027-05-28",
    "first_posted": "2020-11-25",
-   "last_update": "2026-09-21",
+   "last_update": "2026-12-07",
    "enrollment": 702,
    "first_seen": null,
    "changed": null,
@@ -5295,10 +5295,10 @@
     "Metastatic Breast Cancer (HR+/ HER2-)",
     "Metastatic Colorectal Adenocarcinoma"
    ],
-   "start": "2026-11-09",
+   "start": "2026-11-18",
    "primary_completion": "2030-03-22",
    "first_posted": "2026-10-27",
-   "last_update": "2026-11-25",
+   "last_update": "2026-12-07",
    "enrollment": 268,
    "first_seen": null,
    "changed": "2026-11-25T13:27:07Z",
@@ -6366,7 +6366,7 @@
    "start": "2025-08-20",
    "primary_completion": "2028-08",
    "first_posted": "2025-05-31",
-   "last_update": "2026-08-10",
+   "last_update": "2026-12-07",
    "enrollment": 380,
    "first_seen": null,
    "changed": null,
