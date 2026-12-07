@@ -2,8 +2,8 @@ name: Update competitor news
 
 on:
   schedule:
-    - cron: "2-59/5 * * * *"   # every 5 minutes at :02, :07, :12... (off the busy :00/:05 marks; GitHub can still delay or skip runs)
-  workflow_dispatch:           # "Run workflow" button for an immediate refresh
+    - cron: "7 * * * *"        # hourly backup only; the 15-minute runs are triggered by cron-job.org
+  workflow_dispatch:           # used by cron-job.org every 15 min, and the "Run workflow" button
   push:
     branches: [main]
     paths: ["companies.yaml", "scripts/**", "index.html", ".github/workflows/**"]
