@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:00:44Z",
+ "updated": "2026-12-08T16:15:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3645,6 +3645,17 @@
    "outlet": "finchannel",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-07T20:00:27Z"
+  },
+  {
+   "id": "bf7c3eb85a8c0fe7",
+   "company": "Pfizer",
+   "title": "FDA Approves Tukysa Plus Trastuzumab and Pertuzumab as First-Line Maintenance Treatment for HER2-Positive Metastatic Breast Cancer - PharmExec.com",
+   "summary": "FDA Approves Tukysa Plus Trastuzumab and Pertuzumab as First-Line Maintenance Treatment for HER2-Positive Metastatic Breast Cancer PharmExec.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXhheEFyaG9Zb2xQb2V1ZTZpZ1cyLUY0T0UxN014S2FMQUt3Y1doWGJaR0pTaWRmZGhpX0xzY3ZySjRhT04zeUtKV0JHcktSdFUzc2xHamRJbmRqMVRvTl90clVXRjlieF9aX05aT3R1NTBpWU55ZG5HTlJiRUZSTjlYcGgweG1ZRy01QUdaYVp2VkJ0TVhCOXNYa0k2WFpkX201elpTLWc1MENOcTltMHh3?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "PharmExec.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T16:15:21Z"
   },
   {
    "id": "a242ca1acc57cbdd",
