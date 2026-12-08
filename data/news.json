@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:45:17Z",
+ "updated": "2026-12-08T04:00:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -818,6 +818,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-30T09:55:06Z"
+  },
+  {
+   "id": "ba6827acf1b51cd4",
+   "company": "Pfizer",
+   "title": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org",
+   "summary": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More Breast Cancer.org",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "outlet": "Breast Cancer.org",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "0a6cb80d141e8298",
@@ -6670,17 +6681,6 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-08T00:30:35Z"
-  },
-  {
-   "id": "ba6827acf1b51cd4",
-   "company": "Pfizer",
-   "title": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org",
-   "summary": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More Breast Cancer.org",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5",
-   "published": "2026-05-11T19:13:19Z",
-   "outlet": "Breast Cancer.org",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "b26c8c657196a3cd",
