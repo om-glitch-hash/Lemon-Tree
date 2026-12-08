@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:00:26Z",
+ "updated": "2026-12-08T12:15:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -6538,6 +6538,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "d613f52a1b2be5b5",
+   "company": "Pfizer",
+   "title": "Rigel Pharmaceuticals (RIGL) Is Up 20.5% After Global VEPPANU Rights Deal With Pfizer, Arvinas - Has The Bull Case Changed? - Yahoo Finance",
+   "summary": "Rigel Pharmaceuticals (RIGL) Is Up 20.5% After Global VEPPANU Rights Deal With Pfizer, Arvinas - Has The Bull Case Changed? Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzgwVjAyNldDNlo4Tk4wZURIN0dvMVM0azBXOExMRnhLVzQ1QV9WWEpDRjRiUWhqQXU1UmNWaDhtUDhmaHhrZksxVnI2aFBPLW1BRWtjeVVkM3o3cjZXOHNJdnUwaVFHVnBPSVFYRXlzQTNGTEtJU3FoV0xNcm1MakZvU1IyamExSmk0YVBZZ2JFR1dmMkpQVTlEa1hUSTVya2c?oc=5",
+   "published": "2026-05-13T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T12:15:21Z"
   },
   {
    "id": "5f817131bd4adc7c",
