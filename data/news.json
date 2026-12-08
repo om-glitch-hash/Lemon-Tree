@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:30:25Z",
+ "updated": "2026-12-08T09:45:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3491,6 +3491,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "4caaaefa3dca1898",
+   "company": "Pfizer",
+   "title": "Pfizer’s Tukysa regimen wins another FDA approval - The Pharma Letter",
+   "summary": "Pfizer’s Tukysa regimen wins another FDA approval The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVzJJQnZzM1FqUU1KLU1ENjQ4TzBvSjRKNzU1aDdTWlVvSEpSc2pQRnlfWFU5X0tLVDg1ZVFyb0ZDdFR0Nk9mUENYU2J4Qm9WZ3BQV1luTFdvaTlGRk9CTFg4TXVVZDJ1Rk9qLW1TbjZsaGdINkJteVJOeGJCX05CTWNCOXhvbWNqdVlabkNKeU9nYUQwWjk4?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T09:45:18Z"
   },
   {
    "id": "17a392cb1702f1cf",
@@ -7891,6 +7902,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "e8f739c4fa72fd11",
+   "company": "Pfizer",
+   "title": "Roche's oral SERD flunks phase 3 trial in 1st-line breast cancer, raising questions of mechanism's limits - Fierce Biotech",
+   "summary": "Roche's oral SERD flunks phase 3 trial in 1st-line breast cancer, raising questions of mechanism's limits Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTHBmelBqVXVIdWtsekkzZVdvTktDV29MdzY3ZnN2cFd6aHEwQ0JTTzBJNVVqTkpaN3VFeVJOZTkzYm1TZ1pMdXJXb2JDRjBsTE16emNKS3R0VlU2OE50dHNIZnFqSTFubmRTTmd6aktjOGJxaVdONU9fVjNIZmlYN1M1S2ZoLWtXY3l5OVMzRHBYRjlzSDFmejc1UDFrZFFTZEE?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T09:45:18Z"
   },
   {
    "id": "e9a8d6e0b15a0e88",
