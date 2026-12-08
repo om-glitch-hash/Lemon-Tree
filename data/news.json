@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:15:19Z",
+ "updated": "2026-12-08T18:30:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -7704,6 +7704,17 @@
    "outlet": "The Motley Fool",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-05T21:12:13Z"
+  },
+  {
+   "id": "7e156ab2868f2a03",
+   "company": "Pfizer",
+   "title": "Pfizer’s Oncology And Immunology Wins Shift Focus Beyond COVID Revenues - Yahoo Finance",
+   "summary": "Pfizer’s Oncology And Immunology Wins Shift Focus Beyond COVID Revenues Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNERGeWN4dUdGYkJpRkJWa3pneDhXd09CdXE3NTJpQlp0MmVhVFFwSXZxT2V1QUxvVmNwaXVXZWJLVlAwSGZLUmRIYXYtcVdheDBDTGxsaUIzdUFvVFVwdlh3cE1hQ1FZei1KeGlQNy10aUlvWmxjbWNSREVJVHNvN0RhN09HU1h1WVdRbE5JMFVlQ2JpN0ZSYXpTT2Z6bFNIRXIzVEhJWDVnQQ?oc=5",
+   "published": "2026-03-26T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T18:30:23Z"
   },
   {
    "id": "3f490776ee26e71b",
