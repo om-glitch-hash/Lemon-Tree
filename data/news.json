@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:00:30Z",
+ "updated": "2026-12-08T20:03:53Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "b97ee9ac33d5cbb0",
+   "company": "Roche",
+   "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - Roche",
+   "summary": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer Roche",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Bay1Lc2VROVItWlF4RXZPLWtXWTB4dlVEaldQVHlqYWNfZTRTVTd3YnRqSnVoTlpqSUNHcFdlY2FDNTB5ckJrUnFkQ3RCVW0tSC1feGk1azdnU0I1MEVLcjFDeHdmdw?oc=5",
+   "published": "2026-12-08T18:08:20Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-08T20:03:53Z"
+  },
   {
    "id": "129802c13896dd2e",
    "company": "Relay Therapeutics",
