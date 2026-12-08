@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:30:24Z",
+ "updated": "2026-12-08T17:45:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -598,6 +598,17 @@
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-08T11:30:23Z"
+  },
+  {
+   "id": "fe35a8f45d774e4f",
+   "company": "Genentech (Roche US)",
+   "title": "Genentech SABCS 2026 Data Reinforce the Role of WILSERDLY (Giredestrant) As a Potential New Standard of Care in Early-Stage ER-positive Breast Cancer",
+   "summary": "",
+   "link": "https://www.gene.com/media/press-releases/15147/2026-12-08/genentech-sabcs-2026-data-reinforce-the-",
+   "published": "2026-12-08T12:00:00Z",
+   "outlet": "",
+   "method": "newsroom page (scraped)",
+   "first_seen": "2026-12-08T17:45:19Z"
   },
   {
    "id": "0deace3ca8c07c9c",
