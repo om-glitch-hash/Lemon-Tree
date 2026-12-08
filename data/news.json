@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:45:20Z",
+ "updated": "2026-12-08T14:59:58Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -593,8 +593,8 @@
    "company": "Relay Therapeutics",
    "title": "Corporate Conference Call and Webcast: Vascular Anomalies Clinical Data and Regulatory Update - Relay Therapeutics",
    "summary": "Corporate Conference Call and Webcast: Vascular Anomalies Clinical Data and Regulatory Update Relay Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1BSenQ2WmtXQTlLU3JRRUh1ZVhwaVkxdV9wbVB1Sm1pVEFqc3A4ZnA1NkhCWTdFZkQ2TzFyUG81N3RQT2JmNUZfa0Q2MDNPLWJmYWtaQVhGYkN1V3NPZ1dzV21BU1VGcjhqSV9UYVRhZVhremk5UzV6SFJfbjhpTjhWQkJZZVVreTIxZlhueEhkdGpacVB6Zk9paHNhV2xOTjRPZm51SG1HVmFvbnlNZlZGQjFZZHBpU3c?oc=5",
-   "published": "2026-12-07T18:27:37Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS204S2MwSG5BM0pQSV9vMW45eVpmQ0Z0NE92OC10V2lway1HcWZlYlRrQ04tZF9mR1lZWUtWRElkVlpDeTdYU1VQYWE1ZXFxeThwOTVWTy1DSVMydkt0b3ZnZGZ3SUdMRlNaS1Q5MUVsVGN6d0ZVXzRLMHI0YkU1U2FQUGwxU3F2ekhsejlKazF3MENVd3RRaUF5QW5haGcyQ2tydmRVOFIzNVZIejVnNkgtcTlUOEZFYVpN?oc=5",
+   "published": "2026-12-08T12:12:42Z",
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-08T11:30:23Z"
@@ -4296,6 +4296,17 @@
    "first_seen": "2026-11-23T10:12:57Z"
   },
   {
+   "id": "4d753d756348cd85",
+   "company": "Arvinas",
+   "title": "Arvinas (ARVN) Just Made Protein Degrader History With FDA Nod - Yahoo Finance",
+   "summary": "Arvinas (ARVN) Just Made Protein Degrader History With FDA Nod Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSXFGRW5LSVYtaUtNTmFteks0NTJDU0owVDJ6SUNwWlZGZU1zM1JNeC0zeXVoY1lkMjBRZkNzR2owYjdOMy1wdXdoZ2x0eUg0TzJHdnNYRDR0WV80S2xEcmNZaWNEaDZULUlIRXQwYm80aV9KdXJObnN3eVJWTUxFOUd4RFVMWTFXZGtJMVpLaVVTelc3aGc?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-08T14:59:58Z"
+  },
+  {
    "id": "ad5c6750ff541b26",
    "company": "AstraZeneca",
    "title": "FDA approves AstraZeneca’s Etcamah combo for advanced breast cancer - Pharmaceutical Technology",
@@ -4833,6 +4844,17 @@
    "outlet": "LeonaBio",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "b07ca300b8d82f8a",
+   "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
+   "title": "LeonaBio to Highlight Lasofoxifene in ER-positive (ER+), HER2-negative, ESR1-mutated Metastatic Breast Cancer at DAVA Oncology’s 4th Summit on Breast Cancer - Yahoo Finance",
+   "summary": "LeonaBio to Highlight Lasofoxifene in ER-positive (ER+), HER2-negative, ESR1-mutated Metastatic Breast Cancer at DAVA Oncology’s 4th Summit on Breast Cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0dqMlpmWXFraXRrbTRCdjNrYTE4UDA5S1pweU02VUtpb1paT0NRaFNYRjY1WTJNTjdRNHQ3Rld0c2tZRWV4R3RKQ3dtQ0lIbkJEaHlsakU0bFBiUW9XZ2k0SDlZRjN2Wk1SQlZkZVI2eC0xallvQk5ITTNuazlpX2Vqb0dOa1NXQWNEUVdTa1k3LVVsS1pUV1pZajFWbmZ3VEFfTkw0VQ?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-08T14:59:58Z"
   },
   {
    "id": "361e9ee023e4a5c2",
