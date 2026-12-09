@@ -18,7 +18,7 @@
   "method": "newsroom via Google News (site:) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.celcuity.com/\", \"https://ir.celcuity.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-12-09T10:45:18Z"
+  "checked": "2026-12-09T21:30:23Z"
  },
  "Avenzo Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Aavenzotx.com&hl=en-US&gl=US&ceid=US:en",
