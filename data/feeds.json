@@ -21,11 +21,11 @@
   "checked": "2026-12-08T08:00:23Z"
  },
  "Avenzo Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aavenzotx.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:) (own feed blocked)",
-  "filter": false,
+  "feed": "https://avenzotx.com/feed/",
+  "method": "newsroom rss (configured)",
+  "filter": true,
   "sig": "[\"https://avenzotx.com/\", \"https://avenzotx.com/feed/\", null, null, null]",
-  "checked": "2026-12-08T11:15:19Z"
+  "checked": "2026-12-09T00:15:20Z"
  },
  "Rigel Pharmaceuticals (Veppanu commercial rights)": {
   "feed": "https://www.rigel.com/investors/news-events/press-releases/rss",

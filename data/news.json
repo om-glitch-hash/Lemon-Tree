@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:00:27Z",
+ "updated": "2026-12-09T00:15:20Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -7011,6 +7011,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "61fff8fc550af460",
+   "company": "Arvinas",
+   "title": "USFDA Approves Pfizer-Arvinas Breast Cancer Drug Veppanu for ESR1 Mutation Patients - Medical Dialogues",
+   "summary": "USFDA Approves Pfizer-Arvinas Breast Cancer Drug Veppanu for ESR1 Mutation Patients Medical Dialogues",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUEdaZ0RlUUhzT1RRVDZtRzBHV1VleURldFNFU29DRGc3c25BMUd6SlZKeFZYSzRtNldpenI1el8zQktXYmFhRVJ1dnB5LV9oX1lMcDB5YzFRMGxGVnkxY29YYlRXVG1WTlZUZE13UG0xcEJ0cG0yQzBVM0p5My1XMGdYVjdXLU5FMXpzOUlKeXBzaTVTZjhEcVFNRTB1VVJkNlgyWGtnSlN2bHJZTFJsdnBVZFJOUXpONk9nYmZfUVBFWjFRZGN0a1Y3TWxkaHFSWEE2OHln0gHbAUFVX3lxTFA5Z3lHb1FtLUx5ZVBhSmNISC1ESWtqb3VvNG4zamg0Rm1LYjNQWVhCeDJpWkJ1Znd3SktjOVZmZUR5NVpBeVJ4djhwcnkxSGFYVVRYMmIxM2R5VW9sQVpUNG9YdTdMaFczY2l3SzVHVHJFdkNKZEQ4d1JzNEd2blFmWFZsVXhRVHlSZi1vWTUwcGRCQWpPcXF2RjhqUjVhdUI0SVRnbzJfRnBITnZHWXZEbG1IZ3NiX1lwOWh1bUdxMzg2bjEtNXdtV09uakY4NW9Idko0NVVEbG9RWQ?oc=5",
+   "published": "2026-05-03T07:00:00Z",
+   "outlet": "Medical Dialogues",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-09T00:15:20Z"
   },
   {
    "id": "03aae2246c5ebbf6",
