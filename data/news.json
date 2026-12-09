@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:15:19Z",
+ "updated": "2026-12-09T04:30:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1502,6 +1502,17 @@
    "first_seen": "2026-11-23T23:16:56Z"
   },
   {
+   "id": "294ba1344fffb22a",
+   "company": "Avenzo Therapeutics",
+   "title": "Scientific Posters & Publications - Avenzo Therapeutics",
+   "summary": "Scientific Posters & Publications Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WanhmQmRKQVVfVU9zbmtRc2x5eGtWOGlJTFVTYW5HLTY0VzJpQU9MVjY0WEEyV0JiYVV1Y3ctMW9KYkxlUC1KRUUzcEpZTS1FUDFFQ3lVX3NiVVQwajRnbnlCWQ?oc=5",
+   "published": "2026-11-23T20:07:45Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T09:34:19Z"
+  },
+  {
    "id": "2fd9f446cea37ff5",
    "company": "Roche",
    "title": "US FDA approves Roche's breast cancer pill for early-stage patients - ARYnews.tv",
@@ -1610,17 +1621,6 @@
    "outlet": "SRN News",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-26T06:13:00Z"
-  },
-  {
-   "id": "294ba1344fffb22a",
-   "company": "Avenzo Therapeutics",
-   "title": "Scientific Posters & Publications - Avenzo Therapeutics",
-   "summary": "Scientific Posters & Publications Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WanhmQmRKQVVfVU9zbmtRc2x5eGtWOGlJTFVTYW5HLTY0VzJpQU9MVjY0WEEyV0JiYVV1Y3ctMW9KYkxlUC1KRUUzcEpZTS1FUDFFQ3lVX3NiVVQwajRnbnlCWQ?oc=5",
-   "published": "2026-11-23T17:51:19Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T09:34:19Z"
   },
   {
    "id": "a1c1c7022c0bee67",
@@ -6111,17 +6111,6 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
-   "id": "a34ed47f6492d8b7",
-   "company": "Roche",
-   "title": "Untitled - Roche",
-   "summary": "Untitled Roche",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkdlT1A1MUk1dWFmVnVhN1pwZWVvMlNlOS02M3dDUG9mcXB4aVh6b2dBWndEc0RFc2FXemlLY0M0OVI5c3ZmNDlYemk4RGdKQWtWeVJjeW4wazVYaDhyUDVBcmFwMEFDTjZYeW56eHRWZXhUdG1RNU9qaVNEemhlRUQzRUwxU1FQMHNzUldURkVIQllZODZMZkdLWQ?oc=5",
-   "published": "2026-06-02T07:00:00Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "28b40bea80e503ec",
    "company": "Genentech (Roche US)",
    "title": "FDA Accepts New Drug Application for Genentech’s Giredestrant in ER-Positive Early-Stage Breast Cancer, the First and Only Oral SERD With Positive Phase III Results in the Curative Setting",
@@ -8408,6 +8397,17 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "a34ed47f6492d8b7",
+   "company": "Roche",
+   "title": "Untitled - Roche",
+   "summary": "Untitled Roche",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSHQtdkt5ZXdUX3BHbklhT3hzSkFsUWRPOEplOGVoM0xoVl9qeWJEOENXRmpxc21oV2RLeVJGUEV1Wk05cDBTX2I0al9BYkZ1Y0lwTjVmNUZpTTYzVjBGYTlqdEg2ZnQyS0RQVzhjVQ?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "1c1f55cad9d104b7",
