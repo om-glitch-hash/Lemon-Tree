@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:45:21Z",
+ "updated": "2026-12-09T05:00:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1502,6 +1502,17 @@
    "first_seen": "2026-11-23T23:16:56Z"
   },
   {
+   "id": "294ba1344fffb22a",
+   "company": "Avenzo Therapeutics",
+   "title": "Scientific Posters & Publications - Avenzo Therapeutics",
+   "summary": "Scientific Posters & Publications Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WanhmQmRKQVVfVU9zbmtRc2x5eGtWOGlJTFVTYW5HLTY0VzJpQU9MVjY0WEEyV0JiYVV1Y3ctMW9KYkxlUC1KRUUzcEpZTS1FUDFFQ3lVX3NiVVQwajRnbnlCWQ?oc=5",
+   "published": "2026-11-23T20:07:45Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T09:34:19Z"
+  },
+  {
    "id": "2fd9f446cea37ff5",
    "company": "Roche",
    "title": "US FDA approves Roche's breast cancer pill for early-stage patients - ARYnews.tv",
@@ -1610,17 +1621,6 @@
    "outlet": "SRN News",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-26T06:13:00Z"
-  },
-  {
-   "id": "294ba1344fffb22a",
-   "company": "Avenzo Therapeutics",
-   "title": "Scientific Posters & Publications - Avenzo Therapeutics",
-   "summary": "Scientific Posters & Publications Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WanhmQmRKQVVfVU9zbmtRc2x5eGtWOGlJTFVTYW5HLTY0VzJpQU9MVjY0WEEyV0JiYVV1Y3ctMW9KYkxlUC1KRUUzcEpZTS1FUDFFQ3lVX3NiVVQwajRnbnlCWQ?oc=5",
-   "published": "2026-11-23T17:51:19Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T09:34:19Z"
   },
   {
    "id": "a1c1c7022c0bee67",
