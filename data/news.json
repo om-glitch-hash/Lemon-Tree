@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:00:29Z",
+ "updated": "2026-12-09T13:15:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "c00e39e1b7e7b803",
+   "company": "Rigel Pharmaceuticals (Veppanu commercial rights)",
+   "title": "Rigel Presents New Clinical Data Highlighting the Potential of VEPPANU™ (vepdegestrant) Following Prior SERD Treatment and as Combination Therapy with Palbociclib at SABCS 2026",
+   "summary": "",
+   "link": "https://www.rigel.com/investors/news-events/press-releases/detail/454/rigel-presents-new-clinical-data-highlighting-the-potential",
+   "published": "2026-12-09T13:05:00Z",
+   "outlet": "",
+   "method": "newsroom rss (configured)",
+   "first_seen": "2026-12-09T13:15:19Z"
+  },
   {
    "id": "bd8150a1c6892bdb",
    "company": "Menarini Group / Stemline Therapeutics",
