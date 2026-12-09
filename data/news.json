@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:45:25Z",
+ "updated": "2026-12-09T09:00:29Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "bd8150a1c6892bdb",
+   "company": "Menarini Group / Stemline Therapeutics",
+   "title": "Menarini Group Presents Data from Expanding Breast Cancer Portfolio at the 2026 San Antonio Breast Cancer Symposium Including Elacestrant (ORSERDU®) and Investigational KAT6A/B Inhibitor MEN2312",
+   "summary": "",
+   "link": "https://www.menarini.com/en-us/news/news-detail/menarini-group-presents-data-from-expanding-breast-cancer-portfolio-at-the-2026-san-antonio-breast-cancer-symposium.html",
+   "published": "2026-12-09T12:00:00Z",
+   "outlet": "",
+   "method": "newsroom page (scraped)",
+   "first_seen": "2026-12-09T09:00:29Z"
+  },
   {
    "id": "6078696321139b6a",
    "company": "Roche",
