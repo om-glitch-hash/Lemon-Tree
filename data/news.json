@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:45:21Z",
+ "updated": "2026-12-10T03:00:25Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5614,6 +5614,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-23T05:54:41Z"
+  },
+  {
+   "id": "d6d658ddb27c057e",
+   "company": "Arvinas",
+   "title": "Vepdegestrant (ARV-471), a PROTAC® ER degrader, in people with ER+/HER2- advanced breast cancer - Arvinas",
+   "summary": "Vepdegestrant (ARV-471), a PROTAC® ER degrader, in people with ER+/HER2- advanced breast cancer Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmItSWhkU2Z3SVAyclFaeHpKZ3YzeFVzalRMRDFjZVhxUy0yN01UWnVXV0NldFp0clZmVlN0cnliSXcwbW1rODJjVTZvNnNjaHhhVjZOTVhRVGJ3M1hNeXd0dC1kbVRKRTcxVUxuOFlCTVVaTkd3aW9xN093TUVjUndrZw?oc=5",
+   "published": "2026-07-23T14:35:56Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-10T03:00:25Z"
   },
   {
    "id": "3f41e17f8d6c8eca",
