@@ -11,7 +11,7 @@
   "method": "news search (newsroom not indexed) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://leonabio.gcs-web.com/\", \"https://leonabio.gcs-web.com/rss/news-releases.xml\", null, null, [\"lasofoxifene\", \"ELAINE\", \"breast\", \"Sermonix\"]]",
-  "checked": "2026-12-10T16:45:19Z"
+  "checked": "2026-12-10T23:45:29Z"
  },
  "Celcuity": {
   "feed": "https://news.google.com/rss/search?q=site%3Acelcuity.com&hl=en-US&gl=US&ceid=US:en",
@@ -77,7 +77,7 @@
   "method": "newsroom via Google News (site:) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.arvinas.com/\", \"https://ir.arvinas.com/rss/news-releases.xml\", null, null, [\"vepdegestrant\", \"Veppanu\", \"VERITAC\", \"TACTIVE\", \"breast\", \"estrogen receptor\", \"ER+\", \"Rigel\"]]",
-  "checked": "2026-12-10T16:45:19Z"
+  "checked": "2026-12-10T23:45:29Z"
  },
  "BeOne Medicines (ex-BeiGene)": {
   "feed": "https://beonemedicines.com/newsroom/",
