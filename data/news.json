@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:00:24Z",
+ "updated": "2026-12-10T05:15:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -6276,6 +6276,17 @@
    "first_seen": "2026-12-08T18:15:19Z"
   },
   {
+   "id": "b25ff576a6e4fa07",
+   "company": "Pfizer",
+   "title": "FDA clears Pfizer's Ibrance for 'double positive' breast cancer - FirstWord Pharma",
+   "summary": "FDA clears Pfizer's Ibrance for 'double positive' breast cancer FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XM3NicXFjU1Bxb1pvUmZpVTlJV0szMVZPZm1HS2w2V2Y2WUVleEo3OE5TWGpyOU1Za2lxYnk3V2YyTmVvQmVVVkQ1U2VNS0N2cFRj?oc=5",
+   "published": "2026-06-24T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T05:15:18Z"
+  },
+  {
    "id": "cef9728bba63ba93",
    "company": "Relay Therapeutics",
    "title": "Ingrid Abrahamsen is Starting a New Position at Relay Therapeutics as Vice President of Clinical Operations - Oncodaily",
@@ -6555,7 +6566,7 @@
    "company": "AstraZeneca",
    "title": "Camizestrant combination delayed time to first progression by 55% and to second progression by 37% in patients with advanced HR-positive breast cancer with an emergent ESR1 tumour mutation in SERENA-6 trial - AstraZeneca",
    "summary": "Camizestrant combination delayed time to first progression by 55% and to second progression by 37% in patients with advanced HR-positive breast cancer with an emergent ESR1 tumour mutation in SERENA-6 trial AstraZeneca",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTmJGU0RWUmR1TVpIc0ZlUFkwbC1pQ2xydmNjWGdpV0dMT240M3dsNllXSE1TREtwUnp1bWx2YXJJZXZ3Sy14NFliaHlkdFJaT1pCbkViRkpWMDBDV0p4OXVHNFdkTWRTaHVjS2phRUFlWUpqdjhBWWRoajR4U2ZKREVvT2l6cGc0N0lZX2U4UlhGVW15S1RyU0djcWRNYnhVR2VpWVJmOTFzT3dVTENWb1ZsT1g1MW82SEwwdWhXN05BdWxuUHhUYnRaVUY2eHJlZ3ZPaU0wZGItR1VhcDVMbEpaaDJWckF6QzI5eTB6b01DYzNUMzlj?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNTldzbXROTjZwcE5kdV9WMDBUd243ZGpjRm9odmFOaGdMUVlIbXhTYlRZMUw5enQ3anVYRUZ1ZmVZdzBPOXpybE5RRDVfeFlHSzFwMU92Rlg1S3ktTkxITTZWZTNjelBqeHQ4Y1k5S0pkdU5UWG1DUmxxUUZxdnVQNlgtcnAzVi1FbUJmWUlTSi0wYVFEeTNsRkxJSUtWU3F6UlVPejdiTG01cHh5Y0FVZE5rVExaUFhrVl9SQmFfeENoYkZ1NHFWejlabm02cWtIcUwycmxrenBBaVpmVlkzdUhUSDlKd2ZUa3BvNmdXVmtmRUt2RXJNRXB5TEM4aVl2WjJ6RnNadnlVSDU2R0FDaGNiZjhUdEQ0TFJ2dHk3ZEliN2JYNW9OUlcxa3NxQQ?oc=5",
    "published": "2026-06-02T07:00:00Z",
    "outlet": "AstraZeneca",
    "method": "newsroom via Google News (site:)",
