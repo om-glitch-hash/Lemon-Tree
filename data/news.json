@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:54:30Z",
+ "updated": "2026-12-10T08:00:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -9673,28 +9673,6 @@
    "outlet": "",
    "method": "newsroom rss (configured)",
    "first_seen": null
-  },
-  {
-   "id": "6e4a293277352d20",
-   "company": "Roche",
-   "title": "Roche’s giredestrant reduced risk of invasive disease recurrence or death by 30% in ER-positive early-stage breast cancer - Roche",
-   "summary": "Roche’s giredestrant reduced risk of invasive disease recurrence or death by 30% in ER-positive early-stage breast cancer Roche",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vbWRqd19td1VPUll2Uk9LNkt2WUFXT08wM0ZCa2V1MG1ua01ENUpkMVlWOVZHZVhVUnRWbF9jcUJsWFAzOXNYQkVWaWxmMU1KM2ExdXZkZU1fVG1FMnVSLTNUR2pEQQ?oc=5",
-   "published": "2025-12-10T08:00:00Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "c6264d9a0343e695",
-   "company": "Pfizer",
-   "title": "TUKYSA Added to First-Line Maintenance Therapy Extends Median Progression-Free Survival by Over 8 Months in Patients with HER2+ Metastatic Breast Cancer - Pfizer",
-   "summary": "TUKYSA Added to First-Line Maintenance Therapy Extends Median Progression-Free Survival by Over 8 Months in Patients with HER2+ Metastatic Breast Cancer Pfizer",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOajAwZm5DQW81VWUzd3BWQ1A1WVRZRDJpTG1lVHhxdGllNWYwNVFfRTY0YmVmOUMxWHBGYmZKZ1hId0Rpdlg4VzdhVmo1TmJHWWl5QzBCSHR3VzFaUWJHaDMtSTFUenpLNkpXT1JVaFJicFpEVFFjeGlrV3Q5SXhPa1BENlI3QU12YzJNMDkzUW5oTkNJOTNVbFBVS3Z6dGtpckRLSC1DaTFtUERhQUJ6R196aGhVZE01REYyQ2pR?oc=5",
-   "published": "2025-12-10T08:00:00Z",
-   "outlet": "Pfizer",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T17:44:19Z"
   }
  ]
 }
