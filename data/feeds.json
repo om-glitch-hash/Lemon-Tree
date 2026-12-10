@@ -42,11 +42,11 @@
   "checked": "2026-12-08T04:45:16Z"
  },
  "Relay Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Arelaytx.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:) (own feed blocked)",
+  "feed": "https://news.google.com/rss/search?q=%22Relay+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.relaytx.com/\", \"https://ir.relaytx.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-12-10T00:00:06Z"
+  "checked": "2026-12-10T02:45:21Z"
  },
  "Carrick Therapeutics": {
   "feed": "https://www.carricktherapeutics.com/news-media/press-releases/rss",

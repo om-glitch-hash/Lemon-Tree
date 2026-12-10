@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:30:21Z",
+ "updated": "2026-12-10T02:45:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -633,6 +633,17 @@
    "first_seen": "2026-12-08T20:03:53Z"
   },
   {
+   "id": "f37775d30e0ba3c9",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (NASDAQ:RLAY) Locks In Its Late-Stage Cancer Trial - Kalkine Media",
+   "summary": "Relay Therapeutics (NASDAQ:RLAY) Locks In Its Late-Stage Cancer Trial Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHVPYjl6Wm93Mi1ydFJFeHZQZXhRaDA0a1RFSGV4cEVqdHQxWkF3MFplOEU2ZE1TV0NRdk5nQ0NTaE9TVm9RN2dlakxYUFk1ODhib0R6VERUcDI4dDFLQWtJeVA4RmRPdUQ2TjZtYURqMWJBYmU1X2NPVVl2NkRHQzJ0ZURnS2NTTHV2bDlUNU5jZnBHa2pSN1ZXSERKWjliY2RZOW9kNlRsZ0VDWDY5cGlaR0dEdEhLQmxV?oc=5",
+   "published": "2026-12-08T17:37:00Z",
+   "outlet": "Kalkine Media",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "fe35a8f45d774e4f",
    "company": "Genentech (Roche US)",
    "title": "Genentech SABCS 2026 Data Reinforce the Role of WILSERDLY (Giredestrant) As a Potential New Standard of Care in Early-Stage ER-positive Breast Cancer",
@@ -653,6 +664,72 @@
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-08T11:30:23Z"
+  },
+  {
+   "id": "e769667c3bcec353",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics, Inc. (RLAY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "Relay Therapeutics, Inc. (RLAY) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpakVjYUIwQ192MEhVdXpsR25JSUw0ZUFudmsyM2RNQ0Z3Tk5XQUFELTk0cHA1bHBiZE9GMEpPeGhVNTlZMUFqZGRDNWxlZ05KLXc?oc=5",
+   "published": "2026-12-07T17:42:39Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "43b0d1f8f735c1ff",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Completes FDA Meeting On Design Of Phase 3 Trial Of Zovegalisib Triplet Combination - TradingView",
+   "summary": "Relay Therapeutics Completes FDA Meeting On Design Of Phase 3 Trial Of Zovegalisib Triplet Combination TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxON0l3Z0RHU0x4NXF0YVhZRVNWME1KWUJlUEVMUFk3RC0yVDVhTEFCWlh4U3h2QWZKcTFqTFBVcGNqUENyaUxWWnJKbUZ2dVRXVFJBMDNiZFExeE1DeFE1QlRoRm43bngzVXRLOVVjZ2UyUmZoN0VSQXVpOVV4VlduZ3hrY3QtZnQ0cHR1M242OXhNRW9MY1NsdkR5WlZ2cUd1V0gzekRLNXBEVTdNemJpRE9yRko5dWUwSlJzTW1SS01vcnA3S2dlbjJHaGp2Tk5VQzJkLVVqVHdGQ0V5QTl4bVRiQjJ2SDRMUVlGdjlHMHhKX1F4SmQ4U2ZzdUdEelZjWHc?oc=5",
+   "published": "2026-12-07T12:30:06Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "0e4dc0cae64c299f",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics plans Phase 3 breast cancer trial for 2027 By Investing.com - Investing.com Canada",
+   "summary": "Relay Therapeutics plans Phase 3 breast cancer trial for 2027 By Investing.com Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFBRdEI3bUZIeDVKZy1OSkZXeEJ6RmZqRWE1aGkxdXFVZmR3akItRFFzRDlmeDg2eTljeTVwVjJvZzBfYjJSNkRkdTgya2RKbmlpY0Y1MDVDaUZIQUxnM3ZkcXRVRmlzYVhyY3M3YXhrRk1JeHFaN0xfeEZSMWJaZlBkWDBmdGxiR1NQSDJiNEFsTk5McERib2dnc2hIZ1JtZjZ0dGU2WFBSR3ZkRU1YRE90Q3JBUVJxNzBNWEFUaw?oc=5",
+   "published": "2026-12-07T12:20:17Z",
+   "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "3e11890ac12e469a",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics completed an FDA meeting on ... - Pluang",
+   "summary": "Relay Therapeutics completed an FDA meeting on ... Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON1ZfaU90Y0d5TV91WHR6WTdmZkRzYmVrTEJsX2tvVFJzWXJlSFNzY2J3bFJzZXktZXpkU3I4aU05OV83Y2lHeU5IeWwwcjhZRFRxOGwza2RadHctcW5rQjlUQzBQNnk4bjZzdmVfTVZMOGx2Z0w4SFk4V3JXUXZyWVRRSmt3YmJrM0NPMldTWkQ?oc=5",
+   "published": "2026-12-07T12:13:43Z",
+   "outlet": "Pluang",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "d64486ed8755554b",
+   "company": "Relay Therapeutics",
+   "title": "Form 8-K Relay Therapeutics, Inc. For: Dec 07 - StreetInsider",
+   "summary": "Form 8-K Relay Therapeutics, Inc. For: Dec 07 StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfaEFKTV94bHExZnFReEdSd193cXc4Mm50T1pBVXJSUFMzMGdyOWo5UTJBUTgxb2RIYUhGR29CUGxORmRfUXVKTXh1ZDAxZ2hiUDZ3Wnlqa2FBb2N4bEhLd1dNZm9RLXRtT1MwUw?oc=5",
+   "published": "2026-12-07T12:05:00Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "10983aec0a5652ab",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Completes FDA Meeting on Design of Phase 3 Trial of Zovegalisib Triplet Combination in Front-Line HR+/HER2-, PI3Kα-Mutated Breast Cancer - Yahoo Finance",
+   "summary": "Relay Therapeutics Completes FDA Meeting on Design of Phase 3 Trial of Zovegalisib Triplet Combination in Front-Line HR+/HER2-, PI3Kα-Mutated Breast Cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDkydU5JeGtqWU5wR2hFaWV0bDdycVlmMGlZQlhUT0lZS3ZRNDhyX1lOMHBTcTZnRTBaSWxhdU9CNUlsNFlXdXgyU09ZZ0tURzBZZGo5WkVnODFkQ2ZONUVwVnk3UVRiT2p0Q1FJNnA3X0h2VEd6RGMtQ1JzSTkweEk3X2ZTcTA3Z1lkNTdxT29xRVBzZmphMHpDa1dBSHVwWTZB?oc=5",
+   "published": "2026-12-07T12:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "0deace3ca8c07c9c",
@@ -774,6 +851,17 @@
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "227d84ec948a65ba",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics raises $400 mln - PEI Private Equity",
+   "summary": "Relay Therapeutics raises $400 mln PEI Private Equity",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMGtOQ3JjSThibnBEMjJ1cThiTURUSWRrQkZjODVidmNtVmNGZENqaXJablNhSXVTV3huU25KQmRZaVNFd3lDZ1Q5NDRqODczYUJ5RzMxOHU1SFBlSEotMWhlNjRaeEdzcl9wWjJNdWJ5a0pLTlY3d2NORFJGOHVITDdhNA?oc=5",
+   "published": "2026-12-01T20:24:23Z",
+   "outlet": "PEI Private Equity",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "303a6ba9651cf36f",
@@ -983,6 +1071,17 @@
    "outlet": "Indian Pharma Post",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T15:44:52Z"
+  },
+  {
+   "id": "a332b2897e588fc8",
+   "company": "Relay Therapeutics",
+   "title": "Companies Like Relay Therapeutics (NASDAQ:RLAY) Are In A Position To Invest In Growth - Moomoo",
+   "summary": "Companies Like Relay Therapeutics (NASDAQ:RLAY) Are In A Position To Invest In Growth Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlJSQTFZdGEybll1MGVtRlppMWE1X3JUeDVzSXRucVI2YTI2NWExeWdSeTNlcjdNaXR4Vko2NDJaTTN5cEx1bm5JNC12OWJWTnRFMDl1dHEyajJRa1Exand3MWsxdkhKaVlqUGhUX3ZPNm8zVnc1QnhPZm8wbjQ1OUZjN3dDdFQ0TnR5SU9pWXVxZG1MZ1Fwd3dpSl81N0tUQi1GVmpTNmFiRUE?oc=5",
+   "published": "2026-11-25T10:36:18Z",
+   "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "35c360b9fc3e1101",
@@ -2096,6 +2195,17 @@
    "first_seen": "2026-11-25T14:44:45Z"
   },
   {
+   "id": "6b7465b57dfa15b7",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics at Jefferies: cash, trials and a dual-track push - Investing.com",
+   "summary": "Relay Therapeutics at Jefferies: cash, trials and a dual-track push Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnhZcnQzUkxXd2hEQTVnTlFRbGZzaVRqWmdmN3lZTXdyVjRwQ1VrV2QwbWZNVFVYWERobmZHalRIV3VKTEZ6bGNxcHNVaGZVQ0RPT0JGeEYycEtxcmJiWC03NW0wNGRQUFVGeDZvOThzSVJGTnVfNUJTN0gyTVZkdGpWVDQyOEU4YklSaHZNZnVaeF9RU0JHVmZpanhkRkNwd3pDUjBlN1k2bU9sOWo1MXpBSW5DMkZMSWszRA?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "00f5027babfaba38",
    "company": "Olema Oncology",
    "title": "Better medicines for breast cancer and beyond – Olema Oncology Presents Preclinical Data on Selective KAT6A Degraders in ER+/HER2- Breast Cancer Models at EORTC-NCI-AACR Symposium - Olema Oncology",
@@ -2888,6 +2998,17 @@
    "first_seen": "2026-11-29T03:21:16Z"
   },
   {
+   "id": "2bf5b87fe6cbf70b",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics at Guggenheim conference: safety drives zovega push - Investing.com",
+   "summary": "Relay Therapeutics at Guggenheim conference: safety drives zovega push Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHJ6cnJfUEhKSVpqQmNNZTZqNzQtb0NmbFd2V2kzWFJ4ZnR1SFhFd0RMUnIyWnVMLVB2X0IzTENtRTlzc0lab1R5U3l4Tzlpakl4TDlJTEZob1pjakluQjFVTmtHemhoaXJ1T3NtSEZVVjdGbUJiWDF3aFBhN3BucS1yUnJFLTQzS0FyN0VPUWtyVVQzR1NzcGFoenNXOXpsempHR1dra2V4TkRWdGN4X0ZFSmkwcngwaFhycVViR1dOYzA?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "7631326f38c12357",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics to Participate in the 2026 Jefferies Global Healthcare Conference in London",
@@ -2954,6 +3075,28 @@
    "first_seen": "2026-12-03T19:30:55Z"
   },
   {
+   "id": "a2722d72fe76ce9d",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (RLAY) Could Be 26% Undervalued After Third Quarter 2026 Results - Yahoo Finance",
+   "summary": "Relay Therapeutics (RLAY) Could Be 26% Undervalued After Third Quarter 2026 Results Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVI4UWtTV1RMUkluc1FsRFlET1ZTMG5wZnNZbDc0dnljZF9vdVlucmUzaE8tQWs2d1VHNEVnMEFwd3dUSEp0eVh0LUpWX3pXY3FCVHNRYktPNnR6MGgtcDd3Y1VDUTlCdTYtemVia3ZteUpvWkZmMV8wdHVUNXBFWHI5RzhhN3ZqWDBBbERpck9tSjJabkhrYzJoVUU5UQ?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "3eccb2295cc72bee",
+   "company": "Relay Therapeutics",
+   "title": "JonesTrading Maintains Relay Therapeutics(RLAY.US) With Buy Rating, Raises Target Price to $31 - Moomoo",
+   "summary": "JonesTrading Maintains Relay Therapeutics(RLAY.US) With Buy Rating, Raises Target Price to $31 Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3EwWlBmb3lnUGtRcTlVdkN2SXh3UHhfV2ViRGlPYTdXWl9udHV1MEE1X3J4OEQ2d0JwTDM2SmZMMU8zalQwQ3VMOE1fa0k1T0pZX19fb255bXdYeXpxaGtRa18wZU1FdmlHeWctenp2UURuS09BWk9BNmMxT2ZiNHZuVXAyVGVtenRSNmpUQjYzT2hGSm45czZadDJ4aWl2V2lWRFY1RF9ZV0lFczFpeDdXcnAxZmxaanhfMk1TSQ?oc=5",
+   "published": "2026-11-07T08:00:00Z",
+   "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "cca75ba7d2c159a8",
    "company": "Celcuity",
    "title": "Celcuity Inc. Q3 2026 Earnings Call Summary - Yahoo Finance",
@@ -2974,6 +3117,28 @@
    "outlet": "The Motley Fool",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "15c1c5fc341525d0",
+   "company": "Relay Therapeutics",
+   "title": "Jones Trading maintains Relay Therapeutics at Buy, raises price target to $31 from $20 - TradingView",
+   "summary": "Jones Trading maintains Relay Therapeutics at Buy, raises price target to $31 from $20 TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYWlkR2Jyb2V2elZybFBjak9kelhqVElyY2RaV3F1SVhNWkVqSkJkMnBzSmx1c2lmLUphYVNOeHR2eVVEZk5Na0Jaa1VRdTFXZTFYUmhkbGpfUVIxOFVFUW1QbDhTU3prV0ItR0ozQi04ckkwMWdlellkVGdJT1lBdUJJNm45MmQyNFVaM2VzMVdSUm5RaEt3SVV1Yi1EYk5GN0FpV3k2b3RvRGdrU0ZyTFpxZW51RVNCRFhkYm1Bc3k0Zkc0MW95Znc3WUI0b3RfNlBYWmt6YU1uc3QwdVE?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "c6c1d7413a908e8b",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (RLAY) Gets a Buy from Barclays - The Globe and Mail",
+   "summary": "Relay Therapeutics (RLAY) Gets a Buy from Barclays The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWdSb0FoUVl1RGw5OFBBMXBMRUhTY2trN3pjM1BIWDZEMzc2RjAwYXFIVDJUajRITGo0QjF5ZDBpN3BkRnA1SGM2RnRTb3lXM1huOXh4WHNSTl83U1hPU0Q1Tkc1MVpSbXVNdXlXT09fdHppSmozUy14UWdRU0NSRExKWVVTS1lMamRDY1dNSGNNUks2V0dKLWxJZHVqUHUzcFNUSUlaRVp3bjZ6SEhIckZ0VExHNEJ5bDZYYld2cWJTX3FRTy1XaFRKVTJGcGFX?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "outlet": "The Globe and Mail",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "c08f26a46cb289c8",
@@ -3018,6 +3183,28 @@
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "afc7f7afd0716556",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Reports Third Quarter 2026 Financial Results and Corporate Updates - Yahoo Finance",
+   "summary": "Relay Therapeutics Reports Third Quarter 2026 Financial Results and Corporate Updates Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWkpjY0FkeV81VXF4REs2QmVwNnJOZl9LMWpPSm1PV2FNaUVHd3RQVVpSYmRiSlRFWTAtbWsxdkZCdWk4eXlMQVhOTnhEdThsVUtEaldwanhsR0hLRTg3TmZ5dXdIUW1hQ1lLV1lCUzY4d0ZnaEVjelN0NnFQNTlDbHVVNG5UZ1l5dXNsRzM3NTd6cFdKVEFDZV9KM2ZERFRFS0Nn?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "88fd3ef1c90fdbb7",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics earnings in focus as revenue set to surge - Investing.com",
+   "summary": "Relay Therapeutics earnings in focus as revenue set to surge Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnlEX2h6dTF5NnJCX2Y1WDU0UkdPc1cyelNNQm41cTZTZk5iU1BiMU9HZzAtcDdtNzQ1NUJEQnk0dm5GYU5Pd25INlNTZ0p2Z3VFQ3dyZk14UXFNcDUzZjlKV2RiTmt6MHc1T1Vmb1M5Y080UnZGRDJPRmtaamFpaU4zM0tsLUxFTVF0WGQ3bHl0dmozbnk2UlpuNFUzXzMyVTBmYTFkcUs3eVRhM0VSMklibw?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "1e59d30985cb03b8",
@@ -3172,6 +3359,17 @@
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "1051e95d6caeb257",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics to Announce Third Quarter 2026 Financial Results and Corporate Highlights on November 4, 2026 - Yahoo Finance",
+   "summary": "Relay Therapeutics to Announce Third Quarter 2026 Financial Results and Corporate Highlights on November 4, 2026 Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmhEVjZ1LVBZcVN5SndZOVFkcHdRUUxfYTMwUGoyQzdhNVNyNGpRQlU2eTZ5SVc0ZzcyQzVsZ3l4aGUxY0VPcGdodlRrNG11MnZic09BWWE5aVJsNWxMT2cycEl3Y1FfVG4yX0xzS19aYWt0aUpqUndzV2JwTFhINXQyb2VYcDVwZ3hJS3dFNjhxaTJlZE5oWTlXVzFYWTBLTThscA?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "f4031b65596e0b4c",
@@ -3702,6 +3900,17 @@
    "first_seen": "2026-12-08T16:15:21Z"
   },
   {
+   "id": "25426c07ef1a0059",
+   "company": "Relay Therapeutics",
+   "title": "Is Relay Therapeutics (RLAY) Cheap After Its Pullback Or Is The Upside Priced In? - Yahoo Finance",
+   "summary": "Is Relay Therapeutics (RLAY) Cheap After Its Pullback Or Is The Upside Priced In? Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdlJWUFBhTzRIRkdUR25xdkc4aGJ2ZW5KeUMwZHZPT0R1NmtZWi1waEltS29TZi1kb0lHU2dYV2pjQWkyWTNGelM1Qk15ZTVVZ1Flc1F6aUY4ZW4zVnI4STlvcmZKa0hrSmVQeDhFN1A5TG81WDVFbjBuZ0N5OENueG1jOGh0TGVoYmJmdklLMm8zZXRkSWgteTB3SnhmVDl6?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "a242ca1acc57cbdd",
    "company": "Arvinas",
    "title": "TACTIVE-U: phase 1b/2 umbrella study of ARV-471, a PROteolysis TArgeting Chimera (PROTAC) estrogen receptor (ER) degrader, combi - Arvinas",
@@ -3986,6 +4195,39 @@
    "outlet": "",
    "method": "newsroom rss (configured)",
    "first_seen": null
+  },
+  {
+   "id": "e711501552ef81ac",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Stock In Focus As Phase 3 Trial Begins - Simply Wall St",
+   "summary": "Relay Therapeutics Stock In Focus As Phase 3 Trial Begins Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZkdvdGVZV2dBM0NhbmJERkxVMjczN0FQS3U3MVpVeHBwV21qZC1rZV9LWlhDZUJVRzhXdG0xTy1id181aUFXM25uZ0Yxbi1xYVgzRlFCRHM5UlJUelJ4STY1UkJ0cEJpZTlzY1R2Z01WVUZxTUYtcURHbGh0aXBEd1lzOE4zMWd6NDN2a0hFNXgwTU9GaTN4Yzd3U1lMMHRyMi05ejA4LVJxZGFBMlhlNXYtOUpRQ0ZMUEVNT2hVTkJmRlJkazNKOGJYaENiV2VrTHNWOWk1UllETjM0aWkwY1I4NNIB6AFBVV95cUxNTHB0b0taejlOU0ZFd01aLVFacl9fd1g0dk1RXzZlbEdTVWlqN2RZOWRGLUZPVEMzYzhFcE5JRkxITU1ZZG1oSGxyM1VMVjJUbkpCenViY2RGeGRHcm5KSUlMMmVQTXpsRU5PTE9Uc29xUHdiMXhUMjJVbWZvVjZ2bmNTU0tUNHpzSWVlWm5WcF8zODZIVVBuMVFuV09NYWxwTkpENHE1NTdhTWRaOURCeExTRUlmX1ZFWEYzeDBEQ3I0ZzZZS2JCUmV6bXNueEZSN1JrR0d4R0RoYUVWUkNpTC1VcEVMOUlC?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "a0ae6866c256e3b9",
+   "company": "Relay Therapeutics",
+   "title": "X-Chem Announces Phase 3 Milestone in Collaboration with Relay Therapeutics - Yahoo Finance",
+   "summary": "X-Chem Announces Phase 3 Milestone in Collaboration with Relay Therapeutics Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQWFKaDlUT3BKQWI3RjRySnU5VzVJMk9qVTY5VnpWZkFIbWZRdzZVRXlFbkR4VVVVNENmQUVUOEhaMl9tX05YQllmcDZQU2ctZG5RSTNOMG53Y3BPTzA4VWFYSWEtOWRaUDZFakZvR0l4UFRpQWZ4RDVLM3Y3WWM2bTU2dGg0TnBwSi14bGNR?oc=5",
+   "published": "2026-09-22T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "b337cb2f3c232f34",
+   "company": "Relay Therapeutics",
+   "title": "Brenton Mar: Reflecting on Transformative Journey in Cancer Drug Development at Relay Therapeutics - Oncodaily",
+   "summary": "Brenton Mar: Reflecting on Transformative Journey in Cancer Drug Development at Relay Therapeutics Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhdjdnSjNMb0RFbjNBVTYycEMwcWdEZWF4Z3dnU0pjalVyRDBjYjg0MXVpUzViUHI2Y1lobFFwYnl6SkVWOG8wUFdENnBFVHVYQVFoX1VBNUcyUEE?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "outlet": "Oncodaily",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "a455dea73e3a7167",
@@ -4571,6 +4813,28 @@
    "first_seen": "2026-11-30T09:55:06Z"
   },
   {
+   "id": "3f22053b682574d1",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics CFO Sells 17,717 Shares for $350,000 - The Motley Fool",
+   "summary": "Relay Therapeutics CFO Sells 17,717 Shares for $350,000 The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWJSNFpYRVpnUWpQWVRUWVduM2JwLUtvR2NSSUt1YmdZZkZRQUpFQjJXNjF6ZlIwQmdFRkJiUzRfZU1CM3Uzd2pfNWxVNlQ2VUNINlBWeGNiTVB6THVYMWU0UlpsWU9wWVJ2R2tua3dtNGY2MTFlQmJwTkVSeGlBOG8xOXRIcExObGdOTlFCZHZoR29DaTJfZDh2akxJbXh3QzlCRw?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "outlet": "The Motley Fool",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "1c5281e612d4cedf",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics to Participate in Two Upcoming Investor Conferences in September - Yahoo Finance",
+   "summary": "Relay Therapeutics to Participate in Two Upcoming Investor Conferences in September Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbG1XOE14SUhPVm81RWMxeE1QRHp2bDlrUERXSE8yWFZHaDU3TVhacDFBNHl4OFFCTE5sTkpLT3I5dWMxbmJZcGo2Qk1mMkwwNlFxQ3ltQ05fdmFRcDVZblIyU1BTVDFzQkxZTHlwbzh0bFBiUUxzbk9UWTRXZ3ZZb1YtQUtfc1dyM3NtZ1AwVUtlbUpMdG5Yem8xT2RnVTRhUTh3dVVkaw?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "61d0cb5873b34bb8",
    "company": "Arvinas",
    "title": "Arvinas: Veppanu Approval Underlines Degrader Platform Promise - I'm Bullish (NASDAQ:ARVN) - Seeking Alpha",
@@ -4659,6 +4923,17 @@
    "first_seen": "2026-11-29T02:22:24Z"
   },
   {
+   "id": "59b6f01f3933b13f",
+   "company": "Relay Therapeutics",
+   "title": "This 'Dynamo' Biotech Puts AI-Fueled Breakout In Motion - Investor's Business Daily",
+   "summary": "This 'Dynamo' Biotech Puts AI-Fueled Breakout In Motion Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbklCTVQxUlV0Q0pCc1cxT1ZZem9hNXdQa0lDbDdRNnNsMFFJdi1IYXRvdHJveDU0LUVGMGVYWVNXbzBHNjB3d3NQUnZST1J0cURzTnh2Q2RHbXFoeXY4dE1CbzdaUmNjOWdTd1ZhdXgzWGl2emFZSWpPWGYwZHdPcmNleDlVSFhJaDQwdmdtY0YwWnFjOWdleGRKQndJQ0docUxXR1dTaU5vNFNKU1VYYVJGRlNwTkNOWEVydExGNA?oc=5",
+   "published": "2026-08-21T07:00:00Z",
+   "outlet": "Investor's Business Daily",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "99276e4c81454776",
    "company": "Celcuity",
    "title": "Targeted Cancer Therapies | Job Openings - Celcuity",
@@ -4725,6 +5000,28 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
+   "id": "960c7912e88c4ca6",
+   "company": "Relay Therapeutics",
+   "title": "H.C. Wainwright raises Relay Therapeutics price target to $29 - Investing.com",
+   "summary": "H.C. Wainwright raises Relay Therapeutics price target to $29 Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNamtEX2MyRE1RbkhMQlpiZGF0RVp3TGRrWjdaWGFJWEcxOFBlRWZxNWx5aG9uN1M5MWlVRWl2Y3g3UzlPWW1lM2xLaDlXM09RdzN6YmwxcjE3TWh1enlKUHpSWFFaQ1ROTEZiTDBVc3V2eldKRXNnNmV1SldiV1I1OFBzaEUwMmRQVGRMT3FWdDNTZXFQaTdFNldUXzFFdDlyd1ExWDl2dmxxRFRwS0dRT2NqdEhKcUxvLWc?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "4f5a62e8cad372d1",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (RLAY) Reported Q2 Results, Is The Premium P B Multiple Justified? - Yahoo Finance",
+   "summary": "Relay Therapeutics (RLAY) Reported Q2 Results, Is The Premium P B Multiple Justified? Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTE5PR2ZwcU1NQV9XTUFDd05GRi1HRGJMeldKby1zS0R2bFZsdVpBRFZZLTNXTVNZbXVLU1RHaFhaZklZYkIzMXI5Zk5rUS1HekwzV2tRLUxxTXBSdU91c3pCZUtZQ0doQnVHTUYtQ2ZnYzRhOERyZ2pmZ1JLRzJINEE4cHlfNVpVbl9taXdudlpjWENYdnp0akhhYkw?oc=5",
+   "published": "2026-08-19T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "82f689deb93f9358",
    "company": "Celcuity",
    "title": "Celcuity keeps cool amid questions about Revtorpyk launch timing - Fierce Pharma",
@@ -4756,6 +5053,28 @@
    "outlet": "Pulse 2.0",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-08T03:45:17Z"
+  },
+  {
+   "id": "c15e47d0eace73b2",
+   "company": "Relay Therapeutics",
+   "title": "The Zacks Analyst Blog Highlights Recursion Pharmaceuticals, Schrodinger, Relay Therapeutics and Absci - Yahoo Finance",
+   "summary": "The Zacks Analyst Blog Highlights Recursion Pharmaceuticals, Schrodinger, Relay Therapeutics and Absci Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSTdXTkNVWENseEZyUGp5aXB0RlR2cWtJNVlFczNrd2ZBTGlDblRMUjNtS2Rmemo4MjVjNkpDUnpCQ0tnUWZTckM5RE12N0kxMUE1aTJqUkZGTXlQci1pbFpDMzU2RlNxVHRRNkdRRXhPZDFNU0Z4VFB5X01KYTh6TUdXbG0tVTNlZC0xd0RxZmZFWDBzOV8tdWJ3ZUpfNjBnWUE?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "90922fc55b801e29",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+   "summary": "Relay Therapeutics Number of Employees 2026 | Employee Count & Headcount Data Revelio Labs",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56T3FRNjhjZTcwdGpTb3NMbmRxYm9kSlRNS2lsdGlvcklaZENvdmVvRmJUaHZERnQ1eFU5RnhYeTJhOHgxYURMOC0zSXhINnJwSGdDZ2xLQUh1ZUZSWDdDY04yUXA0ZV9XbWlRNFpYVTdRX3pj?oc=5",
+   "published": "2026-08-17T23:54:47Z",
+   "outlet": "Revelio Labs",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "62b05f9c3b4f6c3c",
@@ -4901,6 +5220,17 @@
    "first_seen": "2026-12-03T19:30:55Z"
   },
   {
+   "id": "72f3d70086d1013e",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Stock Is Up Nearly 500% Over the Past Year - Yahoo Finance",
+   "summary": "Relay Therapeutics Stock Is Up Nearly 500% Over the Past Year Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMWw1c08zeUtjeVVOc0V5NXNNMXdlS2F6a0x3YUtSX0lHWVVqaDcwSmtQTm1ubEFWclppRFFsOFFQZjk3U3VaeGx1TjdxSzJJN0ZTcmVpeEFzeDByanFpY0JmU3FybWxsX2FTanJXMWVVX191X2hlN1BaV25YdGZTTVQ2MEdpSS1EZm9FSjZzQWxRT2x1UnhRQy1Hc0RCQlBzdVE?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "b71582c8301e7ca5",
    "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
    "title": "LeonaBio to Highlight Lasofoxifene in ER-positive (ER+), HER2-negative, ESR1-mutated Metastatic Breast Cancer at DAVA Oncology’s 4th Summit on Breast Cancer - LeonaBio",
@@ -4954,6 +5284,17 @@
    "outlet": "AstraZeneca",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-20T04:40:23Z"
+  },
+  {
+   "id": "7292c063ea829c8f",
+   "company": "Relay Therapeutics",
+   "title": "Citizens raises Relay Therapeutics stock price target on progress - Investing.com",
+   "summary": "Citizens raises Relay Therapeutics stock price target on progress Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMW9qTnM1aFQtc3lwTUtTRVZEdUlHMWVBY0hmSjFiWnJ0clZLaTlaUVprUEJaSVVmN0VNempYcVBMWjBrOG5vMFZRTUZpRmZteDQwZnpkYTlBdm1Rd0oyTVFGazI2bll1S0o4eGVjWDlIN0MyZEdyVjhBYWJuZGs4SlBaR1I1bV92NlRyWTNWTkFmdldpSG9jaVBId0dHR1o1Nmx0aTBlckpiUmVhNVNvVUQyTEdYMi1UbWY5ektsTFZ0enM?oc=5",
+   "published": "2026-08-10T07:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "80136a9aaebd527e",
@@ -5031,6 +5372,28 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-04T05:50:09Z"
+  },
+  {
+   "id": "7d14c725586b35e3",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Reports Second Quarter 2026 Financial Results and Corporate Updates - Investing News Network",
+   "summary": "Relay Therapeutics Reports Second Quarter 2026 Financial Results and Corporate Updates Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzZHa1lrWnVibE1vTzgxRlE5NG5PTExVb1Bad0k4YkdtMS11MmQ1MTlFNkhOQXM4OXJqWWlNR2Y5R1dWaGNfYzhOUXoyZjg4OHg5eTFyalAzVWg4TURzZ1hyZlVQR1RNbEhadXZ0c01ldlNJazNNWk9vRGVudy00LXlRSUQwc0hGc1hUSG5VQkZlOHZ1UnlIMVh4ZVBrZmRtb1hOQl9YUnVTVENwRUdXdXpScw?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "6dea9826704f8f6b",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Reports Second Quarter 2026 Financial Results and Corporate Updates - GlobeNewswire",
+   "summary": "Relay Therapeutics Reports Second Quarter 2026 Financial Results and Corporate Updates GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzQ0d05fTmdHaGNfZDh1aHE3QlpsR3dLY3FIOFNJV0dveFl2UjJGNkhRY0JuUDJzMnk1UU1ad1BEOU1PbzVKN25fV3A2MWpWQ0N1ckxKcDNyUGtwRTZsd3hCTURjYWVJUy04UFVsTE1qeF9IVU9FbjlJbVdiTnJXbERxdVhRTDVjeUc0cVJHVU4yc0FaUEl6ZlZ1Q2REbG1yTnBzY3V0Yko0a09qQ1owSTlxb2laNUlvVmpIRDNXR0ZVeFpFLVR3RHpiUHo5bm11bWpKcFNfNVFjVXNDUG5wdmtWeDVoaGJib0E2eHhjZw?oc=5",
+   "published": "2026-08-06T07:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "ebaf8f874a0fdc49",
@@ -5130,6 +5493,28 @@
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T04:46:24Z"
+  },
+  {
+   "id": "c150116d62236f64",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics: Revitalized By Breast Cancer Program, But Competition Is Intense - Seeking Alpha",
+   "summary": "Relay Therapeutics: Revitalized By Breast Cancer Program, But Competition Is Intense Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajNkSTdWMERqUmM5TjV2d1Vxc25oQTg4MFE0SXRWNWoxcEMwVC1zQkRZQnpUUkdIRHUxQjNWSzBDYWRISUlOQnM2THJmQ19JeUZUTmxQN3pzLW9aNlFCM1AtYTlCZl9RVzNBUXA1bXhnSHNNVGhjY3k1dDFEeWRKLUhxakFsZU5ZSzhObmt4bEJ4LTNkelo3QXlwNjRiWVl4TnhWX2U2TFFMSWxDYkQ1Q25lV0FPdnlDem1BbWR2cjA?oc=5",
+   "published": "2026-07-30T07:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "6e2c0ee02655ddcf",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics to Announce Second Quarter 2026 Financial Results and Corporate Highlights on August 6, 2026 - GlobeNewswire",
+   "summary": "Relay Therapeutics to Announce Second Quarter 2026 Financial Results and Corporate Highlights on August 6, 2026 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNeC1ZNTVhX2hwNHB0RUpvV0tvOGtwMkJXc2w4VDY3YmZrU0Rxei1iZlRxbnNPYWpQb0hPaTBQLWtUUmRIQTcwMWUzWlZpRmE3SWFJVlZlVGo5MFFfVTk4RDdWOEFfSXdSX1M1WE9Vd21FUUNLYUhYNkN1SWNhZXBTUDBsR2p4TEhLNFYzdUV4WVl5NnJieW5ScHNWVlhLWURORUJnUDlTMFZvRjFTWEo2NndfcTBUaFhjME5ZeEFIaHZ0aGZqanBtaWNNTDBMeHFaeXhGM0hVclY3eS1NYnBrU0RYWW90N1dDbEF6Skp5ZUdsOWVTSkxseW40bTZhaXNpMGxya1F1ZjhHRzBtNjU0?oc=5",
+   "published": "2026-07-30T07:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "f9bd0eef1ee31545",
@@ -5539,6 +5924,17 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "5e11f8dac9eeaff8",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Insider Sale Tops $3 Million as Shares Surge 500% This Past Year - Yahoo Finance",
+   "summary": "Relay Therapeutics Insider Sale Tops $3 Million as Shares Surge 500% This Past Year Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVlMdW9JTEo4UXVWcU1ORHNEbmhMNktDSG04NzFXdG43aUhaekVIalBESE13QUVYV2ZEamxoNXNjZlktWEhDT2RmeWctWFl6cGdRRUFNYk5qbDExOHhPYWV1MlgyYThmdlZxWTczUXNoVVhNNHU3NzExdHhnWkY0WHpfcVpzUERNMHlrSUhLbU1ENTZfd3RtaFFFSVdqZmttS3hF?oc=5",
+   "published": "2026-06-29T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "cf5b9b3256d75f5a",
    "company": "AstraZeneca",
    "title": "Datroway recommended for approval in the EU by CHMP as 1st-line treatment for patients with metastatic triple-negative breast cancer who are not candidates for immunotherapy - AstraZeneca",
@@ -5548,6 +5944,17 @@
    "outlet": "AstraZeneca",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "6824d489d324d43f",
+   "company": "Relay Therapeutics",
+   "title": "RLAY Forecast — Price Target — Prediction for 2027 - TradingView",
+   "summary": "RLAY Forecast — Price Target — Prediction for 2027 TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yZkxNX2tnQWVOaXREdzBCUzcyek1xUXRVOWxpUDhtcExXWHNVTzI3dGszaU1WRGxMNGQ2THdNb0gwbWsxRDFWcFJZLWtVTnFMWWFrSDFkckI5MU1fRnZNQXlpMXVhRk83SEU1bkZFWHRvTl8tMVJIQnBn?oc=5",
+   "published": "2026-06-26T03:49:32Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "6d2c64ff785fc06c",
@@ -5726,6 +6133,17 @@
    "first_seen": "2026-12-08T18:15:19Z"
   },
   {
+   "id": "cef9728bba63ba93",
+   "company": "Relay Therapeutics",
+   "title": "Ingrid Abrahamsen is Starting a New Position at Relay Therapeutics as Vice President of Clinical Operations - Oncodaily",
+   "summary": "Ingrid Abrahamsen is Starting a New Position at Relay Therapeutics as Vice President of Clinical Operations Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQYTlTc3dBbXZ0RVA1VW1WMW5XLW8yU2RYN3lOdENHNlljSWtsTktTYzB0cEpXb2xfTEJmN0VuRDhMM1kwUkV4S3Byam1FbzlISkwwRFh0M3dvZHVYZjJEZlpJMA?oc=5",
+   "published": "2026-06-20T07:00:00Z",
+   "outlet": "Oncodaily",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "1ed939ba0b964c24",
    "company": "Pfizer",
    "title": "Rigel Acquires First PROTAC Approval in $70M Deal - AllSci",
@@ -5768,6 +6186,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-28T07:54:14Z"
+  },
+  {
+   "id": "05fdb3cf004cc54d",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (RLAY) is One of the Best AI Driven Biotech Stocks, Here is Why - Yahoo Finance",
+   "summary": "Relay Therapeutics (RLAY) is One of the Best AI Driven Biotech Stocks, Here is Why Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3h2OXBrU2Y2QktqYmhBT2NnUEJQajJmbDE0dEpPN3ZaTDQxVTNoTjVNSG0wc01yamtfM2xPNVhuQWNWT2pWaGdNclZvYjJpTEpYZmJKUEN5YWFTZE16U2VvVVdUU3lCc2o0SGo1OW5HdmlXT1l0VnAzVGV2MEN3SkdRbFFJWEpzN2o1eURSLUNSOFBMVjhpT0Q1RW5sQUl4OWpN?oc=5",
+   "published": "2026-06-11T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "86bf5a77198ffb39",
@@ -6232,6 +6661,17 @@
    "first_seen": "2026-11-23T13:54:36Z"
   },
   {
+   "id": "9f0ed502253a6fd5",
+   "company": "Relay Therapeutics",
+   "title": "RLAY - Relay Therapeutics Inc Stock Price and Quote - Finviz",
+   "summary": "RLAY - Relay Therapeutics Inc Stock Price and Quote Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpMlJDUUF6SjY4YTd0YzNNT0YzYU1yQVhGWmZLWWxwV3lnbWdJMXVGc3JsTWRSanExMVFGWF9OVW5YVlZMZXc?oc=5",
+   "published": "2026-05-27T11:45:22Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "69b37c728e65517d",
    "company": "AstraZeneca",
    "title": "US FDA decision date extended for SERENA-6 filing of camizestrant to enable review of additional data - AstraZeneca",
@@ -6408,6 +6848,17 @@
    "first_seen": "2026-12-04T22:41:58Z"
   },
   {
+   "id": "a9a357dcacb7887d",
+   "company": "Relay Therapeutics",
+   "title": "Is Relay Therapeutics a Buy After Promising Trial Results? - The Motley Fool",
+   "summary": "Is Relay Therapeutics a Buy After Promising Trial Results? The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTE9fTV9yTzh3TFRrVUMwZXVaU3ZkQUx0RzlKZ1BLeGlNRUtUaWZxSkltLVZyVGtJd19zN1BlRTRKbjVrUl8xajZDYzZFakZkMWFiemt2U0Y1NDFjTS1sVEdrRERPSHZEaExVekVGX1IzcnRyOEhaazBLQUlWSXlyanRtR25BVEwwN01pOHpQMnlRR0FjMVFJ?oc=5",
+   "published": "2026-05-22T07:00:00Z",
+   "outlet": "The Motley Fool",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "40d62f8a17dce7ed",
    "company": "Eli Lilly",
    "title": "Verzenio® (abemaciclib) Survival Data in HR+, HER2-, High-Risk Early Breast Cancer - Eli Lilly",
@@ -6439,6 +6890,28 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T22:16:04Z"
+  },
+  {
+   "id": "4413cd5441a9ceee",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (RLAY) Is Up 6.9% After Follow-On Offering And Early Zovegalisib Data Release - Yahoo Finance",
+   "summary": "Relay Therapeutics (RLAY) Is Up 6.9% After Follow-On Offering And Early Zovegalisib Data Release Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVk5RUE05ODBTc3ctcXg1ejZ2U2RaV2Jqb3E5UGU4YllndXBiVkhPaUtqcG1SR0JOMERlb3EwSm5hbG9tc0RtYnRzNi10M2szcW5ySGUzb29OSUJKVC1BU3hnTThudkRHN2l4bUhlc2dYYzRzZ2lZdUVub1Vja25CbzFUdU1DaEdsOERnNXVqSXg5M21xY3pjWmlDWmI?oc=5",
+   "published": "2026-05-21T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "ac3a23dab26a1305",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics: Encouraging Data, Competitive Risks (Downgrade) (RLAY) - Seeking Alpha",
+   "summary": "Relay Therapeutics: Encouraging Data, Competitive Risks (Downgrade) (RLAY) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFBREh1ZDlBdlZnbW5YeEMzM0hKTElDMVhaNmFnb2ZSUy15eC00UHdSUk9FNFhiX3J6YWdid1NLblJWY2lTVEJhM1RQNVRoV3Y5ejY5eld4ZWNOVkc4TlBBQzNEeTljUVJGYm1ueXVnUXJ6VGtVOEVPQ3ozd3J2UEt1RzJXcGtYXzdlN0g1eHhNRWdpSFlfNDlVcUNpOGJiUFZ5SWhYOA?oc=5",
+   "published": "2026-05-21T07:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "c8872418d93a7a5d",
@@ -6485,6 +6958,61 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "6bef7c88eafda444",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Announces Pricing of Public Offering of Common Stock - Yahoo Finance",
+   "summary": "Relay Therapeutics Announces Pricing of Public Offering of Common Stock Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUXRGaHFaWUZiaGxmYmhBSFJiME1rOXc0NFBNS0RnRFkzUjB2UWRKdzAyN0ZqLXN5RTNvUzVJVjV5Y3FYcEZvVzNKS3JQM2E4TXBObHJmVE5iQlM0UHFoTVVNaGNiejBLUHhMWFhxSnhOQWNpZ2xUR1FLamxDNGszZ3VHSGhiRTg5VDlTN3lPSWJXUFZvYnVWYTZaRGJYNEgyd1RadzcyR1dqZ3o3?oc=5",
+   "published": "2026-05-20T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "1c46b19269bca260",
+   "company": "Relay Therapeutics",
+   "title": "Why Relay Therapeutics Stock Popped on Wednesday - Yahoo Finance",
+   "summary": "Why Relay Therapeutics Stock Popped on Wednesday Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkkxSlc3dWJiS3hqWDVQMkJXOW1xd0t5b3ExcWQxemxwNm1hRmk1RmVaU0Q4cXBrUktKa1BfTmxCckV3b2s2VlYwQkpJMm9PYTN2Vk1PVmpub0cwYWFFRDlQbi1QOWxFNXVFb3lxY05VZkJjRUgzQ2RiaThPU0FQYzhBZVpUZGs4cF9hNldHY1pMWThqcU5feEJsT2VpdDNQTEE?oc=5",
+   "published": "2026-05-20T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "0c92634aa5c2c2aa",
+   "company": "Relay Therapeutics",
+   "title": "Why Relay Therapeutics Stock Popped on Wednesday - The Motley Fool",
+   "summary": "Why Relay Therapeutics Stock Popped on Wednesday The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRmhyb05nZkRmQnFiOXNKMkh0dlVkRHZFOGlXOWlKQ1ViTHFPSGZlUFZ6dnAzaldRNVp6ellFS1NsZHJGRG94X0hsR1ZwVHhvWVpmaXB0RU1IcWJyT3lkUHg4bFNlUGItNVFycDFGSUhvWTl1ejdyaFhQQ1JpVWFKRGZQQmFxQVFKdlMyZzBoUE8xVlVoaFE?oc=5",
+   "published": "2026-05-20T07:00:00Z",
+   "outlet": "The Motley Fool",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "4d7d9dfa068ed2a3",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics reports initial findings from Phase II ReInspire trial - Clinical Trials Arena",
+   "summary": "Relay Therapeutics reports initial findings from Phase II ReInspire trial Clinical Trials Arena",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcldBZmtXRE5WVWZENlNMOEp1WDA4dmdEd1Q2QXY2c081clV1LU1YMG1jNWY5dmFsRXM1RXNQZE4tNDdaZmcwRDJHQl8zb3hIMXktU2ViTDZWYk05MEN3dVpvTm5iV2laTFFtM21ldFRjR1JKemVfbTRNcDhJc3FpTlN5RFY2bHY1UU9nUVRn?oc=5",
+   "published": "2026-05-20T07:00:00Z",
+   "outlet": "Clinical Trials Arena",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "352b286ea20223fd",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics: Zovegalisib Is Becoming A Platform In Disguise (NASDAQ:RLAY) - Seeking Alpha",
+   "summary": "Relay Therapeutics: Zovegalisib Is Becoming A Platform In Disguise (NASDAQ:RLAY) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnQtSW5DU0twTEZZQ3BVTmlDNFZiWlVpZFNxYjJjaUpya0dWZ3RVelp5dThDQ3ZudVJrbGtPNWVzN0J2Qms0YlpvZlZQamw4Ti1fbzZMWGhXWVJuQ085Q3ZpMTVsc2hsMDhTc2REcTNqUVVhZExCNFNTME5nV3ZIX3pVUkhaVUdDVEZPVk9pQ0VIQlRQQVpDMVBrNFFRWU9hc3lNUDhKUnVnbl9Fd3Jrd1h3?oc=5",
+   "published": "2026-05-20T07:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "fe300e399a059904",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Announces Initial Clinical Data Demonstrating That Zovegalisib Has Potential for Differentiated Safety and Efficacy in Patients with PIK3CA-Driven Vascular Anomalies - Relay Therapeutics",
@@ -6516,6 +7044,50 @@
    "outlet": "Pfizer",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T17:44:19Z"
+  },
+  {
+   "id": "1de52ec8be3fcc12",
+   "company": "Relay Therapeutics",
+   "title": "Relay drug shows early promise against rare blood vessel diseases - BioPharma Dive",
+   "summary": "Relay drug shows early promise against rare blood vessel diseases BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmJXZmx0T2tKQXRKdHBhTjBzOXJfRWt0RHRSaWtlZktiWmR3RVVmMDhUSEJSU3R0Zl9ScDFBTHpEcFlXLUNFWDdLWVRMYTdiUnA4b3gwWFV1QzBRb0RBX2xuRnp3TWlqZGNxd1VqMjZQV19rcWZ0TmxsUldIS05fblpQeUk2ZkpZalViRzU5TllGaDVDbldDaQ?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "8ef0bc5f934068bf",
+   "company": "Relay Therapeutics",
+   "title": "This Biotech's Drug Just Wiped The Floor With Forecasts - Investor's Business Daily",
+   "summary": "This Biotech's Drug Just Wiped The Floor With Forecasts Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM2F4NTdSdUNPYmVqMmdhRnR0Q0xSbTJoQUpzWU1qZ3NtQnJ6ejdoWEJTT3VCTUNnbW15U1RMSE53dVlTbjhud3hSOVVCcFJHbnJXN3N3R09ENk1xdVNhWGtKVXEtNFdZOWZ3TThsYVJTdzJVeFhQQzRDN2k3YnN1bG9PZzhVR1ZjZnpzclhJQzdUclhHT0Y3d3laT2kyQQ?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "outlet": "Investor's Business Daily",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "94c547293b6353e4",
+   "company": "Relay Therapeutics",
+   "title": "Relay ‘full steam ahead’ on PI3K inhibitor fueled by first phase 2 data in blood vessel disorder - Fierce Biotech",
+   "summary": "Relay ‘full steam ahead’ on PI3K inhibitor fueled by first phase 2 data in blood vessel disorder Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXB2bnlKcWtFZ0NMR01HUGVncVRNRWxieXVfRjAzNG4zQWdmaUFoeG8wYmVoT3Nva0VLQnlDWTVqdXRsa1hON09OVlU5dmhNdjgwSFNfTHZ6aXpoU2hJdVB4MTkyWU1oRHlTVWtuVjFfQjRjSWZDWU1kTS1SV0FnTnBQY0lwZzZ5LXNHWlBERmJsYnNOM2ZlSlBMd1R0aG8tdDdpMWJJaEQtcDNYUFhoMEQ0Y3Y1eUU?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "852db58bfa97993e",
+   "company": "Relay Therapeutics",
+   "title": "Relay doubles the bar, outpacing Novartis with a 60% response in rare disease - BioSpace",
+   "summary": "Relay doubles the bar, outpacing Novartis with a 60% response in rare disease BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOG1zZ0VmYUhYekF3SDRKUHBaQmFWeVRRdUxKRmFneUJyOG5VTWhSVjZUOFZfUjlzUHpxRS1Qa2g3THhqMndYUGhBbzU0NThkOUlOTDk3TjNTaFJUd0pGd29mampVMjhoLVo3c1l2R09QSVVpWFpaaVNMUG1KSWVkN3A3Rk4wWnp6UlRhQjdDSmdTeWY1Vkx4SDliZzFpbTVGXy1oVU5JaDdFb282SHFUVlRzbk9jSHRV?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "51ba8d6c32488e75",
@@ -6945,6 +7517,28 @@
    "outlet": "GenomeWeb",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "f2714f2ed9569c89",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates - Investing News Network",
+   "summary": "Relay Therapeutics Reports First Quarter 2026 Financial Results and Corporate Updates Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmZGLXJQdDRKNklGTVRIVklsOS10amJqQzBiLU5PMlR4cWVVSFlZbm8tZnF3SnVWRTFWTWwtYkRRcTFfSWRLUDU0alc2c0NaY0Ixd0xMSU5qY3h6Z2lPQXpVWndjSEJqXzlyeXRpV041TGFrUDdpb1hMa1FEZ2kzOW5Nek9SU0FUb2xDVTF0aGRDekNfWVF5bmlPbEpQZ05WZExlclhCVU5WM2tFTmIzNTV3?oc=5",
+   "published": "2026-05-05T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "3a6d5999416ca9a3",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics, Inc. (RLAY) Reports Q1 Loss, Lags Revenue Estimates - Yahoo Finance",
+   "summary": "Relay Therapeutics, Inc. (RLAY) Reports Q1 Loss, Lags Revenue Estimates Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZzNaa3hHWlFzejdYeXd6QXhjNG01TXdEajkyMk5QVmRHTnM1cGNzWDNEcW0xNGVZYk16c0F6bUNmNzg0NDZQYVEteExJMWVFb1ZDWm1VaVNNcjJvUEl1UnhhUmlMZVpHUjN3Z2lfSHdqUmdybHhmM3lFLXFGdG80QmFZLTdvV2dKbWZVUTE0UTRtdnl1YzItU1FfVDR2akxfM3RoS0oxZw?oc=5",
+   "published": "2026-05-05T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "96b42729f96a994f",
@@ -7475,6 +8069,17 @@
    "first_seen": "2026-11-23T13:54:36Z"
   },
   {
+   "id": "5d251ef65bba3667",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (RLAY) Falls Hard on Profit-Taking From 74% April Jump - Yahoo Finance",
+   "summary": "Relay Therapeutics (RLAY) Falls Hard on Profit-Taking From 74% April Jump Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXBwWkJGTS1DQVkzMnpsMVF6OG55YUFzbHByVzFjMFZzX0RIcy1VMGhkZ3lmMW1Ca1NBMUxkUGN3TTNhRUZkNHFDZFpNMHNIeHRMRjNRekFqazMwNGVTam45OWJBQVdKWGZnbk1jbnR5c2tMQkVKYlk3Yzd6N3NYbjdsa3hPdU1Fb2c5cGFCQXhqejhYSWdyZmZ5bk5naHFw?oc=5",
+   "published": "2026-04-28T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "7ba838d62a319444",
    "company": "Eli Lilly",
    "title": "A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) - Lilly Trials",
@@ -7539,6 +8144,17 @@
    "outlet": "Oncodaily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "2c6329e676e95a64",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Unveils Zovegalisib Triplet Data, Signs Pfizer Supply Deal for Phase III Plan - Yahoo Finance",
+   "summary": "Relay Therapeutics Unveils Zovegalisib Triplet Data, Signs Pfizer Supply Deal for Phase III Plan Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2dfaWVLV2tNYTZveWJ1cHRrODk2bm90THlxbTFJSFg1OWpBY0RCYnNWY3MtRXRDdVRBY2xTVHZfYXRyMXo2TnhJU2ltT2FablhFdlFBaVlmd1NBdzdrcHdKNkREMlREa2NiakFPMTBwNHFueGM3N0RTZ0V0N2VzbG5BU0JtVkhOVlFFcVlPd21jcnpPc0FSVlpVZTJyejVWZ2xHUFljNGdzYUJYT1lvMVh3MTdIUQ?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "b95bd0b92fdafc8b",
@@ -7660,6 +8276,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "c1a9423af92acaa8",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (RLAY) Is Up 30.6% After Expanding Zovegalisib Into Vascular Anomalies Data Reveal - Yahoo Finance",
+   "summary": "Relay Therapeutics (RLAY) Is Up 30.6% After Expanding Zovegalisib Into Vascular Anomalies Data Reveal Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcFRMd3BuUHBrclF3RHNvNDdVSzRtdDJ6aUFKLWg1RDYxN3hqYmkta21BZ3c3empaZEJocnlKdEl2akNTdFctYnZidFRXdUJhaE1VbXppSThJbGRSS3N3TGxtS0x3aHZZMUFYNW1iTERTVFhfRWZkdUYyajMwN2MwRC00dUJhZlRHWU02aGZMalBwNTFhR013c1FQMVVDdw?oc=5",
+   "published": "2026-04-04T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "0971cf3b7b5529d1",
@@ -8091,6 +8718,17 @@
    "first_seen": null
   },
   {
+   "id": "f0535e3049f2f121",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics: Breakthrough Designation Sets The Stage For A Key Zovegalisib Data Catalyst - Seeking Alpha",
+   "summary": "Relay Therapeutics: Breakthrough Designation Sets The Stage For A Key Zovegalisib Data Catalyst Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnF0TXpZZzB3Z0ZyLUs4UkcybnZCYWRlanJ2cThBTEMwN2dPRmRTdnY5UEJDWmhObGtLVk5tbjRZZ0pYU3JEVkNhcWE1Tjh1aW92RURKOHhTMU05eEFUNGxUUTZLell1dVlQZW8xNEgzM29tcDktVjdIWU1YRjRQUVRZeGlPeThDRkdfaXVkM0JJVnp0eFBfN0ZRZXJRT294UzIza3hvX0toWWJQVVVNV1lDV3k4cHJCWllvdjZNRFNSbXpCS2h1d1dLUlFaUjNo?oc=5",
+   "published": "2026-03-05T08:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "d4d3178df54854f8",
    "company": "Olema Oncology",
    "title": "Leadership - Olema Oncology",
@@ -8366,6 +9004,17 @@
    "first_seen": "2026-11-20T12:31:11Z"
   },
   {
+   "id": "ac5d531069c97c3e",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics - The Pharma Letter",
+   "summary": "Relay Therapeutics The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhY1VuNGJIbEtjNTJONVRBckhVTjBXOXBCT3Q5QlNVMHptYU5KbW9oS1I0cGR1Yy1KbXJRZktiWS0ycnBveDRoWGthdEMtRXhqSktYRlprZ19sZS1xRUhDblh0WXFQbk9jdGZHZjc3RlN4dw?oc=5",
+   "published": "2026-02-06T13:16:18Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
    "id": "20f9e63ef75c2a4d",
    "company": "Olema Oncology",
    "title": "Clinical Trials - Olema Oncology",
@@ -8397,6 +9046,17 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "e7e8b10be8d4002d",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics’ zovegalisib secures FDA BTD for advanced breast cancer - Pharmaceutical Technology",
+   "summary": "Relay Therapeutics’ zovegalisib secures FDA BTD for advanced breast cancer Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEl4UGp2eXl6RWNlY1N0UmRlUkRlNDdhQzY1WkI5QTFVZVEyeURwWlQ2Z3dXMFdsOUNtYng3MTFFSUFoZml5WUgzRmNwVlh5SDJ2aGpsZ2FzYlNXMUZhYVBja2lJU3dobWNYbmVxWVJGVGVBRTlFbG5GTVl4akVySF9XYk14NHV3ejBIekx4Yw?oc=5",
+   "published": "2026-02-04T08:00:00Z",
+   "outlet": "Pharmaceutical Technology",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T02:45:21Z"
   },
   {
    "id": "9e6a46bfdd93aeb4",
