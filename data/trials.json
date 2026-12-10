@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:00:29Z",
+ "updated": "2026-12-10T13:15:20Z",
  "assets": {
   "Gedatolisib": {
    "company": "Celcuity",
@@ -9,7 +9,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Imlunestrant": {
    "company": "Eli Lilly",
@@ -19,7 +19,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Tersolisib": {
    "company": "Eli Lilly",
@@ -30,7 +30,7 @@
    ],
    "ok": true,
    "count": 11,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Giredestrant": {
    "company": "Roche",
@@ -39,8 +39,8 @@
     "GDC-9545"
    ],
    "ok": true,
-   "count": 31,
-   "checked": "2026-12-10T13:00:29Z"
+   "count": 32,
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Inavolisib": {
    "company": "Roche",
@@ -50,7 +50,7 @@
    ],
    "ok": true,
    "count": 37,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "GDC-4198": {
    "company": "Roche",
@@ -61,7 +61,7 @@
    ],
    "ok": true,
    "count": 5,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Palazestrant": {
    "company": "Olema Oncology",
@@ -71,7 +71,7 @@
    ],
    "ok": true,
    "count": 6,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "OP-3136": {
    "company": "Olema Oncology",
@@ -80,7 +80,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Elacestrant": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -90,7 +90,7 @@
    ],
    "ok": true,
    "count": 43,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "MEN2312": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -99,7 +99,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Camizestrant": {
    "company": "AstraZeneca",
@@ -109,7 +109,7 @@
    ],
    "ok": true,
    "count": 24,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Vepdegestrant": {
    "company": "Pfizer / Arvinas / Rigel",
@@ -120,7 +120,7 @@
    ],
    "ok": true,
    "count": 26,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Atirmociclib": {
    "company": "Pfizer",
@@ -130,7 +130,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Tegtociclib": {
    "company": "Pfizer",
@@ -140,7 +140,7 @@
    ],
    "ok": true,
    "count": 4,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Prifetrastat": {
    "company": "Pfizer",
@@ -150,7 +150,7 @@
    ],
    "ok": true,
    "count": 12,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Lasofoxifene": {
    "company": "LeonaBio / Sermonix",
@@ -159,7 +159,7 @@
    ],
    "ok": true,
    "count": 9,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Zovegalisib": {
    "company": "Relay Therapeutics",
@@ -169,7 +169,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "JS105": {
    "company": "Junshi Biosciences",
@@ -179,7 +179,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "SNV4818": {
    "company": "Novartis",
@@ -188,7 +188,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "ECI830": {
    "company": "Novartis",
@@ -197,7 +197,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "ARTS-021": {
    "company": "Avenzo Therapeutics",
@@ -208,7 +208,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "Samuraciclib": {
    "company": "Carrick Therapeutics",
@@ -218,7 +218,7 @@
    ],
    "ok": true,
    "count": 8,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "TOS-358": {
    "company": "Totus Medicines",
@@ -227,7 +227,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "GenSci145": {
    "company": "GenSci",
@@ -236,7 +236,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   },
   "BG-75202": {
    "company": "BeOne Medicines",
@@ -245,7 +245,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-10T13:00:29Z"
+   "checked": "2026-12-10T13:15:20Z"
   }
  },
  "trials": {
@@ -4936,13 +4936,19 @@
     "Healthy Participants"
    ],
    "start": "2025-11-18",
-   "primary_completion": "2026-12-04",
+   "primary_completion": "2027-09-12",
    "first_posted": "2025-11-17",
-   "last_update": "2026-04-03",
+   "last_update": "2026-12-10",
    "enrollment": 24,
    "first_seen": null,
-   "changed": null,
-   "events": [],
+   "changed": "2026-12-10T13:15:20Z",
+   "events": [
+    {
+     "date": "2026-12-10T13:15:20Z",
+     "type": "primary_completion",
+     "text": "Primary completion: 2026-12-04 → 2027-09-12"
+    }
+   ],
    "assets": [
     "Vepdegestrant"
    ],
@@ -6723,6 +6729,36 @@
    ],
    "assets": [
     "Imlunestrant"
+   ],
+   "listed": true
+  },
+  "NCT07984769": {
+   "nct": "NCT07984769",
+   "title": "Novel AdaptiVe SIgnatera-guided Strategy With Giredestrant as Adjuvant Therapy for ER-positive Breast Cancer",
+   "acronym": "NAVIGATE",
+   "status": "Not yet recruiting",
+   "phase": "Ph3",
+   "sponsor": "Alliance Foundation Trials, LLC.",
+   "conditions": [
+    "ER-positive Breast Cancer",
+    "HER 2 Negative Breast Cancer"
+   ],
+   "start": "2027-03-26",
+   "primary_completion": "2034-03-27",
+   "first_posted": "2026-12-10",
+   "last_update": "2026-12-10",
+   "enrollment": 2572,
+   "first_seen": "2026-12-10T13:15:20Z",
+   "changed": "2026-12-10T13:15:20Z",
+   "events": [
+    {
+     "date": "2026-12-10T13:15:20Z",
+     "type": "new",
+     "text": "New trial listed"
+    }
+   ],
+   "assets": [
+    "Giredestrant"
    ],
    "listed": true
   }
