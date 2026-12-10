@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:15:20Z",
+ "updated": "2026-12-10T16:30:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "827d931f879c0df6",
+   "company": "Totus Medicines",
+   "title": "Totus Medicines Presents Updated Phase 1b Data at the 2026 San Antonio Breast Cancer Symposium for TOS-358 + Fulvestrant ± CDK4/6 Inhibitor in HR+/HER2- Metastatic Breast Cancer",
+   "summary": "",
+   "link": "https://www.totusmedicines.com/article?url=totus-medicines-presents-updated-phase-1b-data-at-the-2026-san-antonio-breast-cancer-symposium-for-tos-358-fulvestrant-cdk4-6-inhibitor-in-hr-her2-metastatic-breast-cancer",
+   "published": "2026-12-10T12:00:00Z",
+   "outlet": "",
+   "method": "newsroom page (scraped)",
+   "first_seen": "2026-12-10T16:30:24Z"
+  },
   {
    "id": "c00e39e1b7e7b803",
    "company": "Rigel Pharmaceuticals (Veppanu commercial rights)",

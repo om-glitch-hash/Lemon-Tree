@@ -1,38 +1,41 @@
 {
- "updated": "2026-12-10T16:15:20Z",
+ "updated": "2026-12-10T16:30:24Z",
  "sources": [
   {
    "company": "Celcuity",
    "site": "https://ir.celcuity.com/",
-   "feed": "https://news.google.com/rss/search?q=site%3Acelcuity.com&hl=en-US&gl=US&ceid=US:en",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "ok": true,
-   "items": 47,
-   "latest": "2026-11-09T08:00:00Z",
+   "feed": "https://ir.celcuity.com/rss/news-releases.xml",
+   "method": "newsroom rss (configured)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Eli Lilly",
    "site": "https://investor.lilly.com/",
-   "feed": "https://news.google.com/rss/search?q=site%3Alilly.com+%28%22imlunestrant%22+OR+%22Inluriyo%22+OR+%22tersolisib%22+OR+%22LY4064809%22+OR+%22STX-478%22+OR+%22Scorpion%22+OR+%22EMBER%22+OR+%22PI3K%22+OR+%22SERD%22+OR+%22HR%2B%22+OR+%22HR-positive%22+OR+%22ER%2B%22%29&hl=en-US&gl=US&ceid=US:en",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "ok": true,
-   "items": 21,
-   "latest": "2026-11-24T02:06:57Z",
+   "feed": "https://investor.lilly.com/rss/news-releases.xml",
+   "method": "newsroom rss (configured)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Roche",
    "site": "https://www.roche.com/media/releases",
-   "feed": "https://news.google.com/rss/search?q=site%3Aroche.com+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
-   "method": "newsroom via Google News (site:)",
-   "ok": true,
-   "items": 21,
-   "latest": "2026-12-09T03:08:18Z",
+   "feed": "https://news.google.com/rss/search?q=%22Roche%22+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
+   "method": "news search (newsroom not indexed)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Genentech (Roche US)",
@@ -43,18 +46,19 @@
    "items": 6,
    "latest": "2026-12-08T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   },
   {
    "company": "Olema Oncology",
    "site": "https://ir.olema.com/",
-   "feed": "https://news.google.com/rss/search?q=site%3Aolema.com&hl=en-US&gl=US&ceid=US:en",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "ok": true,
-   "items": 19,
-   "latest": "2026-11-23T22:15:15Z",
+   "feed": "https://ir.olema.com/rss/news-releases.xml",
+   "method": "newsroom rss (configured)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -65,29 +69,31 @@
    "items": 1,
    "latest": "2026-12-09T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   },
   {
    "company": "AstraZeneca",
    "site": "https://www.astrazeneca.com/media-centre/press-releases.html",
-   "feed": "https://news.google.com/rss/search?q=site%3Aastrazeneca.com+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
-   "method": "newsroom via Google News (site:)",
-   "ok": true,
-   "items": 20,
-   "latest": "2026-10-15T23:51:32Z",
+   "feed": "https://news.google.com/rss/search?q=%22AstraZeneca%22+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
+   "method": "news search (newsroom not indexed)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Pfizer",
    "site": "https://www.pfizer.com/newsroom/press-releases",
    "feed": "https://news.google.com/rss/search?q=%22Pfizer%22+%28%22vepdegestrant%22+OR+%22Veppanu%22+OR+%22atirmociclib%22+OR+%22tegtociclib%22+OR+%22prifetrastat%22+OR+%22PF-07220060%22+OR+%22PF-07104091%22+OR+%22PF-07248144%22+OR+%22CDK4%22+OR+%22CDK2%22+OR+%22KAT6%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
-   "ok": true,
-   "items": 60,
-   "latest": "2026-11-24T08:00:00Z",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Rigel Pharmaceuticals (Veppanu commercial rights)",
@@ -98,29 +104,31 @@
    "items": 3,
    "latest": "2026-12-09T13:05:00Z",
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   },
   {
    "company": "Arvinas",
    "site": "https://ir.arvinas.com/",
-   "feed": "https://news.google.com/rss/search?q=site%3Aarvinas.com+%28%22vepdegestrant%22+OR+%22Veppanu%22+OR+%22VERITAC%22+OR+%22TACTIVE%22+OR+%22breast%22+OR+%22estrogen+receptor%22+OR+%22ER%2B%22+OR+%22Rigel%22%29&hl=en-US&gl=US&ceid=US:en",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "ok": true,
-   "items": 20,
-   "latest": "2026-12-03T12:00:41Z",
+   "feed": "https://ir.arvinas.com/rss/news-releases.xml",
+   "method": "newsroom rss (configured)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
    "site": "https://leonabio.gcs-web.com/",
-   "feed": "https://news.google.com/rss/search?q=%22LeonaBio%22+%28%22lasofoxifene%22+OR+%22ELAINE%22+OR+%22breast%22+OR+%22Sermonix%22%29&hl=en-US&gl=US&ceid=US:en",
-   "method": "news search (newsroom not indexed) (own feed blocked)",
-   "ok": true,
-   "items": 7,
-   "latest": "2026-11-16T08:00:00Z",
+   "feed": "https://leonabio.gcs-web.com/rss/news-releases.xml",
+   "method": "newsroom rss (configured)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Sermonix Pharmaceuticals",
@@ -131,18 +139,19 @@
    "items": 2,
    "latest": "2026-01-09T19:12:42Z",
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   },
   {
    "company": "Relay Therapeutics",
    "site": "https://ir.relaytx.com/",
-   "feed": "https://news.google.com/rss/search?q=site%3Arelaytx.com&hl=en-US&gl=US&ceid=US:en",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "ok": true,
-   "items": 17,
-   "latest": "2026-12-07T18:27:37Z",
+   "feed": "https://ir.relaytx.com/rss/news-releases.xml",
+   "method": "newsroom rss (configured)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Junshi Biosciences (TopAlliance)",
@@ -153,7 +162,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   },
   {
    "company": "Novartis",
@@ -164,18 +173,19 @@
    "items": 1,
    "latest": "2026-11-18T06:06:02Z",
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   },
   {
    "company": "Avenzo Therapeutics",
    "site": "https://avenzotx.com/",
-   "feed": "https://news.google.com/rss/search?q=site%3Aavenzotx.com&hl=en-US&gl=US&ceid=US:en",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "ok": true,
-   "items": 7,
-   "latest": "2026-11-24T20:01:21Z",
+   "feed": "https://avenzotx.com/feed/",
+   "method": "newsroom rss (configured)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Carrick Therapeutics",
@@ -186,29 +196,30 @@
    "items": 1,
    "latest": "2025-12-10T18:30:00Z",
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   },
   {
    "company": "Totus Medicines",
    "site": "https://www.totusmedicines.com/news",
-   "feed": "https://news.google.com/rss/search?q=%22Totus+Medicines%22&hl=en-US&gl=US&ceid=US:en",
-   "method": "news search (newsroom not indexed)",
+   "feed": "https://www.totusmedicines.com/news",
+   "method": "newsroom page (scraped)",
    "ok": true,
-   "items": 1,
-   "latest": "2026-06-08T09:19:49Z",
+   "items": 7,
+   "latest": "2026-12-10T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   },
   {
    "company": "GenSci (Changchun GeneScience)",
    "site": null,
    "feed": "https://news.google.com/rss/search?q=%22GenSci145%22+OR+%28%22GeneScience%22+%22PI3K%22%29+OR+%28%22GenSci%22+%22PI3K%22%29&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (no newsroom found)",
-   "ok": true,
+   "ok": false,
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "BeOne Medicines (ex-BeiGene)",
@@ -219,7 +230,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-10T16:15:20Z"
+   "checked": "2026-12-10T16:30:24Z"
   }
  ],
  "trials": {
