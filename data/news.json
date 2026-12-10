@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:45:18Z",
+ "updated": "2026-12-10T04:00:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1720,6 +1720,17 @@
    "outlet": "Avenzo Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T17:26:27Z"
+  },
+  {
+   "id": "61e991dab5c6eca7",
+   "company": "Avenzo Therapeutics",
+   "title": "Investors - News - Avenzo Therapeutics",
+   "summary": "Investors - News Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56VW1VUnIydmROc2xVbGJqc0EyOGxYb3ZucDRDRjRlVktnazc3VXF1dktmS0NrdXlfZDNLX0c1Nng0a0ZteWd4RC1JWUZqQzFXYzVUbUxDRWdfb2VJWGNUTjMyLTkwaEhVNHc?oc=5",
+   "published": "2026-11-23T18:13:53Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-10T04:00:23Z"
   },
   {
    "id": "ed812bf08f48c7e8",
