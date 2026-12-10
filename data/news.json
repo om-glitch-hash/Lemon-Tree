@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:30:24Z",
+ "updated": "2026-12-10T16:45:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1375,7 +1375,7 @@
    "title": "FDA approves Roche’s Wilserdly for early-stage breast cancer - Investing.com",
    "summary": "FDA approves Roche’s Wilserdly for early-stage breast cancer Investing.com",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1p6RlMzc1JlQ0pYY24xSzBBcHR3N3B2Sjd3VmlvUlQwNmJtVWJYWDR5ZkpHa1FURXB2OVk1M1k1OExJV1FrTkRKMUNEMTdHTy1LMFVpNjhzU2ZZUGJlWVBUQXJjVDRvbWhNQnZpc3dUQk9sQ1g2VzJ5M2ktZTc3MHJraGhDZUltZ1o0QW5WazVmTlQwWEVqTTVzR2xKaHdfVVkxZHFCdlBqbkVCbWJMdVRQWlJoZ0tZZ2NzaA?oc=5",
-   "published": "2026-11-24T10:02:59Z",
+   "published": "2026-11-24T08:00:00Z",
    "outlet": "Investing.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T16:24:38Z"
@@ -1777,17 +1777,6 @@
    "first_seen": "2026-12-10T04:00:23Z"
   },
   {
-   "id": "ed812bf08f48c7e8",
-   "company": "Roche",
-   "title": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use - Bloomberg",
-   "summary": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVFyMXlhQ1p6d05PTGY3a1pfSG1DQk0wRldacmdKZTAxXzB2a3gzV1lRN19sUGlxTkVpWkR2UjY3OHM2SzBwRUlTSVRxaHhGdFhMYnZaVEJ2UGloUnlzRmprZkg4b0dDenpnUGtleER6amhJeFNwY3dPanloczlUWWhEdDAtWnBYM2lzLUpMcWJCc2dTOTF2eWlENkVIMWFOQWhwT1VqS3dScGdObXNWdkFfbVJiUQ?oc=5",
-   "published": "2026-11-23T18:10:33Z",
-   "outlet": "Bloomberg",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T14:44:45Z"
-  },
-  {
    "id": "b1638064a7db9c3d",
    "company": "Roche",
    "title": "Roche’s Wilserdly Nets Second FDA Approval in Adjuvant Breast Cancer - GenomeWeb",
@@ -1918,6 +1907,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-11-23T17:12:46Z"
+  },
+  {
+   "id": "ed812bf08f48c7e8",
+   "company": "Roche",
+   "title": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use - Bloomberg",
+   "summary": "Roche’s New Breast Cancer Pill Wins Approval for Broader Use Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVFyMXlhQ1p6d05PTGY3a1pfSG1DQk0wRldacmdKZTAxXzB2a3gzV1lRN19sUGlxTkVpWkR2UjY3OHM2SzBwRUlTSVRxaHhGdFhMYnZaVEJ2UGloUnlzRmprZkg4b0dDenpnUGtleER6amhJeFNwY3dPanloczlUWWhEdDAtWnBYM2lzLUpMcWJCc2dTOTF2eWlENkVIMWFOQWhwT1VqS3dScGdObXNWdkFfbVJiUQ?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Bloomberg",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T14:44:45Z"
   },
   {
    "id": "3672bd4bff807c2d",
@@ -3405,6 +3405,17 @@
    "first_seen": "2026-11-21T19:13:56Z"
   },
   {
+   "id": "4a7987c3ba1091fa",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca’s Etcamah Priced In Line With Oral SERD Market - insights.citeline.com",
+   "summary": "AstraZeneca’s Etcamah Priced In Line With Oral SERD Market insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcjMyekYzeXJKenJaUlI1Q0NXbHYxOEFUVXJBYmZRTjZXelI1a1VXeHFtZnEzRFh4RDl5bE9JVlNBM0RmSDA0bkU2QVBpc2h4SllHanlLbXdiSktBWjl0QkIxZHFUMG45dTljZHRidmdHV0ZNd1dNM3ZzZE5kd2ZSdlh1ZkwtaEVndExyVWxJcEZ6dHMxN05TS3pYakNMMm14OEdvZ3BjQk5LV3h5SlNfWFFTZHQzLTB6S0NxUk9HdGgxSk5oX2ZqQVl4WE4zQW8?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "outlet": "insights.citeline.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
    "id": "a8d044c90d93a1c5",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics to Present Preliminary Phase 1 Results from ORION-1 Study of AVZO-023, a Selective CDK4 Inhibitor, at the 2026 San Antonio Breast Cancer Symposium",
@@ -4340,6 +4351,17 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "0b268c9a8b947a39",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca (AZN): Can Precision Medicine Offset a Narrower Breast Cancer Market? - Yahoo Finance",
+   "summary": "AstraZeneca (AZN): Can Precision Medicine Offset a Narrower Breast Cancer Market? Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVhEemU3UUNyOW5Jbi0wRTZrVVFNUzBKR3Z2WGFVQ2R4UHVMM2pUblFxVnhuaDRFc1JRRTJ1Y3lyOEJCV1dLWVVIaVBvUmhfcE5TREFTS2Z0UHVMZVR0a3hrSDNXV25BUmNGc3NOQ1AwdlVZOU1pYTlYd3BheTF4c0NGWWhYYkJYcmd2eEo1cWtxaUpvMzRLbDVFYVgxLXBXRTh2dQ?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
    "id": "a0ae6866c256e3b9",
    "company": "Relay Therapeutics",
    "title": "X-Chem Announces Phase 3 Milestone in Collaboration with Relay Therapeutics - Yahoo Finance",
@@ -4516,12 +4538,45 @@
    "first_seen": "2026-11-23T10:12:57Z"
   },
   {
+   "id": "803ff17f372df599",
+   "company": "AstraZeneca",
+   "title": "Astrazeneca’s Etcamah misses in first-line breast cancer study - BioWorld News",
+   "summary": "Astrazeneca’s Etcamah misses in first-line breast cancer study BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORm5meDhvRU9XdENCTGt1R1pwUVY4bnJWRzFLTUtxNU1DT1VXZ3NyVW5Ea2tzQ2FNSFFQbFBzODJvZFl3RmcxVmI3cWZWUG4zSFAtdk9VU2MyZ1pQTTg4N3NtVlBISFI2b1JVc25KaThBd3hqeFRvVG1XQ0k4a20xdHFRaGdjcmJsSFRGdzZxN3UxR0t4UWE1TThJbEhwTE9CdTk0YQ?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
+   "id": "f62eb24afa72726d",
+   "company": "AstraZeneca",
+   "title": "Olema Pharmaceuticals Shares Fall 15.1% Following AstraZeneca SERENA-4 Trial Results - Yahoo Finance",
+   "summary": "Olema Pharmaceuticals Shares Fall 15.1% Following AstraZeneca SERENA-4 Trial Results Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWZYdDBwcERmY25oTVZpWkF5VE1qbzF4Y0VRNUFWQlVoVUQ2Tll3dm90LWI4cko1WVU4NjhMUFB6Ty1GUjZvcHpTUzY0LVFpbk5zTlZrWnU3OGcyRmE4Rlptamo4NW0yMjJqM0VLRS1pYVFQMTJYOGs3VnN3ZGF1Nm53OHR0c09uY18yY0liTDlUZW5WM0I2VXZqU0Jmdw?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
+   "id": "341d09d33f8cdfb8",
+   "company": "AstraZeneca",
+   "title": "Trial miss for AstraZeneca’s SERENA-4 Phase III trial of Etcamah - The Pharma Letter",
+   "summary": "Trial miss for AstraZeneca’s SERENA-4 Phase III trial of Etcamah The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1FrRTRra0UyWlNubEZrOFlfeEJiR1JVQWFFVXE2ZWxwMzlmYkl6Uy1ZRm9NWldSWDlUODE4VHpVMFZQamR2aUdvQ3lkSm16RjVZUDI5SG9iUzB5NkhJTXc0eDllbGhwSGZSdko2VnpuUVNsekctaHB0RnkxSkY3NEdzOU5Qam82b29lQ1gzNzFscHRIRnEwWHdvcjlobzhya3o1SlBDR2RBaWpE?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
    "id": "e184b7f52bf6bd9f",
    "company": "AstraZeneca",
    "title": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial - Yahoo Finance UK",
    "summary": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXZuTlJUUFdrR240ckk5RmxjbmR3WHlIb0gyNUlZVFJ5NzAxX1N6TnVPLWI3dWNhMF9rUWxsOTFxNXBJY25XZDJMUklWc1dmNnNpUnFtZWNib255RFFKbVlJQUpmZWNkWVZPSkI0aHpzWEFWMUxFRFYwU291UE1mYXNZYWlmNDNRa1R5QWVuTDFyMGROWTRN?oc=5",
-   "published": "2026-09-14T07:00:00Z",
+   "published": "2026-09-13T07:00:00Z",
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T09:40:28Z"
@@ -4802,6 +4857,17 @@
    "first_seen": "2026-11-23T10:12:57Z"
   },
   {
+   "id": "64c3ca41f8d26f76",
+   "company": "AstraZeneca",
+   "title": "FDA Approves AstraZeneca’s Etcamah Combination - Pharmaceutical Technology",
+   "summary": "FDA Approves AstraZeneca’s Etcamah Combination Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDV4Rk1CMS1ocXpuUUpUWTBoaWNfajRKM0JPa1BYTlJId0dPLU9mSU1LaEpGSFVuaEhwRFZ6V21Sbi1pbVBtS0ExNXFuRWpZMlZib1dVcXBzR2JQRHRORHdTNHBabWlQSlpURmJvdjduR3liNnotRTZ2UUoxU3BWQVFRVHdGNlZoREY5Ui1yMA?oc=5",
+   "published": "2026-09-07T07:00:00Z",
+   "outlet": "Pharmaceutical Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
    "id": "1bd24c5d795db417",
    "company": "AstraZeneca",
    "title": "AstraZeneca’s Etcamah combo approved by FDA - The Pharma Letter",
@@ -4838,7 +4904,7 @@
    "id": "f12f553610f83e42",
    "company": "AstraZeneca",
    "title": "FDA backs AstraZeneca's oral SERD despite adcom concerns - FirstWord Pharma",
-   "summary": "FDA backs AstraZeneca's oral SERD despite adcom concerns FirstWord Pharma",
+   "summary": "FDA backs AstraZeneca's oral SERD despite adcom concerns FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vemFCa0RqdUU3TnJ5WUJZOVM2c2kyRkpIc1Zzc2NfSDFIU3VJbmdJcjFHT2diaS1JVXpKeXRZQTc4cnZYRjdmRE9fWDdvenRDREhz?oc=5",
    "published": "2026-09-04T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -8232,6 +8298,17 @@
    "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-04T01:35:49Z"
+  },
+  {
+   "id": "f204645fdea1e429",
+   "company": "AstraZeneca",
+   "title": "Biopharma bites: AstraZeneca's camizestrant under FDA's microscope, and more from Newron, Gilead, OSR - FirstWord Pharma",
+   "summary": "Biopharma bites: AstraZeneca's camizestrant under FDA's microscope, and more from Newron, Gilead, OSR FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxWnJWcXlGOGkxdFJzSE4zMHpKaW1ROUpFWVhaNjNHaUQtZTVDN25XdVVRLWg0ZjRUM1p2bG8zUXFMRU1fMWp5TG1EcmFydEtIYzNF?oc=5",
+   "published": "2026-04-29T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
   },
   {
    "id": "800e37a9a5df9d12",
