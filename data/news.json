@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:00:25Z",
+ "updated": "2026-12-10T19:15:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -589,6 +589,17 @@
  ],
  "items": [
   {
+   "id": "b4d141aa8a41e47b",
+   "company": "Roche",
+   "title": "Roche to Present Wilserdly Breast Cancer Data at SABCS 2026 - Voice of Healthcare",
+   "summary": "Roche to Present Wilserdly Breast Cancer Data at SABCS 2026 Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWQ5YlFkRm9VTzdPaWE2NERlMUZ4QTVnclVOdnRmdDBNODNGNWpOOU04c1BfYllkZWJ0Zlk2QVZXcXdhZ1UxcFJFTUtkM1VyXzBBOHVSWlluUlhYT2U5NFlJNjVPTWdUMXcyMEMtMVRGTHV4UUJDR1g0RU1jeWdGR1lLMlQwN0VCX0NmaWxXZV9VQQ?oc=5",
+   "published": "2026-12-10T13:30:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T19:15:24Z"
+  },
+  {
    "id": "827d931f879c0df6",
    "company": "Totus Medicines",
    "title": "Totus Medicines Presents Updated Phase 1b Data at the 2026 San Antonio Breast Cancer Symposium for TOS-358 + Fulvestrant ± CDK4/6 Inhibitor in HR+/HER2- Metastatic Breast Cancer",
@@ -708,6 +719,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T04:45:20Z"
+  },
+  {
+   "id": "3262b96d6eef357b",
+   "company": "Pfizer",
+   "title": "Oncology and Obesity Pipeline Key to Pfizer's Growth Revival - TradingView",
+   "summary": "Oncology and Obesity Pipeline Key to Pfizer's Growth Revival TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZDdpd1ZTZUhtblFLUFBHc3Aya05EajB4R3RYMHhHT0VJaURsQjZVYU1NWHZ3UlVvaGlEOG81RDFRRmsyMzFYaXdhYXN2ZUh4RE9sYU84YVp0M3hBRVdJYTJLbzlFWkl0TVByZFdNS2pZV2U0aXdMZDZEM1JkWE9aemFyZFZ3MnRWOGt6UFNJVjRubk1qMEdpM05pRklzOU16b0I1MmJkeTZLMUw4cnNQRlY0VV9YSzg?oc=5",
+   "published": "2026-12-08T13:52:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T19:15:24Z"
   },
   {
    "id": "fe35a8f45d774e4f",
