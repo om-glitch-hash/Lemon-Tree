@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:45:32Z",
+ "updated": "2026-12-10T11:00:35Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2963,6 +2963,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-08T03:45:17Z"
+  },
+  {
+   "id": "58e687179eb523ac",
+   "company": "Roche",
+   "title": "Investor Update - Roche",
+   "summary": "Investor Update Roche",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjc4OWpHTFVvUG1IYTVhMFk3WXNTR1BUX2M1aG10Y04zX212Q05IOUh3dEdESXpMQjkzYlZaeFZjd0FtbFRFNzJGMFdVSzJBSzdRLWtkaDE4WEZxbVVoUENsNVgxUlhaWlJkMWpseDQydnJSRUJ6aElJQ1hINHA4M1Jac1VpemNS?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-10T11:00:35Z"
   },
   {
    "id": "69588d4e59178c68",
