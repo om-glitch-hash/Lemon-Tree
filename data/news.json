@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:00:25Z",
+ "updated": "2026-12-10T03:15:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3911,6 +3911,17 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "7c15021232dc8079",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics (RLAY) Stock Looks Fully Priced On Book Value - Yahoo Finance",
+   "summary": "Relay Therapeutics (RLAY) Stock Looks Fully Priced On Book Value Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0FhemhkZXRUVG50SEFYM3IxX0hqXzlvOG1RaTJ0NkJWeGdJZVVYT29rTmphcl9MT3l4MUxEX190a01CSmFsT2o5MVkxUVZ2RjNOalRjRjZNZFdfMkFnM1NLdF8yVDV3WXlqLWpGeG5WRVF4NE9EMXZqT0FJOUlHSklSWm9SY0UyN1pqZTU0OG5sMFFnLUZuZjl4eEg?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T03:15:26Z"
+  },
+  {
    "id": "a242ca1acc57cbdd",
    "company": "Arvinas",
    "title": "TACTIVE-U: phase 1b/2 umbrella study of ARV-471, a PROteolysis TArgeting Chimera (PROTAC) estrogen receptor (ER) degrader, combi - Arvinas",
@@ -5449,6 +5460,17 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "0c298f247c347581",
+   "company": "Relay Therapeutics",
+   "title": "J.P. Morgan Maintains Relay Therapeutics(RLAY.US) With Buy Rating - Moomoo",
+   "summary": "J.P. Morgan Maintains Relay Therapeutics(RLAY.US) With Buy Rating Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeXZLSW5PUEFiTVFON0hDcGV3eldWWHFVcHVnbnlSbDhzQXVRYk40RWdVNy11NnAxbGhOd3JmdGNkOUxXcEJjQ09nelZWMWtZYmp5dkotZGdZVGFodVp0dGVqdndtc2l6enFKRzRTNkIwckMyUzU2SnFsc2N1Z3hyTDBpclJlQzhQd2Z4MzVVaENKV0lqV1gtZERwTkR6NVBDb1BXX2tB?oc=5",
+   "published": "2026-08-04T07:00:00Z",
+   "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T03:15:26Z"
   },
   {
    "id": "158ef3a520d3c9db",
@@ -8166,6 +8188,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "10f2e2b89098177a",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Announces Clinical Data for Zovegalisib plus Atirmociclib Triplet Combination Supportive of Further Development in Frontline Metastatic Breast Cancer - Investing News Network",
+   "summary": "Relay Therapeutics Announces Clinical Data for Zovegalisib plus Atirmociclib Triplet Combination Supportive of Further Development in Frontline Metastatic Breast Cancer Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMGhGQkJrbU5ROEQ4Mm9HYllhLU92SWVISXlJRXA1b2FGUE1EZ2RVaGI5OFhnVlRpc1VtRnl2ZEstVWZkRTJSd2JDTWxnb0ZKNy1vc0h3OUlFSjM0WGlmUnc0bHkwM1VXeHIxVkFocWZzOUhjZkw2QnQwNnZ0UVpxUF92aXFjMmhYdXBmdGstS2txbXhDRXdhbUVtX09QOEpUR1NKa1pPVXRWQ3UwQUhkbnhqSGRSTnRJVlRHQzk3Y0JvWnFZeV85dGl3MnI4cGVqRjRjTENBRUIwYjJHc3VOeTJmWm1HRzQtbzZoQ25jNHJKWmVKLTZ5SFNfd2Vmemh3T2Z0aDFidTFMUDg4RXpDdDhtU0RFU3A3bDJBa2lPMkk?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T03:15:26Z"
   },
   {
    "id": "b95bd0b92fdafc8b",
