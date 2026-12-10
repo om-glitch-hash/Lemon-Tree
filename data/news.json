@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:15:31Z",
+ "updated": "2026-12-10T09:30:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3854,6 +3854,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T09:45:18Z"
+  },
+  {
+   "id": "d1937392b3f93e3b",
+   "company": "Pfizer",
+   "title": "Pfizer's Tukysa gets FDA clearance as front-line maintenance option in breast cancer - AllSci",
+   "summary": "Pfizer's Tukysa gets FDA clearance as front-line maintenance option in breast cancer AllSci",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTnlXTU5KOV85OHd6MkJhajhzT2dMVGJsOHprT1VSRlY1eUZpc2d1aWlndWxTcHVrdGdsNl9QamxEck4wWHJqTTFtMFBZREFUelpRcGUzTG9nMnVDRXJKaTJCYU5acXY3M3JpeFJibC1iazRFNTJmSWsxbG96elI2TzE0dw?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T09:30:23Z"
   },
   {
    "id": "17a392cb1702f1cf",
