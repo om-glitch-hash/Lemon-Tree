@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:30:24Z",
+ "updated": "2026-12-10T03:41:48Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -972,6 +972,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-30T09:55:06Z"
+  },
+  {
+   "id": "db34ccf752bec6fb",
+   "company": "Relay Therapeutics",
+   "title": "Citizens maintains Relay Therapeutics at Market Outperform, keeps price target at $26 - TradingView",
+   "summary": "Citizens maintains Relay Therapeutics at Market Outperform, keeps price target at $26 TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZFpKZE5va2pjN3VUbHNqOUREb2RVLVFDVnNiMWJWaXhUT0l0bmFFVU9xNnZBaTcyM2oxMmtYX0xEb3BOdjVPWTRhSzJiemRRQmdFbjcxV09BbzRYVGs5WkpDRmhsUTA3X191dmZFQ3o1UDVnTEQ1dnRnUUJ5SjNkd3RoaE9kcGoteHlQTVFUamdieUg3R3dfVHZveG5RT25yV1Zhc2tTVWdocW9iYzVzSEhIY3JJcHk5QWNQUFJicXU4d0tYYUJDOEZzUlVPVzNOU09CQUsyb0NhNmdwRFE?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T03:41:48Z"
   },
   {
    "id": "0a6cb80d141e8298",
@@ -5077,6 +5088,17 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "34e1dfa142e68570",
+   "company": "Relay Therapeutics",
+   "title": "The Zacks Analyst Blog Highlights Recursion Pharmaceuticals, Schrodinger, Relay Therapeutics and Absci - The Globe and Mail",
+   "summary": "The Zacks Analyst Blog Highlights Recursion Pharmaceuticals, Schrodinger, Relay Therapeutics and Absci The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZXNld1RUY3Y5Z19NdGdpbWhNekwydnllSkVnblFrM3dmd1BwdzNFeEtQczFGakJ5eWlaT3hlYnpMRU5yd0Joa0ZyTEZwNE5YN3BDSE54MVRXTWl2SnltVnI1cTU3Nk5Kakw5MnRlX1h0VElDUkxwVjY3bV9TLXoweGpmaHZuTmdXYkZpQWExNUw0UHY0TlNtUDMzd0lUUDd1X3YtUEJEMnMtdFI2YmhZaThBdlJFVmdmNG5VbWpjNmJDQTRDdUdVUUY4bEU0Z3pXVHhyaVF1V0JvSXhPUTdETElsYXdNYlNFU3BCZTRwNzdOTW9RSVdueUtiM1V6Y2Q3cjdDS29yRWNWcHpYdENiTHVORQ?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "outlet": "The Globe and Mail",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T03:41:48Z"
+  },
+  {
    "id": "90922fc55b801e29",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
@@ -5152,6 +5174,17 @@
    "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "cfc3c07cb58ab55a",
+   "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
+   "title": "LeonaBio Reports Second Quarter 2026 Financial Results and Provides Business Update - GlobeNewswire",
+   "summary": "LeonaBio Reports Second Quarter 2026 Financial Results and Provides Business Update GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZFRKbjNfUnktRlA2MmZySHA1eEprcTlSaDN2THBsRXEwZjNKejhCRng4aEc0LVIwandGRlJwQmcyQ0ZTWlZMcnBYTzR5UjM4Ni1zY0t6TGNWZURBU05hUDdvRFlUNVZ6dEJWRzE0ZVVpMHozTllHWlR5NFNHdnlEdjBQM2lPYVlVSllORF9Nc0FzeHZkNVBOUXJsYkNCZHhOVlVZYmNrTGZ5SFRMRW5QS29pNDNqamNXbVZQeWZUeFFpb3hJSmtVWlFCYjBfQW54dWhwT2ZCeW9oS2d0WHRuYm4zX2JWeUVfUnF3?oc=5",
+   "published": "2026-08-14T07:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-10T03:41:48Z"
   },
   {
    "id": "4bc157ecf64e3e22",
@@ -6445,7 +6478,7 @@
    "company": "AstraZeneca",
    "title": "Camizestrant combination delayed time to first progression by 55% and to second progression by 37% in patients with advanced HR-positive breast cancer with an emergent ESR1 tumour mutation in SERENA-6 trial - AstraZeneca",
    "summary": "Camizestrant combination delayed time to first progression by 55% and to second progression by 37% in patients with advanced HR-positive breast cancer with an emergent ESR1 tumour mutation in SERENA-6 trial AstraZeneca",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTmJGU0RWUmR1TVpIc0ZlUFkwbC1pQ2xydmNjWGdpV0dMT240M3dsNllXSE1TREtwUnp1bWx2YXJJZXZ3Sy14NFliaHlkdFJaT1pCbkViRkpWMDBDV0p4OXVHNFdkTWRTaHVjS2phRUFlWUpqdjhBWWRoajR4U2ZKREVvT2l6cGc0N0lZX2U4UlhGVW15S1RyU0djcWRNYnhVR2VpWVJmOTFzT3dVTENWb1ZsT1g1MW82SEwwdWhXN05BdWxuUHhUYnRaVUY2eHJlZ3ZPaU0wZGItR1VhcDVMbEpaaDJWckF6QzI5eTB6b01DYzNUMzlj?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNTldzbXROTjZwcE5kdV9WMDBUd243ZGpjRm9odmFOaGdMUVlIbXhTYlRZMUw5enQ3anVYRUZ1ZmVZdzBPOXpybE5RRDVfeFlHSzFwMU92Rlg1S3ktTkxITTZWZTNjelBqeHQ4Y1k5S0pkdU5UWG1DUmxxUUZxdnVQNlgtcnAzVi1FbUJmWUlTSi0wYVFEeTNsRkxJSUtWU3F6UlVPejdiTG01cHh5Y0FVZE5rVExaUFhrVl9SQmFfeENoYkZ1NHFWejlabm02cWtIcUwycmxrenBBaVpmVlkzdUhUSDlKd2ZUa3BvNmdXVmtmRUt2RXJNRXB5TEM4aVl2WjJ6RnNadnlVSDU2R0FDaGNiZjhUdEQ0TFJ2dHk3ZEliN2JYNW9OUlcxa3NxQQ?oc=5",
    "published": "2026-06-02T07:00:00Z",
    "outlet": "AstraZeneca",
    "method": "newsroom via Google News (site:)",
