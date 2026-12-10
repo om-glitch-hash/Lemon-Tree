@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:00:33Z",
+ "updated": "2026-12-10T18:15:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4868,6 +4868,17 @@
    "first_seen": "2026-12-10T16:45:19Z"
   },
   {
+   "id": "ca29d0bd38a6fd35",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca Secures FDA Nod for New Breast Cancer Therapy Etcamah - Yahoo Finance",
+   "summary": "AstraZeneca Secures FDA Nod for New Breast Cancer Therapy Etcamah Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTU0TElXV2JBelQ4ODl6Y2xRa0RweHlNU3d1OVhBeVk1eHNqanVVdXhDSmR0M3dhSUxpc1dsel9MS2hUWTVYTEg0YWlxMmlKR25hd2ZxYzlQT0R3SW5nSUVZMVR0U0IzOVphWXJ2MEZGakxFUFFhT29wMHpjcy1JZ04yaHF4VzQwQ3BPeFBhSmdBSnltSkhfWDhMRQ?oc=5",
+   "published": "2026-09-07T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T18:15:21Z"
+  },
+  {
    "id": "1bd24c5d795db417",
    "company": "AstraZeneca",
    "title": "AstraZeneca’s Etcamah combo approved by FDA - The Pharma Letter",
@@ -5894,7 +5905,7 @@
    "id": "59285cb2ae20e440",
    "company": "AstraZeneca",
    "title": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review - FirstWord Pharma",
-   "summary": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review FirstWord Pharma",
+   "summary": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45cTY0REl6OTVFX2ZXR1lDOUJnSzh2dTNaRVNadGRVdnFmOHRNeXNMTVVycV9MQmJHdVVMQUd1Wi1SVEtGeHd5LTNaRmtmR1dGVG5v?oc=5",
    "published": "2026-07-23T07:00:00Z",
    "outlet": "FirstWord Pharma",
