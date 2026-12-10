@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:20:06Z",
+ "updated": "2026-12-10T19:30:22Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1887,6 +1887,17 @@
    "first_seen": "2026-11-23T18:14:33Z"
   },
   {
+   "id": "c353bdd73c9ef042",
+   "company": "Avenzo Therapeutics",
+   "title": "Patients - Avenzo Therapeutics",
+   "summary": "Patients Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UcG1ld1FnQXJvenJSMWFEemJhOGk4QlA1Q3poVXpTdWo5ZDR2RWsyZFFHbXduaUFDZ3lDTWd4VTloTkFK?oc=5",
+   "published": "2026-11-23T17:02:17Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-10T19:30:22Z"
+  },
+  {
    "id": "8aba16cb3267e903",
    "company": "Roche",
    "title": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years - www.marketscreener.com",
@@ -2160,6 +2171,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-22T05:41:18Z"
+  },
+  {
+   "id": "0e827150a5e93519",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics Announces Closing of Merger with Rallybio Corporation and Previously Announced $215 Million Concurrent Private Placement - Avenzo Therapeutics",
+   "summary": "Avenzo Therapeutics Announces Closing of Merger with Rallybio Corporation and Previously Announced $215 Million Concurrent Private Placement Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOUHppR3hGSUNacERfQ3JXUFBabGJnZzdfdHdfRTI2TENGbFhoaGlHVzFUUGFyQ1l4V1JmRHhmZWhWR3NyMkh6b3Rma0VaaUdPal8wa2VPbWRlT1VFZXVNU2VTWkhlSUlfb291VnNNd0VQcG1NWlRrc3pZbmQ3Ny1VcHJQdU95UVB0WXUwZlNjeENZbV9PM0hUbE5zeXYxd2l4M1VINUh5TGFRWnYzc2lzTjJGdlllQy16Zmt0MGFQcVktWUpxakxwN0V1MUJuT3lWLUxsOVFpVTNFNW9POFdjRmFtOHpzUnY3NEhJRk90eFF4TE8wQnhxTFZXcGQ2bGp1TXBpQ0c2OHRGSVk2N0FRY0ZJWlVzX3dwSGYyanE4eUhNVGpFZjVzV1UtZk9pc21OWG9ka0ZtM0FUVUhl?oc=5",
+   "published": "2026-11-20T08:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-10T19:30:22Z"
   },
   {
    "id": "c168ae4f2a92bcf0",
