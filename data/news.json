@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:30:29Z",
+ "updated": "2026-12-10T04:45:20Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -611,6 +611,28 @@
    "first_seen": "2026-12-09T09:00:29Z"
   },
   {
+   "id": "6690cdc7a36217db",
+   "company": "Roche",
+   "title": "Roche To Present Data At SABCS Affirming Wilserdly As Breast Cancer Endocrine Therapy - Nasdaq",
+   "summary": "Roche To Present Data At SABCS Affirming Wilserdly As Breast Cancer Endocrine Therapy Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlNpVUkxUnBzQzZ1bjdZVWM3RXdSaUh5ckFFaFVxMmVHYURvYnZ4TGh6Yng1Y2twNXZoUHBxRkZUam1ld2RjX0JEY3hITUp6VHhFTGJwcjN3VE9JWUpnN3hXSnhsRllaaXRLbzdBY290QmZtQzlqNVNKQUtuMnVsclVTVUFuVG9EeVVGOS1laXFpZ19ZRFprR0tZSjVNcHU4SEdUemtFNG44SHJa?oc=5",
+   "published": "2026-12-09T07:30:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T04:45:20Z"
+  },
+  {
+   "id": "e49b20c60c9ff45d",
+   "company": "Roche",
+   "title": "Roche Holding (SWX:ROP) Unveils Breast Cancer Data That Could Reset Early Care - Simply Wall St",
+   "summary": "Roche Holding (SWX:ROP) Unveils Breast Cancer Data That Could Reset Early Care Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQVVfSlgwZ24wUmFYOE9HdU1QU2VTRXdKSmNUemNTQldKZGM5aVZUMFd3dXZocW9DZnlDVGVobTVvS21KZk5WUTJTbHZOYnVXMWctR0pYWDhfWENSMjUxeUM4YnlwQ2ZTRVpWaUpTNksyOWRxWXFFUkVNT1VWVTVqUnBlOFFNUHJkb1VJY2lQNnVPamNZbTZyejdseEg3ZFlGeFhXVVd4YzZfcWhyd0l5dTBVQzlQbjdIVFBkbXd0WlRmWHZqejk2akhhUjdBbXZxYUE3UTZuWTBaYlpDMml3WFREOGnSAeoBQVVfeXFMT05Qa2JTVXZESnk0enA4UWtuS2ZwbGJsdGliYktyOUR3Z01Vb3FWNkZqa2Vld29UNVNWcWppS3NNZUZ1TGFlOUl6SGFMU3VOZGZGUkFlZGIzUC1udWNVNUdMVEtvanYxLW9iZTBSbHBzTkY3NVBVbTYtUHhVaUJFZWZraWJBZ0VwZlc0TVJlQ2hqQ0NaYnhjYi1zYnpqUENscVA0bHg5dDhJZFBWRjRGUVBqYXJkc2RfbEdKdGFIM3pUdWhQai1SM18tNU4tRjBWdm00MEJ6Nm1HcXZYNnozU1pLeTJaV0tYZWhB?oc=5",
+   "published": "2026-12-09T06:14:42Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T04:45:20Z"
+  },
+  {
    "id": "6078696321139b6a",
    "company": "Roche",
    "title": "Media Investor Release EN Template - Roche",
@@ -633,6 +655,17 @@
    "first_seen": "2026-12-08T20:03:53Z"
   },
   {
+   "id": "091f93679f4b59c9",
+   "company": "Roche",
+   "title": "Roche présente de nouvelles données sur le Wilserdly - TradingView",
+   "summary": "Roche présente de nouvelles données sur le Wilserdly TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wQndtelJIQ0NLbXBZczJtMDM0ektTRzM2R3VhX0J4eFgxUXN5LXVzWjllMDVaX21hWFJXLUxpMkMtOWVKbXk0ekZtUUVkLVcwb3FLUmQ4LVFrSWtpLTBHdFF0MA?oc=5",
+   "published": "2026-12-08T17:41:17Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T04:45:20Z"
+  },
+  {
    "id": "f37775d30e0ba3c9",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics (NASDAQ:RLAY) Locks In Its Late-Stage Cancer Trial - Kalkine Media",
@@ -642,6 +675,28 @@
    "outlet": "Kalkine Media",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "0a7474f9c99d449f",
+   "company": "Roche",
+   "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - The Manila Times",
+   "summary": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQb2V2VGRNRUNhY2FaaFVVZ01vVGFqQ2lOR0RTbVRBLVgzTjBzOVZVd3FXVFNiSm04LUVnS1l2NUJQQXA0bkZNSGk2WlJPNW9TTHZLaUNDU2poSWI5bUNiZS1UMmRZSzI1VjMyT3ZRNXJpYzd1WUpCUmhPRHc3emQybXhzVU1BYWx0aUJBLUNxQ1l5SDFIZ2FlckMxQU1fdFdxVlU3bHFiWnQ3SFlzeDEwUm9tMU9TY054ZEhNVldKcFJvbEVWMVJER1RzNm5ocWpNTVN5b0VwZm1MMlA2cWtkTFpmOTZDNC1mc1ZTRW5IOFMxNkFzNDdmd09sNE9ncFBIQmt4b3VaYTAyMkZyU3dzVDNBUER1Z20zY3daeW5iMVR6TFdJeWFkLTA1WkzSAbICQVVfeXFMT01wNnBRbFZjNG5aaDJDdlhPV0VJZGg0eFEydW95VUF0TE1QODk2ZE9uYUJnQ2JxZTdFSGJpeGVBNXoyWlN1dmpwajRQaVhxYy00VmFkczdxSEJwaDJtaGlZTFFRVUIwTWxTOC1yX3N6VXE1SUV6YTdBQUpZTFRuQTUtSlh3UzhhbEdJdHlwTUttZXozSUlUdFVrUHlNOHB2dVFpZ3FELVl6cUZ4U3Z5NmRDM3IzeUw3aHNPV3dYVnBOc1EtaE4zbVBlSUcwdkZqcnhKR2xjVV80Z1VDczNXU01FRzN5eUh2cFFRN0ZBZHVKQzJHYnVYXzIyZUxHZWZ4eEt5WEpndEV4LWNFczJwT3NCRE03Z0hTZ3RwS1FJUnZqOTd6bTU5SFJNc2wtZFhuWUVn?oc=5",
+   "published": "2026-12-08T17:32:05Z",
+   "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T04:45:20Z"
+  },
+  {
+   "id": "e5d5e594c17056aa",
+   "company": "Roche",
+   "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - Yahoo Finance UK",
+   "summary": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnhnNEVybE5wMFBvRDRZekJRdnFoSU1uNlUwVXV5bkZHM0xDelhCSlFENVh3RHFjR1FXcGtHVXN0eWlXa0VKTEU1amFXS25hUFdTaGVETXhNdldpVlpuRFJkRzZuVi1lcHNZazMwNTVVQzJuR0dNQ1RZekE5MkEzOGJIVWJkUkk?oc=5",
+   "published": "2026-12-08T17:15:00Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T04:45:20Z"
   },
   {
    "id": "fe35a8f45d774e4f",
@@ -1062,17 +1117,6 @@
    "first_seen": "2026-11-26T19:50:12Z"
   },
   {
-   "id": "b690eb3f44e09629",
-   "company": "Roche",
-   "title": "Roche’s Wilserdly becomes first oral SERD FDA-approved for early-stage breast cancer - R&D World",
-   "summary": "Roche’s Wilserdly becomes first oral SERD FDA-approved for early-stage breast cancer R&D World",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzZpQVJnTlRBWVR5Z3BteU9MaVc2d3pSb0xRR2t0bkhDRlFrSDlfVnFlTEROLWlBd0Mtc1VnWHY1MEdZYlVndHJXeXVxbDl1cXdtTHBDOW42SjdCWDlJOTA3YnFRakdzMFhtNWI2OHdVMnpDTlJWbTlZaGVDc3R2UmpjOEkxVTBnWW9SbUZuY19tOHhjMHoyWWxrcm5OdVVhdklr?oc=5",
-   "published": "2026-11-25T19:03:31Z",
-   "outlet": "R&D World",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T19:36:47Z"
-  },
-  {
    "id": "1d543b35f32bde27",
    "company": "Roche",
    "title": "Roche wins FDA nod for Wilserdly in early-stage breast cancer, cuts recurrence risk by 30% - Indian Pharma Post",
@@ -1115,6 +1159,17 @@
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T23:16:56Z"
+  },
+  {
+   "id": "b690eb3f44e09629",
+   "company": "Roche",
+   "title": "Roche’s Wilserdly becomes first oral SERD FDA-approved for early-stage breast cancer - R&D World",
+   "summary": "Roche’s Wilserdly becomes first oral SERD FDA-approved for early-stage breast cancer R&D World",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzZpQVJnTlRBWVR5Z3BteU9MaVc2d3pSb0xRR2t0bkhDRlFrSDlfVnFlTEROLWlBd0Mtc1VnWHY1MEdZYlVndHJXeXVxbDl1cXdtTHBDOW42SjdCWDlJOTA3YnFRakdzMFhtNWI2OHdVMnpDTlJWbTlZaGVDc3R2UmpjOEkxVTBnWW9SbUZuY19tOHhjMHoyWWxrcm5OdVVhdklr?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "R&D World",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T19:36:47Z"
   },
   {
    "id": "c40bcd9bb2cae134",
@@ -1161,17 +1216,6 @@
    "first_seen": "2026-12-08T15:30:36Z"
   },
   {
-   "id": "280ec438b6f2b09a",
-   "company": "Roche",
-   "title": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of market - FirstWord Pharma",
-   "summary": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of market FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YRmJhSWtxd244Mk1NWVhXNWRuY0ZlOVkxOFlLV19vVXRMRFh4SmdvcmdfYTAzd0JEWDNuc2wtNWxBRmJyTUFVM3NyeTZZaHBmaFNZ?oc=5",
-   "published": "2026-11-24T18:43:50Z",
-   "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T01:53:21Z"
-  },
-  {
    "id": "ea88440859e0db49",
    "company": "Roche",
    "title": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of early-stage breast cancer opportunity - FirstWord Pharma",
@@ -1181,17 +1225,6 @@
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T19:28:47Z"
-  },
-  {
-   "id": "9c3461a1540192c5",
-   "company": "Roche",
-   "title": "FDA nod expands Genentech’s Wilserdly to early breast cancer - BioWorld News",
-   "summary": "FDA nod expands Genentech’s Wilserdly to early breast cancer BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM3E5X2s3TVd1WURLTWdORjBjdi1WM3d2cm11YWl2SXZEUVdyb21CQ3JsdVdSX192YWRfdW96d1Bqd0FJQXB3bFR1bzlaQUdwNEJ2eHUyNjNkal9GNk1MbklMNHptT3lJSnFNSkdDREZiSG5ocnNNS3RrblZOZlp4UzAxNWZmTlJ0N1EyUUJ6V2taRzBfVkUtLUFGc2JNcUE2SWc?oc=5",
-   "published": "2026-11-24T16:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T03:54:10Z"
   },
   {
    "id": "727311e6133e3b6c",
@@ -1205,17 +1238,6 @@
    "first_seen": "2026-11-24T16:24:38Z"
   },
   {
-   "id": "37a0c67a649b5be1",
-   "company": "Roche",
-   "title": "Roche two for two with breast cancer approval for Wilserdly - pharmaphorum",
-   "summary": "Roche two for two with breast cancer approval for Wilserdly pharmaphorum",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUM3SlR5alQ1T0xqVTgtYVY5Sk5KcERnVVl3cmFsYTVUNnRKcE51dF9MWXJ5RzlkSEEtRFRNRFNYdTRRQzRNejBZUUlXUTBDQUt6V2xsaGlOWlptWjc1X1FvenlOTlFDbHcxVjFiZ0FxYmlPUXpqNEpObndHNWlmbWh3?oc=5",
-   "published": "2026-11-24T14:14:13Z",
-   "outlet": "pharmaphorum",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T15:08:30Z"
-  },
-  {
    "id": "76c906b45dbf58df",
    "company": "Roche",
    "title": "Roche (RHHBF) Gains FDA Nod for Wilserdly Breast Cancer Therapy, Strengthening Dividend Appeal - GuruFocus",
@@ -1225,17 +1247,6 @@
    "outlet": "GuruFocus",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T14:04:31Z"
-  },
-  {
-   "id": "19dc0eab7f1f778c",
-   "company": "Roche",
-   "title": "Roche's Wilserdly Could Reach $9B Peak - Briefs Finance",
-   "summary": "Roche's Wilserdly Could Reach $9B Peak Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2dUSm5uV0xqZWRoRnJwbnpBYXpwekNxWk0tWllneDJlNnoxeUFVMkZWQ1YzSGI5Z04yVTVxd1VNU0ZqOU5ubjVOSjZacHBFNHZfeGFBcGdEVS1VT1dhQ3VQYk05dmpNRktGd1d0d0tmaWFGMXJhNHZpRFMtZmJqVW1ENFVDbEcxa1R4RHpTMV8?oc=5",
-   "published": "2026-11-24T13:15:00Z",
-   "outlet": "Briefs Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T19:28:47Z"
   },
   {
    "id": "3686d80079a63643",
@@ -1258,17 +1269,6 @@
    "outlet": "TipRanks",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T14:04:31Z"
-  },
-  {
-   "id": "82d1037f6c7db537",
-   "company": "Roche",
-   "title": "Roche wins US approval for Wilserdly in early breast cancer - The Pharma Letter",
-   "summary": "Roche wins US approval for Wilserdly in early breast cancer The Pharma Letter",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWJWbXZXc2NFbjA4MGNLa3JrWVRMREU4QzFBT3k4azhVcWJXZXBuWERQLUxKampXc01fQlFtQ1NiTk1IRTA0T3JiN1ZSakk4THRySEVZVzBTcHhleXZ1MjI4bGFFbXpGODFqWVNfelZvWC1wM25oUmM5UVExQUFyeDNtaEhCTWJLRVZKRHlTemh6dzdEbWNkRW0zRDZlUnJicjhPYXNn?oc=5",
-   "published": "2026-11-24T12:13:17Z",
-   "outlet": "The Pharma Letter",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T12:43:38Z"
   },
   {
    "id": "b8eb54b6af954b05",
@@ -1368,6 +1368,61 @@
    "outlet": "Investing.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T16:24:38Z"
+  },
+  {
+   "id": "280ec438b6f2b09a",
+   "company": "Roche",
+   "title": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of market - FirstWord Pharma",
+   "summary": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of market FirstWord PHARMA",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YRmJhSWtxd244Mk1NWVhXNWRuY0ZlOVkxOFlLV19vVXRMRFh4SmdvcmdfYTAzd0JEWDNuc2wtNWxBRmJyTUFVM3NyeTZZaHBmaFNZ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T01:53:21Z"
+  },
+  {
+   "id": "9c3461a1540192c5",
+   "company": "Roche",
+   "title": "FDA nod expands Genentech’s Wilserdly to early breast cancer - BioWorld News",
+   "summary": "FDA nod expands Genentech’s Wilserdly to early breast cancer BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM3E5X2s3TVd1WURLTWdORjBjdi1WM3d2cm11YWl2SXZEUVdyb21CQ3JsdVdSX192YWRfdW96d1Bqd0FJQXB3bFR1bzlaQUdwNEJ2eHUyNjNkal9GNk1MbklMNHptT3lJSnFNSkdDREZiSG5ocnNNS3RrblZOZlp4UzAxNWZmTlJ0N1EyUUJ6V2taRzBfVkUtLUFGc2JNcUE2SWc?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T03:54:10Z"
+  },
+  {
+   "id": "37a0c67a649b5be1",
+   "company": "Roche",
+   "title": "Roche two for two with breast cancer approval for Wilserdly - pharmaphorum",
+   "summary": "Roche two for two with breast cancer approval for Wilserdly pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUM3SlR5alQ1T0xqVTgtYVY5Sk5KcERnVVl3cmFsYTVUNnRKcE51dF9MWXJ5RzlkSEEtRFRNRFNYdTRRQzRNejBZUUlXUTBDQUt6V2xsaGlOWlptWjc1X1FvenlOTlFDbHcxVjFiZ0FxYmlPUXpqNEpObndHNWlmbWh3?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T15:08:30Z"
+  },
+  {
+   "id": "19dc0eab7f1f778c",
+   "company": "Roche",
+   "title": "Roche's Wilserdly Could Reach $9B Peak - Briefs Finance",
+   "summary": "Roche's Wilserdly Could Reach $9B Peak Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2dUSm5uV0xqZWRoRnJwbnpBYXpwekNxWk0tWllneDJlNnoxeUFVMkZWQ1YzSGI5Z04yVTVxd1VNU0ZqOU5ubjVOSjZacHBFNHZfeGFBcGdEVS1VT1dhQ3VQYk05dmpNRktGd1d0d0tmaWFGMXJhNHZpRFMtZmJqVW1ENFVDbEcxa1R4RHpTMV8?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Briefs Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T19:28:47Z"
+  },
+  {
+   "id": "82d1037f6c7db537",
+   "company": "Roche",
+   "title": "Roche wins US approval for Wilserdly in early breast cancer - The Pharma Letter",
+   "summary": "Roche wins US approval for Wilserdly in early breast cancer The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWJWbXZXc2NFbjA4MGNLa3JrWVRMREU4QzFBT3k4azhVcWJXZXBuWERQLUxKampXc01fQlFtQ1NiTk1IRTA0T3JiN1ZSakk4THRySEVZVzBTcHhleXZ1MjI4bGFFbXpGODFqWVNfelZvWC1wM25oUmM5UVExQUFyeDNtaEhCTWJLRVZKRHlTemh6dzdEbWNkRW0zRDZlUnJicjhPYXNn?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T12:43:38Z"
   },
   {
    "id": "64ed01a45327951f",
@@ -1535,17 +1590,6 @@
    "first_seen": "2026-11-19T18:25:38Z"
   },
   {
-   "id": "3672bd4bff807c2d",
-   "company": "Roche",
-   "title": "Roche's Wilserdly FDA Broad Approval Boosts Outlook - Briefs Finance",
-   "summary": "Roche's Wilserdly FDA Broad Approval Boosts Outlook Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM0pEMXdfN25IV2pyaGgzSGdKWFFmQzVKUHI2bXZQa29qZEh2T0NMWmV0UkNHdnNqcVpQaWZuSE5uRzFuWUlXUmprWUFrS1ZfWGN6aE10UDNyOWIzVWpJQ1BjMXFXdU90LVFfR0ExZnAwR1hzZ2NrZFhUb2FqUVdvdVhhRkNjeGNkamtkbU5rR2pxUQ?oc=5",
-   "published": "2026-11-23T22:10:49Z",
-   "outlet": "Briefs Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T03:38:13Z"
-  },
-  {
    "id": "b5e2a456fcc07491",
    "company": "Eli Lilly",
    "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium - Eli Lilly",
@@ -1700,17 +1744,6 @@
    "first_seen": "2026-11-23T19:25:06Z"
   },
   {
-   "id": "f218eb0f5f8e482b",
-   "company": "Roche",
-   "title": "Roche's breast cancer pill wins U.S. approval for use after surgery - Quartz",
-   "summary": "Roche's breast cancer pill wins U.S. approval for use after surgery Quartz",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94bVQtQXVIanZGV2lLMzJXSE5GU0lMcVA5VW9xWGRiazZvdkhuLWxzYmRGQVFIWHpTLWlOWlVYaU1ocmRTb1lwaW8ycDBnQWJhMGxBb19heUs1RGcyN3lDMHZhSG15QzdUYVlYOUd2TWRjZw?oc=5",
-   "published": "2026-11-23T18:41:55Z",
-   "outlet": "Quartz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T19:25:06Z"
-  },
-  {
    "id": "6a834fdedea4719c",
    "company": "Avenzo Therapeutics",
    "title": "News - Avenzo Therapeutics",
@@ -1773,17 +1806,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWMtNVVOX3ZRN05GNy1jNzFRS3lXaC1XbGhwX0dMUWc1dXJ6cjdmOHIxdGZwRENLdzFiWUNHM29hS0pRNThkSnZOTW1fallaX1dsbjFPN2ZGWXZ4VEdLLUhQUldSc29lVEd6RUlFMktnaTlRWGZrMWZab25kTkd4dTRlMTlqWXZGQUswOHUzTWhfTzJfX1V0eDRn?oc=5",
    "published": "2026-11-23T17:26:15Z",
    "outlet": "KFGO",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T18:14:33Z"
-  },
-  {
-   "id": "cf98e2c2db70922f",
-   "company": "Roche",
-   "title": "Roche opens key early-stage breast cancer market for oral SERDs with Wilserdly FDA nod - Fierce Pharma",
-   "summary": "Roche opens key early-stage breast cancer market for oral SERDs with Wilserdly FDA nod Fierce Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR2RrQzBCa2lVTThuaV9GbHpCNnFpT0RxUlZwODBTbmJLU3o1X3pNSWdnWTdnc1NhRTdMblFLMHZEdVFLSkFOZmpnZjNKVEY5QXhkNVB1NVhWeGRoaEFUcFlPLXdyeVU0RUNjWGd3TGRkeG9LT1JWSzhETXFMSjhGbFVIRFNxWW1ZaVd4eF9fYmVtNkVxbVdEUFdKeENqTXQ0anJkYlNWYUc1dV9WUnYweGRnOA?oc=5",
-   "published": "2026-11-23T17:25:13Z",
-   "outlet": "Fierce Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T18:14:33Z"
   },
@@ -1887,6 +1909,39 @@
    "first_seen": "2026-11-23T17:12:46Z"
   },
   {
+   "id": "3672bd4bff807c2d",
+   "company": "Roche",
+   "title": "Roche's Wilserdly FDA Broad Approval Boosts Outlook - Briefs Finance",
+   "summary": "Roche's Wilserdly FDA Broad Approval Boosts Outlook Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM0pEMXdfN25IV2pyaGgzSGdKWFFmQzVKUHI2bXZQa29qZEh2T0NMWmV0UkNHdnNqcVpQaWZuSE5uRzFuWUlXUmprWUFrS1ZfWGN6aE10UDNyOWIzVWpJQ1BjMXFXdU90LVFfR0ExZnAwR1hzZ2NrZFhUb2FqUVdvdVhhRkNjeGNkamtkbU5rR2pxUQ?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Briefs Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T03:38:13Z"
+  },
+  {
+   "id": "f218eb0f5f8e482b",
+   "company": "Roche",
+   "title": "Roche's breast cancer pill wins U.S. approval for use after surgery - Quartz",
+   "summary": "Roche's breast cancer pill wins U.S. approval for use after surgery Quartz",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94bVQtQXVIanZGV2lLMzJXSE5GU0lMcVA5VW9xWGRiazZvdkhuLWxzYmRGQVFIWHpTLWlOWlVYaU1ocmRTb1lwaW8ycDBnQWJhMGxBb19heUs1RGcyN3lDMHZhSG15QzdUYVlYOUd2TWRjZw?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Quartz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T19:25:06Z"
+  },
+  {
+   "id": "cf98e2c2db70922f",
+   "company": "Roche",
+   "title": "Roche opens key early-stage breast cancer market for oral SERDs with Wilserdly FDA nod - Fierce Pharma",
+   "summary": "Roche opens key early-stage breast cancer market for oral SERDs with Wilserdly FDA nod Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR2RrQzBCa2lVTThuaV9GbHpCNnFpT0RxUlZwODBTbmJLU3o1X3pNSWdnWTdnc1NhRTdMblFLMHZEdVFLSkFOZmpnZjNKVEY5QXhkNVB1NVhWeGRoaEFUcFlPLXdyeVU0RUNjWGd3TGRkeG9LT1JWSzhETXFMSjhGbFVIRFNxWW1ZaVd4eF9fYmVtNkVxbVdEUFdKeENqTXQ0anJkYlNWYUc1dV9WUnYweGRnOA?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T18:14:33Z"
+  },
+  {
    "id": "9a81be690d86ea79",
    "company": "Roche",
    "title": "Early Breast Cancer Approval Expands Giredestrant's Oral Solid-Dose Demand - PharmTech.com",
@@ -1951,6 +2006,17 @@
    "outlet": "Digg",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T20:26:32Z"
+  },
+  {
+   "id": "c3b8e9f4a4bb73de",
+   "company": "Roche",
+   "title": "FDA Approves Giredestrant for Early-Stage ER-Positive Breast Cancer - Pharmacy Times",
+   "summary": "FDA Approves Giredestrant for Early-Stage ER-Positive Breast Cancer Pharmacy Times",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2dXUXNUcXZmeUhBSmhjRHZYbXFBMmVzbVpRVEZHeEpUajM0YklPRUV6Rk1VSzdXM25TVjQtbm9CQW5raFIwRVlXUVh2dDFIQWJrNmpoblhRX1lBS05wank4TUtYTk5aZXgySXlrck1oSkNjNHBxdU02WmV1V3V5TVgtWkZvMS1pRXVCb2ZvTGc5TDQzNGJmNHp6UkNlRVBjMGN6VQ?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Pharmacy Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T04:45:20Z"
   },
   {
    "id": "4d0ea200d6cc2838",
@@ -2250,12 +2316,12 @@
    "first_seen": null
   },
   {
-   "id": "516380b9b0c91964",
+   "id": "e8b551f94c79001f",
    "company": "Roche",
-   "title": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer - Dealroom",
-   "summary": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2RMUVBYQkFxMllZQk1NSXlFOXNMQ0xibXJDUGpXQ3VOVEYzWXFOR0Q4M21IUk53VDRUMDlybXFwektPZWdxVWZjOWY2UWZYVnNYZVQtNzUxMXlQQzFiRFg0aHplUldOX0xqZ2w1S2NsUmpYY1pTQkhUUXdObzBaYTB2VTJxMXVzMFRwM1hieDRocFViTjV1LS1iNk91Y2FoN1BGSG5acG80U3ZMQTY5Tm5ZTjFLbzdH?oc=5",
-   "published": "2026-11-17T19:19:15Z",
+   "title": "Faeth to test PIKTOR plus Roche's giredestrant in advanced HR+/HER2- breast cancer - Dealroom",
+   "summary": "Faeth to test PIKTOR plus Roche's giredestrant in advanced HR+/HER2- breast cancer Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNC1qOWhPMzVhaTRfODBjaG01VVZBV2N4bGNoNzFxYmpZMS1VWUFKcVRIaExUVmhPUEpBRU9hUG83bWlYbWQyRkM1U3ZodnhPQWsyOEZLSjVaZXNfeHBaeDNBeXZLNHkySFFxT3VXeW5TOVpMWW45MHhrUTltUFFzR2Q1eEFPYjBrQmpXdXJCNjdEeWxmamhRQzFiQ1A0UDgyTE1sYmdzczZmUnRmM05INk9uTThwZw?oc=5",
+   "published": "2026-11-17T18:47:23Z",
    "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
@@ -2323,17 +2389,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNEhZS2Jab3dYQUpRdXJRbWxRRmhneUVoVElNdk8yMmxYQlZRX1UtRHJzLURBSmpIYzVDRFhPamtEQlZ3WlB4dTRrakdlQkJ2b0FwcFJmWXZkcWNXYlFNOEtRdGR3OEVPNFh2RzJkRHVjekdEbE9RU2tfSTlzWGFQR0otS01GOGdiWlp6Mm5IUEhhSDdEMk43d0hvakhLTDJwYlNiV0lUMGVrOU54TTRCODVldllQOEVtdS1pN0NvSVpPZ0ZHcWVIRlhfOXZWN3JLc3hkMjBGQm0xVmY3Q0FubFRWXzJhU1Uz0gHvAUFVX3lxTE5WeGdwMC1yVDRXRGdtbGJQQUNuSUJTZDE4ejU5UVphdDF1MDhCNWZvY1VBY1R1c3M4X2lKbkN5X3Rrc21IVDB2Rk9sUlNENm9iVWJuempLSEFaQ1phQzM0MFp0TXFiYXVpaG5XMHJBc21MajZ5MVIwd084b25Ld0ljV1RINEFZSW9WMHpoNGZTU1JsWjJlZmpyYXl4SXBJNFZ2cENhcXpuTVRTUHFkZURUaEhTbmh3LU9leWFFSWFHSGdoMmFUTmttMkN0cVVSMzVNb0ZZeHdyVkJFdG1WbGRiS1JXSkpBMEN4YlRwTXNN?oc=5",
    "published": "2026-11-17T11:43:07Z",
    "outlet": "Indian Pharma Post",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
-   "id": "e8b551f94c79001f",
-   "company": "Roche",
-   "title": "Faeth to test PIKTOR plus Roche's giredestrant in advanced HR+/HER2- breast cancer - Dealroom",
-   "summary": "Faeth to test PIKTOR plus Roche's giredestrant in advanced HR+/HER2- breast cancer Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNC1qOWhPMzVhaTRfODBjaG01VVZBV2N4bGNoNzFxYmpZMS1VWUFKcVRIaExUVmhPUEpBRU9hUG83bWlYbWQyRkM1U3ZodnhPQWsyOEZLSjVaZXNfeHBaeDNBeXZLNHkySFFxT3VXeW5TOVpMWW45MHhrUTltUFFzR2Q1eEFPYjBrQmpXdXJCNjdEeWxmamhRQzFiQ1A0UDgyTE1sYmdzczZmUnRmM05INk9uTThwZw?oc=5",
-   "published": "2026-11-17T10:30:10Z",
-   "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
   },
@@ -2620,6 +2675,17 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vQmhrNlNXWlBnOGhSbV96T3pSN1Y4WmhqOElKNWlIbF9iUTl4Q1owbVlaOEt6bHBsWG42d0QtWXZ2ZWVZRTJ5OG9rdFRWWG9Fc1RxMVhCbEpvbEJncDdvR25jTQ?oc=5",
    "published": "2026-11-17T06:13:00Z",
    "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "516380b9b0c91964",
+   "company": "Roche",
+   "title": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer - Dealroom",
+   "summary": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2RMUVBYQkFxMllZQk1NSXlFOXNMQ0xibXJDUGpXQ3VOVEYzWXFOR0Q4M21IUk53VDRUMDlybXFwektPZWdxVWZjOWY2UWZYVnNYZVQtNzUxMXlQQzFiRFg0aHplUldOX0xqZ2w1S2NsUmpYY1pTQkhUUXdObzBaYTB2VTJxMXVzMFRwM1hieDRocFViTjV1LS1iNk91Y2FoN1BGSG5acG80U3ZMQTY5Tm5ZTjFLbzdH?oc=5",
+   "published": "2026-11-17T03:00:25Z",
+   "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
   },
