@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:08:22Z",
+ "updated": "2026-12-11T22:15:17Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -721,17 +721,6 @@
    "first_seen": "2026-12-09T04:15:19Z"
   },
   {
-   "id": "9403636b3d06a080",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "BeOne Medicines AG (6160.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-   "summary": "BeOne Medicines AG (6160.HK) stock price, news, quote and history Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEY2ajZkSjFMM09nZjQ3RE93YzE5SDNoTWVvbFJfbmdoRnRKR3huc1pMby02Y2I2TzU5bG1NRmFfX3h1VlluZEdvdlloSzlnYkZITDRn?oc=5",
-   "published": "2026-12-08T19:45:21Z",
-   "outlet": "Yahoo Finance Singapore",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T17:30:24Z"
-  },
-  {
    "id": "b97ee9ac33d5cbb0",
    "company": "Roche",
    "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - Roche",
@@ -818,6 +807,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-12-08T17:45:19Z"
+  },
+  {
+   "id": "9403636b3d06a080",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines AG (6160.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "summary": "BeOne Medicines AG (6160.HK) stock price, news, quote and history Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEY2ajZkSjFMM09nZjQ3RE93YzE5SDNoTWVvbFJfbmdoRnRKR3huc1pMby02Y2I2TzU5bG1NRmFfX3h1VlluZEdvdlloSzlnYkZITDRn?oc=5",
+   "published": "2026-12-07T19:29:54Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "129802c13896dd2e",
