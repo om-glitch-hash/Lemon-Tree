@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:00:25Z",
+ "updated": "2026-12-11T18:15:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -598,17 +598,6 @@
    "outlet": "BeOne Medicines",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-11T14:30:28Z"
-  },
-  {
-   "id": "f1a675dd4ac5c9bd",
-   "company": "Avenzo Therapeutics",
-   "title": "Avenzo Therapeutics - Investor Relations - Avenzo Therapeutics",
-   "summary": "Avenzo Therapeutics - Investor Relations Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QdkVPUnVTazhiRlJoMEhFRWo1UVdwMDRCX3B6cGlHd3haWlFscFpveE43RXp4NzdEeVlkYzJ5ajFZSlRfanJnMkU3cmtVNUpPSVFmaFdJMHdBQzNUT28wSDRB?oc=5",
-   "published": "2026-12-11T03:16:22Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T09:34:19Z"
   },
   {
    "id": "905d3feb3298de1f",
@@ -1951,6 +1940,17 @@
    "outlet": "KFGO",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T18:14:33Z"
+  },
+  {
+   "id": "f1a675dd4ac5c9bd",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics - Investor Relations - Avenzo Therapeutics",
+   "summary": "Avenzo Therapeutics - Investor Relations Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QdkVPUnVTazhiRlJoMEhFRWo1UVdwMDRCX3B6cGlHd3haWlFscFpveE43RXp4NzdEeVlkYzJ5ajFZSlRfanJnMkU3cmtVNUpPSVFmaFdJMHdBQzNUT28wSDRB?oc=5",
+   "published": "2026-11-23T17:21:38Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T09:34:19Z"
   },
   {
    "id": "6c39f576fb436639",
@@ -10168,6 +10168,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": null
+  },
+  {
+   "id": "00791e88b09940cd",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "HER2-Positive Gastroesophageal Cancer: Zanidatamab Plus Chemotherapy Prolongs Progression-Free Survival - The ASCO Post",
+   "summary": "HER2-Positive Gastroesophageal Cancer: Zanidatamab Plus Chemotherapy Prolongs Progression-Free Survival The ASCO Post",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ1M0WFUxTWpTVFJDb3dqOGh2c1BVa3hCT21vRkxPdS1NS1U5Nm0yTTJtMktxa0tDNDVpSlBnV3Q5TDdid2p1eEFNSWk1aUpwaEFWSDhSY3B6YmE4SGlKa2ZzbVJMS1JVSHNkcVZPbVJiOUJROHV4QXFGbGRaekNIM25yalVyZW9OaEdsbndGM2M3S2dlMHUzRTdhaVdsZ3pXTTJWalV4V2dlc1RPY0JYem1tejB0MWtxYzVaWjBCRmlWT1VOazZhcXNOSTh2QUl4cnc1YlFhRmkzUQ?oc=5",
+   "published": "2026-01-06T08:00:00Z",
+   "outlet": "The ASCO Post",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T18:15:18Z"
   },
   {
    "id": "8015f20a7bfe062a",
