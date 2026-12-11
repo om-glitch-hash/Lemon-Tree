@@ -4,7 +4,7 @@
   "method": "newsroom via Google News (site:) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://investor.lilly.com/\", \"https://investor.lilly.com/rss/news-releases.xml\", null, null, [\"imlunestrant\", \"Inluriyo\", \"tersolisib\", \"LY4064809\", \"STX-478\", \"Scorpion\", \"EMBER\", \"PI3K\", \"SERD\", \"HR+\", \"HR-positive\", \"ER+\", \"ER-positive\", \"ESR1\", \"PIK3CA\"]]",
-  "checked": "2026-12-10T16:45:19Z"
+  "checked": "2026-12-11T08:45:17Z"
  },
  "LeonaBio (ex-Athira; lasofoxifene licensee)": {
   "feed": "https://news.google.com/rss/search?q=%22LeonaBio%22+%28%22lasofoxifene%22+OR+%22ELAINE%22+OR+%22breast%22+OR+%22Sermonix%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -98,11 +98,11 @@
   "checked": "2026-12-11T05:45:17Z"
  },
  "AstraZeneca": {
-  "feed": "https://news.google.com/rss/search?q=%22AstraZeneca%22+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aastrazeneca.com+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "filter": false,
   "sig": "[\"https://www.astrazeneca.com/media-centre/press-releases.html\", null, null, null, [\"camizestrant\", \"Etcamah\", \"SERENA\", \"HR-positive\", \"ER-positive\", \"ESR1\"]]",
-  "checked": "2026-12-10T16:30:24Z"
+  "checked": "2026-12-11T08:45:17Z"
  },
  "Sermonix Pharmaceuticals": {
   "feed": "https://sermonixpharma.com/feed/",
