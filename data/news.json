@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:24:23Z",
+ "updated": "2026-12-11T17:30:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -600,17 +600,6 @@
    "first_seen": "2026-12-11T14:30:28Z"
   },
   {
-   "id": "f1a675dd4ac5c9bd",
-   "company": "Avenzo Therapeutics",
-   "title": "Avenzo Therapeutics - Investor Relations - Avenzo Therapeutics",
-   "summary": "Avenzo Therapeutics - Investor Relations Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QdkVPUnVTazhiRlJoMEhFRWo1UVdwMDRCX3B6cGlHd3haWlFscFpveE43RXp4NzdEeVlkYzJ5ajFZSlRfanJnMkU3cmtVNUpPSVFmaFdJMHdBQzNUT28wSDRB?oc=5",
-   "published": "2026-12-11T03:16:22Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T09:34:19Z"
-  },
-  {
    "id": "905d3feb3298de1f",
    "company": "Celcuity",
    "title": "Celcuity Presents Additional Safety Analysis from the Phase 3 VIKTORIA-1 Study at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
@@ -776,6 +765,17 @@
    "first_seen": "2026-12-10T04:45:20Z"
   },
   {
+   "id": "b3cd88ba4a7946b3",
+   "company": "Roche",
+   "title": "Roche's breast cancer drug pairing showed no new safety signals. Efficacy follow-up continues. - StockTitan",
+   "summary": "Roche's breast cancer drug pairing showed no new safety signals. Efficacy follow-up continues. StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYjFSelE0Q0N3aWNEcHNWQ3VoQ0EtVTZ4azB4ejAtRlJXcjBXa2NhOTdQMXJqbTVBc25IUFNMbllXM3FsSnVmRk5aeXRnS2Ixbnp6RWU3UXc1cjdrVzFTQmVvazN4ajNPb2FyVGhkVWJfdjRBVUZwOC1sdnNTM0swNHpFanhHMHFjMzJIZkI0UEVIOWJibXpkODBrek90ZnhDYzNYLWF2bFAxVk9xem51SUVYRGt3elNjcXRhTGUtRk5vdw?oc=5",
+   "published": "2026-12-08T17:15:00Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "3262b96d6eef357b",
    "company": "Pfizer",
    "title": "Oncology and Obesity Pipeline Key to Pfizer's Growth Revival - TradingView",
@@ -796,6 +796,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-12-08T17:45:19Z"
+  },
+  {
+   "id": "9403636b3d06a080",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines AG (6160.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "summary": "BeOne Medicines AG (6160.HK) stock price, news, quote and history Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEY2ajZkSjFMM09nZjQ3RE93YzE5SDNoTWVvbFJfbmdoRnRKR3huc1pMby02Y2I2TzU5bG1NRmFfX3h1VlluZEdvdlloSzlnYkZITDRn?oc=5",
+   "published": "2026-12-07T19:29:54Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "129802c13896dd2e",
@@ -873,6 +884,28 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "7500bb59a8f842e7",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions - Simply Wall St",
+   "summary": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldOQjZpX0JrUGk0MmludVhXZkI2b1VYUHFHVzVUTGZPSzNqb2xOUmEyeUU3dWhlTnlLVDBnNWVjdDgtWG0zMlE3cktMUnUxWXF0MjZEREpTaVcxazZENDBXNnpnSTFEZ3psWGJvdTVtekxzU1dhMldnTUZDeGlUQm1jbU94enBPMmJPT3AzZTBxeUU?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "91e018680b2dc21c",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next - TradingView",
+   "summary": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+   "published": "2026-12-07T02:46:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "0deace3ca8c07c9c",
@@ -1214,6 +1247,17 @@
    "outlet": "Magzter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-26T19:50:12Z"
+  },
+  {
+   "id": "387bfc1c79223c92",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "CDK4/6 Inhibitors Market Set for Continued Growth Through 2036, Driven by Expanding Clinical Pipelines and Increasing Adoption of Targeted Therapies | DelveInsight - Yahoo Finance",
+   "summary": "CDK4/6 Inhibitors Market Set for Continued Growth Through 2036, Driven by Expanding Clinical Pipelines and Increasing Adoption of Targeted Therapies | DelveInsight Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWVlkYVVMTHllTkNSQ2ZwSkdteGgxX2h5bS1nVE5QRzgzT2hVQ3EzT19pT09RQ0hDSTB4TF85djZ0Ym1jVnJ1N0JEQ1U2NlJVVkxnVENvTDV4b1FOS0lSaVBBQVZOLUtib0ZkNzZlMThHSWkxSmtObTJFdmdXNUNTRVdtUm5FNTRCWVk1YUhtSlh2aWs?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "1d543b35f32bde27",
@@ -1896,6 +1940,17 @@
    "outlet": "KFGO",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T18:14:33Z"
+  },
+  {
+   "id": "f1a675dd4ac5c9bd",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics - Investor Relations - Avenzo Therapeutics",
+   "summary": "Avenzo Therapeutics - Investor Relations Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QdkVPUnVTazhiRlJoMEhFRWo1UVdwMDRCX3B6cGlHd3haWlFscFpveE43RXp4NzdEeVlkYzJ5ajFZSlRfanJnMkU3cmtVNUpPSVFmaFdJMHdBQzNUT28wSDRB?oc=5",
+   "published": "2026-11-23T17:21:38Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T09:34:19Z"
   },
   {
    "id": "6c39f576fb436639",
@@ -2789,6 +2844,17 @@
    "first_seen": "2026-12-06T20:25:19Z"
   },
   {
+   "id": "d3ec6111b9a7bdfe",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines: Five solid-tumor programs advance as strong cash flow funds continued pipeline investment - TradingView",
+   "summary": "BeOne Medicines: Five solid-tumor programs advance as strong cash flow funds continued pipeline investment TradingView",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNSDVhQzRjdFY4ZVR4S0dFeE9uYm9RT001anV1ZWM5WjdNSFphc2RnN3dqbXFmVVRaTGRRdXVCZWM2bFhWTXBCTk1PQkNJN2FXQjVtUGdSemdSQm1FT2FIV25xaGxXQTR1LXNuYVVRWUJkc0t3dnN3NEZVY1FGZldseGk3dC03N2pmWnMxazVqVXN4aE9jamxfaTlucFl6U3FqNlZ3T0lqTWlSMFJtU1pqU0lISGpIVW11TEo3Ymlrb3BNUWxjNkQ0VjNxZWZkUnJGZjVJaWRMUEwzOEdMeHVvT3dUWkI1WWotOTVEeGNwMDlsSkhjTWQzTVE5b2g0dFJjdmRHSmw3VnFvNks4RGU1V0Nxci04UFV6dmtzSw?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "9f524befebb04621",
    "company": "Roche",
    "title": "Roche: Wilserdly (girédestrant) homologué aux USA en oncologie - TradingView",
@@ -3427,6 +3493,17 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "d4f3e985a897d398",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "What Is BeOne Medicines (ONC) Signaling With Its New ESMO Cancer Data? - Simply Wall St",
+   "summary": "What Is BeOne Medicines (ONC) Signaling With Its New ESMO Cancer Data? Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmEzMndwTGZEZTdFUXdJMTJucldKNW5EM3BuSnVPcFJELWFaZzRqZGZ4ZDFjUXg4dkV4TDVHeDRwcDRPekxCRU5RQkVXY0thcmhGRGc4RFRBb3JETWt6N2NPcjYxZU1XbEZnZmk0dDVUX2xqX1RFc0xMMDd1LVdSM0kydTgtRDFFcUFzX1lRcmNHbGV2cXlLeWs3Y2ZaTGR2U2JPSl9vWGo3OFlBUXdjdXhNNFktNm9FOHpsNGwzUS1GNm4yQUZFZGpiVTRhOFFYRHRpazE3ZmNwaC1yblRwZExR0gHnAUFVX3lxTE16M05PR29lc09UQVJ0Vll1bllOQVJMNWg2TkczMUstb0VyWEVFQmlWcDBnUkpvU2VueG90cVd6UWhBMVJDMHdURW5FUXl6cms0dmJTTXJYUk1mZXpFUU9ZLTY5Y0FBUHNqcHJIY3N0WEpfUlRRTXFWREhlcm9wUFVMMFVjeVQ4SWNaVl9YdzdMalRCVXdKY0p1SF92LWdmZ0FJTGF6Zi1xSUFTblhrYmRxLWhoTEFrQ1paNENzY0tNREl5WjBfYWtMTG1GOWkxdU9EbTlHOEF6bm5QMzJQTWVtUVo1S1RJTQ?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "1e59d30985cb03b8",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics to Participate at Upcoming Investor Conferences",
@@ -3658,6 +3735,17 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "75e8227eb3528e2e",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Presents Compelling Data in Hard-to-Treat Liver and Lung Cancers at ESMO 2026 - 기업경제뉴스",
+   "summary": "BeOne Presents Compelling Data in Hard-to-Treat Liver and Lung Cancers at ESMO 2026 기업경제뉴스",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01SlJDRWJ0QmgtWkpUbEV6NWpyYUVKQWo2dnZCSzYzNVRaX3V0a1ozMGU1MHl0R0g0dkJVaHpkMnpKRUtHaUlJMXNoM29tM1JYRm1FdTJTWC1HS0toREp2NmlLOGh1WFVJVzVXZ0x4V0RTT3Fhdmc?oc=5",
+   "published": "2026-10-25T07:00:00Z",
+   "outlet": "기업경제뉴스",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "1a3f9b2ad281af2a",
    "company": "Celcuity",
    "title": "Celcuity Presents Updated Results from the PIK3CA MT Cohort of the Phase 3 VIKTORIA-1 Study in Patients with HR+/HER2- Advanced - Celcuity",
@@ -3689,6 +3777,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-05T08:54:52Z"
+  },
+  {
+   "id": "a9ccb8269e7646d1",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines (ONC) Brought Fresh ESMO 2026 Solid Tumor Data Into Focus - Simply Wall St",
+   "summary": "BeOne Medicines (ONC) Brought Fresh ESMO 2026 Solid Tumor Data Into Focus Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLUIwV3lKLWtLSkZpN0UxMVAwWG9pT3VacWJUdEozRUV5RmlqLU1STEVYU1FicS1fZnluRU93OVl1UkhkaHptNVhNdjhqei11MHBVaDZzb0tUamtlRk43Z2FTU013M29wc0wtV2xBSjN4MnJMVFdmSlA1X1ZtSHg4U2ZyMGp1Rm9jd3RjeC1JeUxxOGNPVGJTVFZaUFZCRU5CcEdMZHFaa3N3dDMxM1RWMXY1cE9saEw4ZEpoVWVmaVRwNldlQWJYTlpDNHNUREg0b3BSR0tvNkMxaWpPWTgtaE1n?oc=5",
+   "published": "2026-10-24T07:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "9bba2086b3784d58",
@@ -3810,6 +3909,28 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "48f7a68bc549bac5",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines Highlights Rapidly Accelerating Solid Tumor Franchise at ESMO 2026 - BioSpace",
+   "summary": "BeOne Medicines Highlights Rapidly Accelerating Solid Tumor Franchise at ESMO 2026 BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZjhxM1VxZS1zV0IwWnZTbVFnQkRrRUVYc3hMdVpHS3FvODdyN2g2blpaMERndTB3aklfNzFoa1NvY25rZ1JvcjlvSkZKQkZQRlEwTXpiR3h1VnFYZjVaTkp5VVI3blVXN3hMVTAyTDU1dVlKN2pIUlNLUWd1SlJUWDI0NDBTNkVuVUJETWtfem94TGkzM3NldERkSUZ2Rmo2dGd2dFRqMl9Hd0oxWVV3dXFJamlSQXZneVF3M3Fwcw?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "858ad71d50198072",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Australia’s PBAC Releases September Outcomes - NAVLIN DAILY",
+   "summary": "Australia’s PBAC Releases September Outcomes NAVLIN DAILY",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjVaQzNNY3gtQmFLWUZRaVdFX2FlcVZRLTZJZHlZN29xUnR5OGQ3a3ZTRnBCT25VZF9fMVhuT2dmVDNXd0ctYnZiRGZObmtUUXBlYnJ2X3lEUndYR0RtT2p3bUkteE41Vkw0UE8wTWk5NHRjV2tnR0dEOTN5UVNOcm5KbFVMemlrbkhyazFUbw?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "outlet": "NAVLIN DAILY",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "ae060a456e697345",
@@ -4752,7 +4873,7 @@
    "title": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial - Yahoo Finance UK",
    "summary": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXZuTlJUUFdrR240ckk5RmxjbmR3WHlIb0gyNUlZVFJ5NzAxX1N6TnVPLWI3dWNhMF9rUWxsOTFxNXBJY25XZDJMUklWc1dmNnNpUnFtZWNib255RFFKbVlJQUpmZWNkWVZPSkI0aHpzWEFWMUxFRFYwU291UE1mYXNZYWlmNDNRa1R5QWVuTDFyMGROWTRN?oc=5",
-   "published": "2026-09-13T07:00:00Z",
+   "published": "2026-09-14T07:00:00Z",
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T09:40:28Z"
@@ -5286,6 +5407,28 @@
    "first_seen": "2026-12-03T19:30:55Z"
   },
   {
+   "id": "95562aa5abb278e8",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Jazz's HER2 bispecific Ziihera gains FDA approval to change practice in stomach cancer - Fierce Pharma",
+   "summary": "Jazz's HER2 bispecific Ziihera gains FDA approval to change practice in stomach cancer Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0RnaEoxMGMwXzBRX1FjZVA0NTFBSS1xUk85Y2JkN3UtV0lENkV3Y1BmOWlXS003S2I1U3JialU2dV9rdzFCdFVzUjhQQ3BjWWFGTkFNQU9nQU11WEs0NG93eGNpaUlzLTdQRS1hNTU2eE1MTUZNQTA4Z2NCYndVZHF1TW13Z2tRZHJSb1dYd2dCNHY4WDdNTVZZaHFoal9MaldQSWFRYm5haU5VV090b3paUFA?oc=5",
+   "published": "2026-08-25T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "624e765259f656d1",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "New Jazz cancer drug approval could drive blockbuster sales - BioPharma Dive",
+   "summary": "New Jazz cancer drug approval could drive blockbuster sales BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRG5OTjljUXRJbXJ1QnVNSXVlLXpzcHFHc1dCaXBrRk9QUEdDRTlfTV81Z01jRV93emgtRnI3dGR2M2VPcGtTX0Y2bjRxaEF2eXFYR1RIVXJYUF9jMG1CeXNZbjhlLTVJckkxbE9LM3dyemVRb2pPR3Z3TVhLeHVUckdzcm9uZFJxZ3Z4ZkJpSFZYU2NCNjVXci1zUk84NkxK?oc=5",
+   "published": "2026-08-25T07:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "59c48fcddd26077d",
    "company": "Celcuity",
    "title": "Targeted Cancer Therapies | REVTORPYK™ | About - Celcuity",
@@ -5528,6 +5671,17 @@
    "first_seen": "2026-12-08T03:45:17Z"
   },
   {
+   "id": "1000f5335619b7b1",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "4 Best Cancer Stocks for 2026 and How to Invest - The Motley Fool",
+   "summary": "4 Best Cancer Stocks for 2026 and How to Invest The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWx3TG1rT1pHMGJrUHVBaFZFejlnRUNHUW4ycVRRWmR3STlqWGtwNGFYWlQ1a3NRaVNMWS0ta0tRNHRJYnBGQkRMaEZwc1BFNks5WF9VUGxuZDlucTdhZ1JTUm1QdFhrTFR2VTR2NlRvd2FDNjhRTE43OENNWlJ6OWFxYk95bW9rQlJ3Rg?oc=5",
+   "published": "2026-08-16T07:00:00Z",
+   "outlet": "The Motley Fool",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "a5bde91821177ffb",
    "company": "Celcuity",
    "title": "Is Celcuity (CELC) A Bargain As Losses Widen Ahead Of Its First Launch? - Yahoo Finance",
@@ -5748,6 +5902,17 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "2ab61a199dbfc563",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Edding Genor tries trispecific PD-1/CTLA-4/VEGF antibody against breast cancer - AllSci",
+   "summary": "Edding Genor tries trispecific PD-1/CTLA-4/VEGF antibody against breast cancer AllSci",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV1lmbjVoMG5oRHNRWXRveXU2NHFvNlg0aXdtck5XcUs2dmxBREl1S1kxVk4xRkNQQ21oZnRZRFFnOHBzZGptV1FHS0FzRnJka0JpRWdxQ0VQOVBpUUVLTGYwYVNJaVV4MjJwN1JpeUxTLXA5SVFZWWN6cXVLdVZ0WDlsQVpZb2dtRVBqU0hxazlGejQ?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "80136a9aaebd527e",
    "company": "Eli Lilly",
    "title": "Amita Datta-Mannan, Elaine Shanks, Eunice Yuen, Yingying Guo, Xuejing Aimee Wang Eli Lilly and Company, Indianapolis, USA; Eli L - Eli Lilly",
@@ -5867,6 +6032,17 @@
    "outlet": "European Biotechnology Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "ba4b34196a41c4b0",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines reports 29% revenue growth in second quarter, driven by Brukinsa - Managed Healthcare Executive",
+   "summary": "BeOne Medicines reports 29% revenue growth in second quarter, driven by Brukinsa Managed Healthcare Executive",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc1BDdTNUWU1xWnJxTTV6bmEzd01uTVgwYzlma2R2dzJkbzVWVW11R0c2RzVHbkllWVNLTExqRWoyc0RNa21qdEZMV3o5Mk9OMzZaMUNVc09sX2cxRWRwUWhyUHAtOWo5UXhRcnBQV0N3V1JiWTR2eVplRnpjYmF0bTFEV081TjZlZE9pMDRSbXktdGdfSWVsWHpsa21PdDVrRmR3cE1wS0NOajJGU01US2RyTXNsT2tjMS0yMjhGcTJGQmpV?oc=5",
+   "published": "2026-08-05T07:00:00Z",
+   "outlet": "Managed Healthcare Executive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "10a75d636a826d21",
@@ -6023,6 +6199,17 @@
    "first_seen": "2026-11-23T10:12:57Z"
   },
   {
+   "id": "22f0146d7f43414d",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "The World's Medicine Chest: BeOne Medicines Investing $300M to Expand Campus in Mercer County - TAPinto",
+   "summary": "The World's Medicine Chest: BeOne Medicines Investing $300M to Expand Campus in Mercer County TAPinto",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNR0xTb0M2aFRjbnprZ0ZHeHVCYnVEc05zVHo0NlVpSWJ6b3otWnVmTEVPc2lsMEVuNkxycUxoZzFRdGhFenV4NWJQQTV2SlUxSmhqd1RvQXpXSmFmV1JJcVNSbGJ4NWE3TUdlMTJWdExHdkhkVWdPMnNVdVhOMktLYUlDWmNzeXlVYXhqNW11SHhVdmNONVc3QVdSWnZneVlEdVFRQUpBbGM0UzlyYmsxMnl6eFJWRVh0cFFEN0psTVh5RmRJa3F0NU51ckdjUUhpVVNvTDdoM1h3aTBSZzhNdzBLalpwYmZXaDRQa01RbmNEUEg4Uk5BcDkwN09vQnBnWVVCLW1xQUxoTWZ4MDBkNE1iTlZjeEk?oc=5",
+   "published": "2026-07-28T07:00:00Z",
+   "outlet": "TAPinto",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "cbbe42db7c1bdd93",
    "company": "AstraZeneca",
    "title": "AZN IR: CTA - AstraZeneca",
@@ -6076,6 +6263,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-23T05:54:41Z"
+  },
+  {
+   "id": "6a5a040bb1f26a02",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines to Invest $300 Million to Expand Hopewell Campus - MercerMe",
+   "summary": "BeOne Medicines to Invest $300 Million to Expand Hopewell Campus MercerMe",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29hOWJ6QXR2Yk8yNVBNSmZzNGdVV2ZuRTVOU1dDWEItckQzbFVaX1J5WUd5NER3SmJxZ2Y1RWkybWNzWVhQUGFiTWptTkl3SDFKRUpZaHIweHlpV1p1Y2pEUFVkN3J6VG51RmNOTUJscTJDbmJ0WXJxQTROWFk1aXN6aVNFaWlDb2Zkdi1R?oc=5",
+   "published": "2026-07-24T07:00:00Z",
+   "outlet": "MercerMe",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "d6d658ddb27c057e",
@@ -6164,6 +6362,17 @@
    "outlet": "S&P Global",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "7c5693ee0f2c311e",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines Expands U.S. Manufacturing with Total Investment of More Than $1 Billion to Advance Innovative Cancer Medicines - Business Wire",
+   "summary": "BeOne Medicines Expands U.S. Manufacturing with Total Investment of More Than $1 Billion to Advance Innovative Cancer Medicines Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPYzZ1V3lXV0lRZWZJVHBSTHRJSGxIMFppbll0TXZmR0pVeTJfaDlUOTkxOUxtaFlmWTYzWDZhM3ZqTHh3N19sdnBvZ2FhR25CMEhqbnVRVGFFdGdUQmY3RFdkSFItWDlDZ3IzS1N1WldOVFRqNmQ0aVR6WU9rUUdyRWhDYXY3UWNFLVJPUjdfYndoTlZnanpyYjhwcG1sTmRMOG1sQnQyeUdJOG5qYUFwazJmcVlUQTdSR2hIZ2JRaWFjbjhSbF9PM3liVm9hVUg3cTRKcmVUYl84bUxULUdQbjFFZHdwVkV5ekIxN0FLclMtY0lwZG9MOW9TWmRzQmJWLWN1YXV4eWRuV1VLSl9OOGF3a3I?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "3068bcca448eec97",
@@ -6626,6 +6835,28 @@
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T05:15:18Z"
+  },
+  {
+   "id": "713212870a4de1c9",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Here is Why BeOne (ONC) One of the Most Promising Long-Term Stocks to Buy According to Analysts - Yahoo Finance",
+   "summary": "Here is Why BeOne (ONC) One of the Most Promising Long-Term Stocks to Buy According to Analysts Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVRKTWdNcFN2M19GNVc0WTc5ZmFRRkRmUUxVcTF1ODVrcW1oUmJ1TTQ4UlpvY1RyOW94ZEhja2xERHVQMGpTZTZxWFlPcGNPV2hJLWtLcnRyV0dWRXdvb0hoNzhZM1BDRUpybnN4NnU4MmpJSVlFQXlWUG1UOU9GS2pPQWVWZmhMNk9uYndGNjg?oc=5",
+   "published": "2026-06-23T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "b41579e7f06b3600",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines (ONC): Citizens Sees an Inflection Point in Its Cancer Pipeline - Yahoo Finance",
+   "summary": "BeOne Medicines (ONC): Citizens Sees an Inflection Point in Its Cancer Pipeline Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdE1wbGkzcTUxeDJqTmdGNUthdlE0MnhvQnhyWGRoVUFOTUJZTXVtWG8xcERHWTFneFk3SkFTTnBDYnlleTdWelpyd3BLMm5OWXN6Z2plZlQ1VE5GVkpsRU4wWGRjeGkwTzNKdy1TN3cyNVNIYk81LWozU3J2MDhXb3FJVEtuNDczU2JXcmlCeFg2ekc0NFRDX3J3?oc=5",
+   "published": "2026-06-22T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "cef9728bba63ba93",
@@ -7121,6 +7352,28 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "0d15e2927e20cc75",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines Highlights Accelerating Solid Tumor Pipeline with New Data at ASCO 2026 - BioSpace",
+   "summary": "BeOne Medicines Highlights Accelerating Solid Tumor Pipeline with New Data at ASCO 2026 BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQlctb0haNDk5UFV6Q2JFMDdxU0EwcWdOcW5NT1FTcVI4ZHAyYXg2TEZFMmRjV1dpaF83X1lNZjUyZTR5T2lGY1J4clJoaWFJUURjbzBHVm95S3ZKNmVoNnJKWFBTMzZLY3JMRDYzaUxiZ0FMX1hGa04xZEpFa1lfSXNKX1hsX2VNS0VRbkp1WWVhelFLSEctYjNiNXlHemZERUVUNU1ndVdIcktEU2pWR3RyM05kemRjRDdqVGZHQ21SNHUzdHc?oc=5",
+   "published": "2026-06-01T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "31471bb66724be87",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines Signals Solid Tumor Breakout as Three Programs Near Phase 3 - Yahoo Finance",
+   "summary": "BeOne Medicines Signals Solid Tumor Breakout as Three Programs Near Phase 3 Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUo2c2xadHpxRWxXY1QxQ2dXZ2hMRFRQSDItMlJFMGdHVXNsTzg1ZUo4Njg2Smhsb2RlUHc2dHB2aUJjdDZlbW5lUnJYeHJ5LWtaV0lTWkZtVEFwT0JMQnRnY1VpY0J4bXZuS1BfekJUSGs5cGQyaWRBa0NkcWJnZWZqQWpmenZLV1JfRUZmRVp3V1dUVGZuR2oyUGdUN2V1UG1sdmgwdw?oc=5",
+   "published": "2026-06-01T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "b2de16f41f2032f6",
@@ -7706,6 +7959,28 @@
    "first_seen": "2026-11-19T18:21:53Z"
   },
   {
+   "id": "6c3115511982008e",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne wins mantle cell lymphoma approval, opening new therapy class - BioSpace",
+   "summary": "BeOne wins mantle cell lymphoma approval, opening new therapy class BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNHJoVGN6R3RfZmdabWFKZnZxRTRUNWxSVXllOWFVSW9fY21uVmZzbWhNVHB6Z2lESmJiakstdzlud2lETU00eE95ckJFck5yUFZPUTNYTzl6TkZpbTNuX1ZxTUs1ZGRSNkt2d3dlcmh6Wmd2TG0xNTkzUlY4OE9UcWJxUlZ3amM2d3ZLc2FqWTJzc0lPb1pIZFFqSQ?oc=5",
+   "published": "2026-05-14T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "22f0a5bfa1d01766",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Regulatory round-up: A month of key FDA approvals for cancer drugs - Pharmaceutical Technology",
+   "summary": "Regulatory round-up: A month of key FDA approvals for cancer drugs Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3NxUUh1MV8zVVFKVkhDRS1rb0ZYR3oxYTlFZ0xKTHd1elpIOFdDUlRyeU5Eal92QmI3U29XTDZaRkpTZTY1Q3NDM2MzdW1Tc2RlUkU2RHJjQ3RtZmtpZ29BWU9rQm94b2xlTHpzMTBrbVBIdkpOT2NGbkNlYTNBcm45dktSNm00Wndub0NwZTRzTUF1c1F3U3JzWVo?oc=5",
+   "published": "2026-05-14T07:00:00Z",
+   "outlet": "Pharmaceutical Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "3d67d7007af3afcd",
    "company": "Pfizer",
    "title": "Pfizer Shifts VEPPANU Rights To Rigel As Valuation Gap Persists - Yahoo Finance",
@@ -8025,6 +8300,17 @@
    "first_seen": "2026-12-07T08:01:48Z"
   },
   {
+   "id": "efd2e57d29423ba9",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne shelves 5 cancer programs, halts phase 2 rheumatoid arthritis trial - Fierce Biotech",
+   "summary": "BeOne shelves 5 cancer programs, halts phase 2 rheumatoid arthritis trial Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeDZOeXB2Sk91cFVxNGNNUEFib0dsaVdkajFBMWJvdzg3bGFfU0tQUERhQnlUeXZweC0zSWRmalZ5QXB2YXE4WkRtZV8zeFRmbFRZdGlEVU96dm1jVE00ME1iMWtuaDByZG9xRGVyaVh1cktEV3hxQWxZbFd1d3ZQN3h4MWRLZWNCazZqSUdyM3ZqX0xZOGdVbC16QkNEZE1OemdITjROTmVxUUhBa0M0?oc=5",
+   "published": "2026-05-07T07:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "f1541ac8abe865f9",
    "company": "Totus Medicines",
    "title": "Totus Medicines Presents Early Phase 1b Clinical Data Demonstrating 100% Disease Control Rate and Class-Leading Safety for TOS-358 + Fulvestrant Doublet Therapy in HR+/HER2- Breast Cancer at ESMO Breast Cancer Annual Congress 2026",
@@ -8034,6 +8320,28 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": null
+  },
+  {
+   "id": "95d25d8d1e3d8f99",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Biopharma bites: BeOne's pipeline trim, Anavex CEO ouster, plus FDA updates and MFN savings - FirstWord Pharma",
+   "summary": "Biopharma bites: BeOne's pipeline trim, Anavex CEO ouster, plus FDA updates and MFN savings FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EemdiLWVUajBxRFBlRE1odUtlVmttQUhrLU5kYlRNZHYxWnZzc3hvbEFGdzZ6aUF3TG9KWXJJWGFlWTJESTVlUnlwUUM1U0lJVFpj?oc=5",
+   "published": "2026-05-06T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "f49bb077fc012838",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "This Week’s Biopharma News: EU Clears First Pertuzumab Biosimilar - The Medicine Maker",
+   "summary": "This Week’s Biopharma News: EU Clears First Pertuzumab Biosimilar The Medicine Maker",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTC1KUkRabUJyaE9NRXZBc2FNeVpPdUUzNHJaRm5Td2loTmYyaXAwNU1mcmhNYTRnMDNCaGdPOW5sRk5lSGxINlBTSUpKMGdrbDZpWXpzYUZCMkNGSWVOUUlsSm9TRVFBM05UbXU1eHdwbHpTY0ltTER1QjktSTRkR3pnRUZxOG1pS0VFMGwzMjB2Z29uc1VTMXRNZFRGV2FvakJWNER4V2Y0NjRtbl9HTEV5OFBvUS1RNEh3?oc=5",
+   "published": "2026-05-05T08:51:07Z",
+   "outlet": "The Medicine Maker",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "c1a5a919b31ee588",
@@ -8795,6 +9103,17 @@
    "first_seen": "2026-11-23T13:54:36Z"
   },
   {
+   "id": "f47781e4defe3635",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "AACR 2026: Moderna, Revolution, Zymeworks and BeOne showcase new data - BioSpace",
+   "summary": "AACR 2026: Moderna, Revolution, Zymeworks and BeOne showcase new data BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTUpIUXd0b2RhczExSmpMa1JZSWpfSXhMLS1PMUZUaTNXRF9PeUV1WDNpODdyOWs4RkEzNFVKZFg4bDdMV1VQYjBDOWpYOUVHRU5FZlY3YVRoNGlDTkpMSDQ2S09ld0ZVcDJJUUNWN2Rza2hFODlENmlYYWh2WTRiQ1QtT25PTThzc3MzZzBTT1VGU25PeXBkVDZSbERaTHlMY3E3VllHdmNNMWRn?oc=5",
+   "published": "2026-04-21T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "f6e2d389ee7e866d",
    "company": "Olema Oncology",
    "title": "Olema Oncology Announces Preclinical Data for Palazestrant and OP-3136 at the 2026 AACR Annual Meeting - Olema Oncology",
@@ -8837,6 +9156,28 @@
    "outlet": "BeOne Medicines",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-11T14:30:28Z"
+  },
+  {
+   "id": "033d56fed09f464e",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Gilead and Roche Bet on Protein Degraders for Their Cancer Drug Pipelines - MedCity News",
+   "summary": "Gilead and Roche Bet on Protein Degraders for Their Cancer Drug Pipelines MedCity News",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcjY4T203eTNOMVBUemVDSGNzWHh6VUFaYkJsSjVmeHpXV2dLMUJnOW1reTR1RzNpR09vTDdZUjU0eVBfcDBwVlkySXZGMnpLbl9LRFFYYjg0eVNDa1JoSUdzaTBvUy1XWDNLVHB1MGl1a05nN25FanBGRWF3cm9GZy1VX19jUGRGdXZpUU5HVFVJbVpRRWE4VmZULUlub3pORVhfenpmQmpHZXFwV21KSFpsOV9ZVUNYLTk0SFpncTdlVDJxT0VzYlpXRGpFTHR5?oc=5",
+   "published": "2026-04-09T07:00:00Z",
+   "outlet": "MedCity News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "6f3e9f29fbb9781f",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Gilead pays Kymera $45M to glue preclinical protein degrader onto burgeoning oncology pipeline - Fierce Biotech",
+   "summary": "Gilead pays Kymera $45M to glue preclinical protein degrader onto burgeoning oncology pipeline Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZF85b2ZBSk41UDN2Y3M0OEJnbHdzRm95QjZUOEd1bnBmX1NJRVF4aTg5M0NTdEQxNkxFX2ZlUFpVSmdGdHFDUGc5R1VmNFhKclpTWk9nbVFmOW81bU1Kdm1PZDZrZFFQby02V09PZzVlS3R1NXo3Mmo4ZGdxTzh0ejRrZEhwdEtQWHpvRXRKRzViWl9CblFUSnQ5akZ4OUdyeFRHbldtZ3NYTWZfOWEtcC1TOF9fQ2tzdUg2bFpOazg?oc=5",
+   "published": "2026-04-09T07:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "3841f149359fe9ef",
@@ -9134,6 +9475,28 @@
    "outlet": "Endpoints News",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "597ab69f4a21d5b2",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Pfizer’s Ibrance successor moves forward with new study data - BioPharma Dive",
+   "summary": "Pfizer’s Ibrance successor moves forward with new study data BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEVBOWl2LWluc0FVQVhjWWNvajNDRnlhMndqYkpfSzE5VlQwNVpQMzk5R1R5YTJyajBSRXhUcGcxb0VPSUR0MmZEOW14emV4YkJwdlNxa0ZnT08tMDhhOEpnLWJNaFhCQjBmVjBhSkNUVjRvaUVhNDljTGFWeTk3QkM4LVg4ai0xS0VoT2pxUHNhUQ?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "5c190655304856b3",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Pfizer's hotly tipped breast cancer prospect delivers phase 2 win - Fierce Biotech",
+   "summary": "Pfizer's hotly tipped breast cancer prospect delivers phase 2 win Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTdMeGk4UEwwV25BS0EwTHN5YnhkX3o4RFJsWUJnanp4V2FhRndleVZGM3NKaGpGelAzSHplRVJaRUJLaUlrNTV0RGduY0V6WFZiWm5pZndJV1NUX20xT0JwaFFrMXdOeW9ud0tPcGY0dk1Ha0VaOE8zY3BNY2gwX2R0RzZLSktDTDNiU0pvX2xXbEhLWnpvMmR4YzQzZTNqMnFISA?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "f98c1d581d12b296",
@@ -9860,6 +10223,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "dcead64c37e9bc5d",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Precision science: new research transforming GI cancer treatment - Financial Times",
+   "summary": "Precision science: new research transforming GI cancer treatment Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVRheUlueTFGTWtLNXRsNTlNc0x2TnU5ZlRTdnF6ODhRMGp5MEFSVEdlTVJaTnNLTEFUZUxxYmlqdEVEcHBEY3VZdDVtUm9wcndCMHRXVzRlaDVVTTJSbkVGdUNJSV9PWTZlYmc3Qk5JWHVoSUVfcnhBY3dZZDFUeWR4UDk1eDRJaXdUU0d4dDA2MXNEZm04MElfZ0Ntczh3bjNRUDlZWVVTT2VwRWw5VGhBSUFOQ3B4RUE?oc=5",
+   "published": "2025-12-19T16:38:13Z",
+   "outlet": "Financial Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "9712136680ea49b2",
