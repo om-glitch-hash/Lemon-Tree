@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:30:35Z",
+ "updated": "2026-12-11T21:45:17Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -8837,6 +8837,17 @@
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T10:12:57Z"
+  },
+  {
+   "id": "c41f3350252a929c",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "FDA Grants Priority Review to Tislelizumab/Zanidatamab in 1L HER2+ Gastric Cancers - CancerNetwork",
+   "summary": "FDA Grants Priority Review to Tislelizumab/Zanidatamab in 1L HER2+ Gastric Cancers CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUEhFY0ZqbUgwSVJiaWZIVjBPS3ZsSXZNSklmOExDOHNqNHlLUzdFSFFkakNSc25WbVp6eDBIWXFSVnJEeFdiM2NBMU1WU3llR1JaY25MM0dzNlQ4NnhNQnRabk9YU0VlM0lCZkpFeXBHQW9MQkVqaUswOVB1ODlRNG83Nmx2YUZ6THYtd1VndTBkNHhGdFdFendOUUdndnNEcXdTaHhSRXF1VlRielZXVU1IQTN4cjQ?oc=5",
+   "published": "2026-04-30T07:00:00Z",
+   "outlet": "CancerNetwork",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T21:45:17Z"
   },
   {
    "id": "0908728f4171096f",
