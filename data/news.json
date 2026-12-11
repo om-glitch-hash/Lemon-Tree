@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:35:19Z",
+ "updated": "2026-12-11T05:45:17Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -6037,7 +6037,7 @@
    "id": "59285cb2ae20e440",
    "company": "AstraZeneca",
    "title": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review - FirstWord Pharma",
-   "summary": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review FirstWord Pharma",
+   "summary": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45cTY0REl6OTVFX2ZXR1lDOUJnSzh2dTNaRVNadGRVdnFmOHRNeXNMTVVycV9MQmJHdVVMQUd1Wi1SVEtGeHd5LTNaRmtmR1dGVG5v?oc=5",
    "published": "2026-07-23T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -6373,6 +6373,17 @@
    "outlet": "PharmTech.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T15:07:50Z"
+  },
+  {
+   "id": "32e78af2ff78c768",
+   "company": "Pfizer",
+   "title": "Pfizer’s Ibrance Snags Double-Positive Approval As Patent Cliff Looms - Scrip",
+   "summary": "Pfizer’s Ibrance Snags Double-Positive Approval As Patent Cliff Looms Scrip",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY3BuWS1iVmZ2aDBkVVctVDRKdkh1MThMb042dS1SSXJjN2FmbmotakxxeGJzVHpXOUtQTnNKYkN6bHpaZmVjWVFNUkxsRXRmaER6cnpoX0dUbmYzcGNGQlIyZXFONXJZc296WWxfR0I3ZnVjRGMxY3c5ZEp2V00wRk9vc19VX2lmVHFhbl80S2NtUW5KSVZoWFVpTlBzT0ZzR3dqVF9LWHpBWkdfZ256aW1nQVR2cl9RNEVWVmtZeWVHNS1CU3loQ0pZV1UtQ3ducXQxd1FfQzNCUGRYWGJTT2VnRmVmZ2JRV2VUaw?oc=5",
+   "published": "2026-06-25T07:00:00Z",
+   "outlet": "Scrip",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T05:45:17Z"
   },
   {
    "id": "1ebd94f78d1e97d2",
