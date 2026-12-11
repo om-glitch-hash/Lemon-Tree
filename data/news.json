@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:00:27Z",
+ "updated": "2026-12-11T07:15:20Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5110,6 +5110,17 @@
    "first_seen": "2026-11-25T03:54:10Z"
   },
   {
+   "id": "c2457a3e31c7bb0c",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca’s Breast Cancer Pill Gets Approval From the FDA - Bloomberg",
+   "summary": "AstraZeneca’s Breast Cancer Pill Gets Approval From the FDA Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamRJdmFiV0otNFZ0NE5ITEZsaVRwTW5SS21CNk9DeVVDa1Z0c0h3enR0dTVKTlhHZ3BFYXBYQTNQYXhWQ2ZmWkc0ZFZHRm4wNTlWU25xamFBVjVwMWV6M2Y5b2o4NW1IMnBzX0VCNF9oOXZ5S1FIaEItOFNoR0NhR1B3SGxEMHYyWmZ4eHhQV1RwU0d0cGJEbFRIRHNDSmZyYlFsb09qa2kzdExxQ0t3?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "outlet": "Bloomberg",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T07:15:20Z"
+  },
+  {
    "id": "11f241d9326b99da",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics Announces Appointment of Barbara Bodem and Elizabeth Mily to Board of Directors as Independent Directors - Avenzo Therapeutics",
@@ -6048,7 +6059,7 @@
    "id": "59285cb2ae20e440",
    "company": "AstraZeneca",
    "title": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review - FirstWord Pharma",
-   "summary": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review FirstWord Pharma",
+   "summary": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45cTY0REl6OTVFX2ZXR1lDOUJnSzh2dTNaRVNadGRVdnFmOHRNeXNMTVVycV9MQmJHdVVMQUd1Wi1SVEtGeHd5LTNaRmtmR1dGVG5v?oc=5",
    "published": "2026-07-23T07:00:00Z",
    "outlet": "FirstWord Pharma",
