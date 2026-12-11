@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:45:21Z",
+ "updated": "2026-12-11T23:00:30Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "4abac55d455c4aa8",
+   "company": "Roche",
+   "title": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer - Indian Pharma Post",
+   "summary": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdXo2RmdfZXUzbUEzQlp0a01PcDlrNzFZdDZXX0RkaGxhVkJXRXhRM1NDVWRYY3FIdEJaYzZSNU5FcEd6UVlxRFhrX29zbDdGM2JpeUxzUUdRbDF0YmJxcGJXN3BxZUc0WHRqUE5ZX0lOakh0RXVjRkRKRXJFdlh5cWdhNmVkM1lNRXN2bEdQRmZLRm1UbmFPVjhheTRWSDB2aEVreS1qQ1V2bjBVZ25DV1Q0S1o4UzRIV01OSlkyc2hUelhUYjFyNzFiRG1KQnZMQkNpM2t1RGlJeXFlenZTcnc2QljSAesBQVVfeXFMTmhhWVBnTkxxS2ZkV25TdzVjeThlZWhhbm9Sd0JUYmhKV3o4MDBLV1NzQVpVVXJRMzRJR1lmelhVWnFzN1RaWTdUdVRNYzhubDFRZ3pXUkNPUXFfTlFVZGNCVTJNUTRPQ0dNTkNudXBWNWRlUDk3SHoxNG9GWmRBZXk3eEVla1YwcTlBMG1EWmw3TjFyRTBaWk5xYXBtd2lWTDNBeXdEZ3l3RUtDMlczYWxPc1JsV1FEYmx3MXg0czg4aUZlYWNfQnhOWDFjNGNjQjNOUGZ3Wl9Dd2FsNEpJUWZLZVNVRkNKNFZiZw?oc=5",
+   "published": "2026-12-11T19:34:43Z",
+   "outlet": "Indian Pharma Post",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T23:00:30Z"
+  },
   {
    "id": "bd416c90246a3016",
    "company": "BeOne Medicines (ex-BeiGene)",
@@ -7090,17 +7101,6 @@
    "first_seen": "2026-12-05T16:28:27Z"
   },
   {
-   "id": "34f2736ff36d09a3",
-   "company": "Roche",
-   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
-   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNm9YSkJaQk12QU5IWHAzdGhwaG9zYUxSbk9YYmE5ZWdRc2hvTDdyYy1HYzRoMnNsdXB0cmRaQV9wSkYtTWZDV2VYVndqRmUxM3hRV1dWU3N0WjktNzAySk5rc0QyUzRKMGMydVE3Qm4wNHBzbHQ4Q2VyaTBrbk5qa19FZmZxcDJsTlVSM1pzZFROdU9pdTRWa0VVSEd0V00zRmdpLWtfU211U1pSU25qdEZYS0I?oc=5",
-   "published": "2026-06-03T07:00:00Z",
-   "outlet": "The Clinical Trial Vanguard",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
    "id": "2166eeecb39dc756",
    "company": "Pfizer",
    "title": "ASCO26: Celcuity punished as trial disappoints investors - pharmaphorum",
@@ -7143,6 +7143,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-27T08:08:37Z"
+  },
+  {
+   "id": "34f2736ff36d09a3",
+   "company": "Roche",
+   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
+   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcl84S3ZOSzZFUUdIcGNLR05DRXVZa3NkVTYwU0lkRUVURDluaWY0dW9vdHRrdExQZW81bjR3VVJpQ2N2MUJ4ZTlFbFNzUXN4UWd4LVVmUzRGTHJwVEJRWG12bnEyWnFRbE9hS3FYYkhmN3hyZTRiS2RRRTdIV0RJQ21xZWhvci1nRnVnMGVaWVhXT3J5aHVyR1dQZWNVQkYwVFQ1UWJsYzVHMUhndEUzOWl3?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
   },
   {
    "id": "99cbb96e7682485a",
