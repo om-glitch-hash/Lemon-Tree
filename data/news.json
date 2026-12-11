@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:45:16Z",
+ "updated": "2026-12-11T08:00:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "905d3feb3298de1f",
+   "company": "Celcuity",
+   "title": "Celcuity Presents Additional Safety Analysis from the Phase 3 VIKTORIA-1 Study at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
+   "summary": "Celcuity Presents Additional Safety Analysis from the Phase 3 VIKTORIA-1 Study at the 2026 San Antonio Breast Cancer Symposium Celcuity",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTURBM0w3Q3dSdHJqVG1yZngxX0lnMlBGUzZfdERfRW1jOGM0cEdJdDJRMVFZeFJsOXRWR2ktazZ6bXQ2T1Z5MkxUTE1DY1o3b01lWFlxOGF5ODV0UEZ3bTNGUlhzS0hsb2N5Tkt0MDVmRGZkS3BZcVVBVUNNZWppWjU0dGVSUEtnTVJweE15MjZoQ2x0c0JoNE9taHYycHZ1X0dwZ0ZNdF9LbFAzUmFNVHFNMUx6aHZxcFNxalZxcw?oc=5",
+   "published": "2026-12-10T23:00:08Z",
+   "outlet": "Celcuity",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-11T08:00:27Z"
+  },
   {
    "id": "918864f47492f82b",
    "company": "AstraZeneca",
@@ -4686,7 +4697,7 @@
    "title": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial - Yahoo Finance UK",
    "summary": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXZuTlJUUFdrR240ckk5RmxjbmR3WHlIb0gyNUlZVFJ5NzAxX1N6TnVPLWI3dWNhMF9rUWxsOTFxNXBJY25XZDJMUklWc1dmNnNpUnFtZWNib255RFFKbVlJQUpmZWNkWVZPSkI0aHpzWEFWMUxFRFYwU291UE1mYXNZYWlmNDNRa1R5QWVuTDFyMGROWTRN?oc=5",
-   "published": "2026-09-13T07:00:00Z",
+   "published": "2026-09-14T07:00:00Z",
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T09:40:28Z"
@@ -6059,7 +6070,7 @@
    "id": "59285cb2ae20e440",
    "company": "AstraZeneca",
    "title": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review - FirstWord Pharma",
-   "summary": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review FirstWord Pharma",
+   "summary": "EU approves AstraZeneca's oral SERD Etcamah amid ongoing US review FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45cTY0REl6OTVFX2ZXR1lDOUJnSzh2dTNaRVNadGRVdnFmOHRNeXNMTVVycV9MQmJHdVVMQUd1Wi1SVEtGeHd5LTNaRmtmR1dGVG5v?oc=5",
    "published": "2026-07-23T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -9915,28 +9926,6 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-20T17:42:52Z"
-  },
-  {
-   "id": "a397eadf2a48d5e2",
-   "company": "Celcuity",
-   "title": "Celcuity Presents Updated Results from the PIK3CA Wild-Type Cohort of the Phase 3 VIKTORIA-1 Trial at the 2025 San Antonio Breast Cancer Symposium - Celcuity",
-   "summary": "Celcuity Presents Updated Results from the PIK3CA Wild-Type Cohort of the Phase 3 VIKTORIA-1 Trial at the 2025 San Antonio Breast Cancer Symposium Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODBZY2lVSkxwTlh4QnRDTURDMGxHNEdxT2RBRTFvdzhhbnluendkcjhQVl9oRktDdHY4b2pjZUcxODBXNnVGcmR0OVN3eHBfN3JfVU9NYXhIdDNaNm1wNl84bHBpdmxjOV9GUzVOS1dSbWFxVUJYOXRZVUZ0YVhGWWs4Y3Q0ODFLbl9FSTVQNHA2d0pidUk3MWdDQVg0aU42RUY4NlMtWDh4UnJRMUNLZXI5bXhQcjVGMkxvaFVUWQ?oc=5",
-   "published": "2025-12-11T08:00:00Z",
-   "outlet": "Celcuity",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
-   "id": "8ac58bf8c9dc1f17",
-   "company": "Avenzo Therapeutics",
-   "title": "Avenzo Therapeutics Presents Initial Results from the Phase 1/2 Study of AVZO-021, a Potential Best-in-Class CDK2 Inhibitor, at the 2025 San Antonio Breast Cancer Symposium - Avenzo Therapeutics",
-   "summary": "Avenzo Therapeutics Presents Initial Results from the Phase 1/2 Study of AVZO-021, a Potential Best-in-Class CDK2 Inhibitor, at the 2025 San Antonio Breast Cancer Symposium Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPYUYtQTZqSnVvOXJzOFdsYTdnX1doWVBQeERlbXRBU2lIZ0RZbk9QTDFQMVRIZnlHbHRwMm5vLWV4bTE0U282QjBDbEFjRm1rV1JFcEZUOU1HeVU1U3k3WTdHNDBweFdOZE1DQ3hGMnpEZ0NaTWJySWJjekVtLW10aW1uZmJXR1pCV2tOaWRHRHNQLXdjUXlBM0NhM3ZKOXVFRkVJRGNqYnZDRjgxTkxSZG1aNW5BNTVWSDd5VDllT1NzRk9icDBMQ2VhRTZHbXhqNWdXQWNEdUIwd0l6V1N2S0lTamZlRG90YjhjT1FpTEhUWWdkMGVKQmlZQ1lRRE9wVVIzbTVVQ3dRRUhfZGwzMmVFcy1IbWlXLVJzNlJvR0hIUEJaQ3ZtUnBoNDRBYTht?oc=5",
-   "published": "2025-12-11T08:00:00Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-23T13:54:36Z"
   }
  ]
 }
