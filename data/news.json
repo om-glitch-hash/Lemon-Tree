@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:45:35Z",
+ "updated": "2026-12-11T20:00:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10047,6 +10047,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "96198b721b11389c",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Patients Are Asking Chatbots About Their Cancer: Here’s How to Use Them Correctly - Katie Couric Media",
+   "summary": "Patients Are Asking Chatbots About Their Cancer: Here’s How to Use Them Correctly Katie Couric Media",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaY3hWZElVcWZRT3ZCZXlYamFDcEk2ZlZpejd0V3U3T1k2T2ZuNXV3YXltcTljYnhzdnhMUDREWjkxbXdTeUlreGJuQU1nUU1jUC11dlp0YmFvQnBQNkw0SmV6VEZ1R2JSbXN5YV9IRS1mdUlNSHp6cXgxXzg?oc=5",
+   "published": "2026-01-27T08:00:00Z",
+   "outlet": "Katie Couric Media",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T20:00:27Z"
   },
   {
    "id": "ba1523e1102105e6",
