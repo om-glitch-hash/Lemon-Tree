@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:30:22Z",
+ "updated": "2026-12-11T04:45:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4351,6 +4351,17 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "895aff4130e20c88",
+   "company": "Pfizer",
+   "title": "Pfizer takes 45 cancer studies to ESMO pushing new drugs & expanding evidence - Indian Pharma Post",
+   "summary": "Pfizer takes 45 cancer studies to ESMO pushing new drugs & expanding evidence Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNnBvaHNBd2cwVE1uU0VWdXpma2Q0MEJzRmtndFFKX0dmbWFhdHNsM21MbVI2T2VwSkNYMXc3UXhlRzA4QTljZ01Oa1BjXzdDRzlMV1dYcE15TzZ2NXdmcWJTM2FFY09yVklpd21fSDBSMmwwcm5CN1h2STVndnpkbWxuYnZkbHhUQjIxVXlhQlNnQURlNFRPZzY2clhQay15Y290UHV4ME1EZ2FYcXl0cXVwWW8xM2FR0gG_AUFVX3lxTFA4ZHpXV0otZkdEOVlRQ3hJTnFPT0hBd3RPOGdKajd6dEg4QThoSW9pUlVRaVMxa2w2bllJWHVESXd1UEIwMFowa01SbVRYTTJHdjZyZVdRVl9LN0Z2ZzV6RFJGTmdsR2dhcjhxWXN5TGNtYWV2U0pxZzRMVXZWYzFKbFl6dVA2bWVGQk5RUy03RDVOcmJaQUNFb05oajk3aVM1aThtRWxab2w3M1dtRjJ0SzAzYXNpQ1dPa2k5Q2Ew?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "outlet": "Indian Pharma Post",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T04:45:18Z"
+  },
+  {
    "id": "6cf92f07f3a28804",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics Expands Leadership Team - Avenzo Therapeutics",
@@ -4360,6 +4371,28 @@
    "outlet": "Avenzo Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-23T13:54:36Z"
+  },
+  {
+   "id": "dbede22d67d01ba0",
+   "company": "Pfizer",
+   "title": "Pfizer Advances Today’s Cancer Care and Tomorrow's Potential Breakthroughs at ESMO - Business Wire",
+   "summary": "Pfizer Advances Today’s Cancer Care and Tomorrow's Potential Breakthroughs at ESMO Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeGNnRTFxUVh1RXdaaG1fclVKejJpS2dNenl5OWdqakRNekhPQUdnLVJUSFV2TTZaTTdiRUV1XzI1VmEzNkZqWWlsenR2c3gxQ25vOUZyclRyZ3BzV0pqM3RGQk9YOGozMzM0Tk1zcXlrd0U3c1QxdXNqNDJLUW52V29STG1FbkUyWTBuWUdaNTFKekc2cWNmUWx6SjZnWGhGNjU3aFJueXRpcGtZXzVwQlFSR2FMeEd2R0hDNlhXUE9veTNUSXRfcG1ZRUdQN1dSNWlz?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T04:45:18Z"
+  },
+  {
+   "id": "2cc4e689bbab1d48",
+   "company": "Pfizer",
+   "title": "Pfizer to Present 45 Oncology Abstracts at ESMO 2026 - grafa.com",
+   "summary": "Pfizer to Present 45 Oncology Abstracts at ESMO 2026 grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0Jja3M4MXo1Z0pUaVhpVEFDZVBVYmFhLUlFZzl4bkN1TURHQUI0MEVzTTFCQmdTdTJvU1FQZmttNy1wck9jXzlPUzVHOURoVTRxQ0JCRE9JVTVYUnBMenVOeHNCc01yVUtjbGVBTzV4M0FxSVo0aENSWXVhSXpydzFQZzJFSlpmV2FQZnVDLUNvWm1BdGc?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T04:45:18Z"
   },
   {
    "id": "f1fc28288f77ee34",
@@ -5198,6 +5231,28 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "f049619c4bd5e282",
+   "company": "Pfizer",
+   "title": "Pfizer’s Atirmociclib Liver Study Adds Fresh Momentum to PFE’s Pipeline - TipRanks",
+   "summary": "Pfizer’s Atirmociclib Liver Study Adds Fresh Momentum to PFE’s Pipeline TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWlSby1EaXRNd2kxNHhVQU9mRTF6VXNXZkF0dl9ZeUs3R0NES3MwWnl0ZTNERFNvdUFqNTNEWVQySXhKT0xxNVFkcV9YcXJDcWxfaktUcy1JOE9DMEpmN0dic3pwSUJoWGdzRHVTOFFVaG9JVXREQW1oRm9QTk1aWmk5Ulk3clhILUF6bF9QMXpTM01TR3g2YXJBM1hkY3JkSW53NUlZWWJvRTF3SHA1dmh5NmVjUWlqLUtXWWZB?oc=5",
+   "published": "2026-08-21T07:00:00Z",
+   "outlet": "TipRanks",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T04:45:18Z"
+  },
+  {
+   "id": "d1387e904eac565c",
+   "company": "Pfizer",
+   "title": "Pfizer Advances PF-07248144 With Key Drug-Interaction Study Completion - TipRanks",
+   "summary": "Pfizer Advances PF-07248144 With Key Drug-Interaction Study Completion TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQW9PYXNicW03X0dyQ0xCSnlhSFVNZXBhX2VnbWNNZGNWUWJnN012dWx5cFRpWTBDUUpjWVpScHVEZlFKUXE4ZkRacWViSndCSW13SU1rSHlWNVdDOFRPbk0tajV5eWtZa3J5YVRqeXd3MFd4ZGZ0N1NiMkM4eEpfSEFwemNtalRLbV9zNnM2ODFfMjRYbEUyNF9CM3dSTTZZOWx5OEtseDlONkxoeEN2VFQxWUZLeG5qYVJ4ZThPSQ?oc=5",
+   "published": "2026-08-21T07:00:00Z",
+   "outlet": "TipRanks",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T04:45:18Z"
+  },
+  {
    "id": "99276e4c81454776",
    "company": "Celcuity",
    "title": "Targeted Cancer Therapies | Job Openings - Celcuity",
@@ -5273,6 +5328,17 @@
    "outlet": "Investing.com",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "30ecd643cb992d04",
+   "company": "Pfizer",
+   "title": "Pfizer’s Ibrance Real-World Breast Cancer Study Wraps Up: What Investors Should Watch Next - TipRanks",
+   "summary": "Pfizer’s Ibrance Real-World Breast Cancer Study Wraps Up: What Investors Should Watch Next TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdjBIM2Mxa2premJVdGNOV3dGOTRtV0k4d0NrN2ZyN3BTZDZjOWdvempTOGpsNTNYLTZVTUpHSjVPUS1jMmREM1kwN1BPbjFkOHFEQ213V3lhNVhibjc4VkFBaVZLbFhKMWZtYVBZakhIcXgtMlNsQUd4dXVQNUdGZjAtS2xmcHo4UG5tTy1FN1ZqR2FqbGxRWk5jdzdKYmZWT1FHYVZwTGdGd2FoOFNlZ0ZUOElyREM2RlFpSDFmRHBJcEhQLW5ZaHZ2MzV3VERMV3VrUzNYYw?oc=5",
+   "published": "2026-08-20T07:00:00Z",
+   "outlet": "TipRanks",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T04:45:18Z"
   },
   {
    "id": "4f5a62e8cad372d1",
@@ -8040,7 +8106,7 @@
    "company": "Arvinas",
    "title": "Arvinas Announces FDA Approval of VEPPANU (vepdegestrant) for the Treatment of ESR1m, ER+/HER2- Advanced Breast Cancer - Arvinas",
    "summary": "Arvinas Announces FDA Approval of VEPPANU (vepdegestrant) for the Treatment of ESR1m, ER+/HER2- Advanced Breast Cancer Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRVctVHpsMEotc1AtNFhFNE0wR3hpRk5DdFZKWHFRR2JoYU1KNmxvLW92UFh5cnNycGt0Z0VDR0lDNFA5Tk5DbUNEZEV5dzhnY01Mb1ZaZktKUUZtSXpab3FJQzBMQmRidDhRVzQtQ0sxVlA0ODQ4SFJDTS1va285Tl9Zc1k2ek1CVm5xekpsWlRvOXVzcXRCenJEZzMzUlFSTDFiVEV2Z2k3N0JfN1lmVDJFQ3k1RW5XX2tzTmlR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnd3FtRi15RFYzUXljUmNNRWJPTUJtam5lNjNobjRFTUpxOUUzaWM2bjZYSzJ1cThQSG1BSjIwSjRCX21HQXMxaUh0azd0UQ?oc=5",
    "published": "2026-05-01T07:00:00Z",
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
