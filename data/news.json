@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:00:30Z",
+ "updated": "2026-12-11T23:15:20Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -732,6 +732,17 @@
    "first_seen": "2026-12-09T04:15:19Z"
   },
   {
+   "id": "9403636b3d06a080",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines AG (6160.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "summary": "BeOne Medicines AG (6160.HK) stock price, news, quote and history Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEY2ajZkSjFMM09nZjQ3RE93YzE5SDNoTWVvbFJfbmdoRnRKR3huc1pMby02Y2I2TzU5bG1NRmFfX3h1VlluZEdvdlloSzlnYkZITDRn?oc=5",
+   "published": "2026-12-08T19:45:21Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "b97ee9ac33d5cbb0",
    "company": "Roche",
    "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - Roche",
@@ -818,17 +829,6 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-12-08T17:45:19Z"
-  },
-  {
-   "id": "9403636b3d06a080",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "BeOne Medicines AG (6160.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-   "summary": "BeOne Medicines AG (6160.HK) stock price, news, quote and history Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEY2ajZkSjFMM09nZjQ3RE93YzE5SDNoTWVvbFJfbmdoRnRKR3huc1pMby02Y2I2TzU5bG1NRmFfX3h1VlluZEdvdlloSzlnYkZITDRn?oc=5",
-   "published": "2026-12-07T19:29:54Z",
-   "outlet": "Yahoo Finance Singapore",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "129802c13896dd2e",
@@ -919,12 +919,23 @@
    "first_seen": "2026-12-11T17:30:24Z"
   },
   {
+   "id": "0cd91b29a73e7598",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BOCOMI Raises BEONE MEDICINES (06160.HK) TP to HKD321; Strong Overseas Product Sales, Comprehensive Acceleration in Pipeline Upgrades - AAstocks",
+   "summary": "BOCOMI Raises BEONE MEDICINES (06160.HK) TP to HKD321; Strong Overseas Product Sales, Comprehensive Acceleration in Pipeline Upgrades AAstocks",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQjRZd2ZuUFFZSk8yc0tIVmFWeUpxeXFER0FIdkdudXVzZUdJd2FxTVl2ZkV0QzBiYXFoemxQUFBPcnROb0VuV2NpRE0yRXN1SzZGQzlXYVdKaVlLYVNKb2pyMU9XMjRxbFp6Q2cwQ282VDhsNHVrNUxqOWNIT3diUXZ2UGIzdw?oc=5",
+   "published": "2026-12-07T05:54:00Z",
+   "outlet": "AAstocks",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T23:15:20Z"
+  },
+  {
    "id": "91e018680b2dc21c",
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next - TradingView",
    "summary": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next TradingView",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb2JJUm1hVUhwc054eGV4VWd1eWU4YXpUc0lvMDg4NjJDcFdUeTBHVmtWb2tqaXJBT1lvMFlPUzc4ODcwQUNkenkwcEc1Z3BOVUtXeXEwQm1XZTNXejhYLUE4MEJrRzUtRWV0VVNqRVRlTEYzQm1ob1JieVZVLUVPODlpaDBGaGRHWVhXeVNJRllUR2xFT0VXc0Z0b3haQnh5d1hkRy00MWd5a2VFLUpLcXhDTXJQNXpBSzFmZWFlWTZQMWJjQlNXSUZtOGZSbXJwNEczTkFsZGNxQU1pTnk0akZlT1VDLTJBcHludlJYNXI3TkFBU05VMW9lTnBmLVhLUlRhQnJjTQ?oc=5",
-   "published": "2026-12-07T02:46:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+   "published": "2026-12-07T02:46:00Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
@@ -7112,6 +7123,17 @@
    "first_seen": "2026-12-06T17:35:25Z"
   },
   {
+   "id": "34f2736ff36d09a3",
+   "company": "Roche",
+   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
+   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNm9YSkJaQk12QU5IWHAzdGhwaG9zYUxSbk9YYmE5ZWdRc2hvTDdyYy1HYzRoMnNsdXB0cmRaQV9wSkYtTWZDV2VYVndqRmUxM3hRV1dWU3N0WjktNzAySk5rc0QyUzRKMGMydVE3Qm4wNHBzbHQ4Q2VyaTBrbk5qa19FZmZxcDJsTlVSM1pzZFROdU9pdTRWa0VVSEd0V00zRmdpLWtfU211U1pSU25qdEZYS0I?oc=5",
+   "published": "2026-06-03T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
    "id": "48636b0536817bec",
    "company": "Roche",
    "title": "Roche’s Investor Event at ASCO 2026 - Roche",
@@ -7143,17 +7165,6 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-27T08:08:37Z"
-  },
-  {
-   "id": "34f2736ff36d09a3",
-   "company": "Roche",
-   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
-   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcl84S3ZOSzZFUUdIcGNLR05DRXVZa3NkVTYwU0lkRUVURDluaWY0dW9vdHRrdExQZW81bjR3VVJpQ2N2MUJ4ZTlFbFNzUXN4UWd4LVVmUzRGTHJwVEJRWG12bnEyWnFRbE9hS3FYYkhmN3hyZTRiS2RRRTdIV0RJQ21xZWhvci1nRnVnMGVaWVhXT3J5aHVyR1dQZWNVQkYwVFQ1UWJsYzVHMUhndEUzOWl3?oc=5",
-   "published": "2026-06-02T07:00:00Z",
-   "outlet": "The Clinical Trial Vanguard",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
   },
   {
    "id": "99cbb96e7682485a",
