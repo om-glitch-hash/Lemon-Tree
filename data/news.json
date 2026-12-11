@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:45:20Z",
+ "updated": "2026-12-11T09:48:44Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2094,6 +2094,17 @@
    "outlet": "Pharmacy Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T04:45:20Z"
+  },
+  {
+   "id": "a61ff14ab6fa00a9",
+   "company": "Roche",
+   "title": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years - Yahoo Finance UK",
+   "summary": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHFCOHRaS2V4WnBKR0hRTkhNMVhRYy1FUjJYY2RUXzljMWdlbVN5M2ZMTlp0a212NU9YdndVTVdibW5Fa2dxRXZmSnZfd3FtSUpvcHo3MU9mdkdRNlUyLVIzdERDMGFMdUFhcGVoaXh1aHBXcnYxeXdlbGp2OHRxMlV1dXZxV2l0SHRQQlhpUEdhbWVQ?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T09:48:44Z"
   },
   {
    "id": "4d0ea200d6cc2838",
