@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:15:29Z",
+ "updated": "2026-12-12T01:27:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -611,17 +611,6 @@
    "first_seen": "2026-12-11T14:30:28Z"
   },
   {
-   "id": "f1a675dd4ac5c9bd",
-   "company": "Avenzo Therapeutics",
-   "title": "Avenzo Therapeutics - Investor Relations - Avenzo Therapeutics",
-   "summary": "Avenzo Therapeutics - Investor Relations Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QdkVPUnVTazhiRlJoMEhFRWo1UVdwMDRCX3B6cGlHd3haWlFscFpveE43RXp4NzdEeVlkYzJ5ajFZSlRfanJnMkU3cmtVNUpPSVFmaFdJMHdBQzNUT28wSDRB?oc=5",
-   "published": "2026-12-11T03:16:22Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T09:34:19Z"
-  },
-  {
    "id": "905d3feb3298de1f",
    "company": "Celcuity",
    "title": "Celcuity Presents Additional Safety Analysis from the Phase 3 VIKTORIA-1 Study at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
@@ -675,6 +664,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-12-10T16:30:24Z"
+  },
+  {
+   "id": "f1a675dd4ac5c9bd",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics - Investor Relations - Avenzo Therapeutics",
+   "summary": "Avenzo Therapeutics - Investor Relations Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QdkVPUnVTazhiRlJoMEhFRWo1UVdwMDRCX3B6cGlHd3haWlFscFpveE43RXp4NzdEeVlkYzJ5ajFZSlRfanJnMkU3cmtVNUpPSVFmaFdJMHdBQzNUT28wSDRB?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T09:34:19Z"
   },
   {
    "id": "c00e39e1b7e7b803",
