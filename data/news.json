@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:15:17Z",
+ "updated": "2026-12-12T12:30:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -9585,6 +9585,17 @@
    "outlet": "Fierce Biotech",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "5c8cc93c96a7ad81",
+   "company": "Pfizer",
+   "title": "Pfizer Announces Positive Topline Phase 2 Results for Next-Generation CDK4 Inhibitor, Atirmociclib, in Second-Line Metastatic Breast Cancer - Business Wire",
+   "summary": "Pfizer Announces Positive Topline Phase 2 Results for Next-Generation CDK4 Inhibitor, Atirmociclib, in Second-Line Metastatic Breast Cancer Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNaEJxczVtTkF5QXh2WmV0Z2ctX1lmM0JVbXpfem9lUFBRZWNKdW1KWVhTWXBNN0tuOHNST0c4TmRQOWNYU25iWHNRNUx0VTgxZVdMalViUGRqZU93czFRcW1XR1p3QjRucTdMX3FHUm1EeDlxdEdQYXFTY1ZDc1VyQTVMUU1LQl80WU41MHExUEpMTGU4aTIyOE5yQ2pXTWV6a2FSOTdCUkd3VlM4U245cTRNZlk4M05WR2o1OVEwaGZRQUxrUG9tTDlGckhlbGxVNFMwZEtUSmo5YzY4YVNLZ1pIamsxQzI0ZGwyM1VmWWhnUS1XZGI3QmRnQTQzS1hRcGM0NFpsSzhzNXBUODN5VTFFaG5ISXEwNXVaNUZCQQ?oc=5",
+   "published": "2026-03-17T07:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T12:30:21Z"
   },
   {
    "id": "f98c1d581d12b296",
