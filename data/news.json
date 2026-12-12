@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:15:20Z",
+ "updated": "2026-12-12T16:30:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -631,6 +631,17 @@
    "outlet": "BeOne Medicines",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-11T14:30:28Z"
+  },
+  {
+   "id": "2fb16c9a6cbf861b",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Targeting Cancers with Enhanced ADCs - BeOne Medicines",
+   "summary": "Targeting Cancers with Enhanced ADCs BeOne Medicines",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sbk0wRjVpdEZHdDhITC1jMHNEWkxyMTFVVTdSYS1LcTlpTy1rWm51d1ctbEh2QnN6S3lGTlpFeFhBeU40SzU5Z3dHWExwcHZYN2tRV1p6ei1sa3E1WmlWTTI4aWU5U1k5SDBtdk1GcVZyaWREZkozaVByVG8?oc=5",
+   "published": "2026-12-11T03:31:08Z",
+   "outlet": "BeOne Medicines",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-12T16:30:21Z"
   },
   {
    "id": "905d3feb3298de1f",
@@ -3278,7 +3289,7 @@
    "title": "Better medicines for breast cancer and beyond – Olema Oncology Announces Corporate Name Change - Olema Oncology",
    "summary": "Better medicines for breast cancer and beyond – Olema Oncology Announces Corporate Name Change Olema Oncology",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUtKbTR0SlN2bUNNaHF6aWxpcWRWcGdWTDVjX0pSWkg1dHFGb1NGalVZbnplRjRaSGt4dmNVQTRxUl9xRUVsWFVMVnI1TTNSWFVtcEpCS0dQYUxzZnJpTV80SXRYTU1pQk5QeDJpbktfTWpyaE9DeUpwQmtlakxjcGRhckdySWZpNzJCaWNiSkplaDVLbUE3MVo2Z2daUjNDVGZuWDBn?oc=5",
-   "published": "2026-11-12T08:00:00Z",
+   "published": "2026-11-12T14:00:23Z",
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-21T10:26:45Z"
