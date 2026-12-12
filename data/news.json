@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:45:17Z",
+ "updated": "2026-12-12T05:00:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10168,6 +10168,17 @@
    "outlet": "Lilly Trials",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "937062180c3c1374",
+   "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
+   "title": "LeonaBio (Nasdaq:LONA) - Stock Analysis - Simply Wall St",
+   "summary": "LeonaBio (Nasdaq:LONA) - Stock Analysis Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVDlNUjFsb0VjTmhOS0ZmdHkxSnZBWTZneGxNTFVMaFBlcjdBTmo5Q1FpTm9rVDZjNVRkcjNIalJnVXRXMW1STmJkejZBb1FSNjVidEtwZ0t5akdRZzgxVWppald4d1RYX2hqTXdPeUVSb1VJZVJRbk5XRlFpdjBoZzhB?oc=5",
+   "published": "2026-01-13T15:47:09Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T05:00:26Z"
   },
   {
    "id": "1428ecf251cc9ced",
