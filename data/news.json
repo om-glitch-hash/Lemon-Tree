@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:15:25Z",
+ "updated": "2026-12-12T14:30:35Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,28 @@
   }
  ],
  "items": [
+  {
+   "id": "096e4f481cb53dab",
+   "company": "Eli Lilly",
+   "title": "Is there a list of contracted specialty pharmacies for Inluriyo™ (imlunestrant)? - Eli Lilly",
+   "summary": "Is there a list of contracted specialty pharmacies for Inluriyo™ (imlunestrant)? Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmNEVU9VbnBOM1c0RTI0LWJCMnAzbHA1a3ZmendHY0UyS1BEZ2RLaGMwSUZZaklJcF83ZUZFREdYZWRMTklYazQzZ1QtcHZBM3JPTmNpRmtWTVNQSk9PVFN1ZmlfdGoyRTZXN05zSUNWamxPa091Vnl4RGZUQVBaWTI3aFZva2JENm1mc1ZWOHAwN3JHc1dHYTlwNGVEN2FXMnZQVGdUdGFBYzRFRFBocUtWbzV0NDRrYTdjTC0ycDJYSkx0SGV4VmxVSUJiazBTREdn?oc=5",
+   "published": "2026-12-12T11:54:11Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-12T14:30:35Z"
+  },
+  {
+   "id": "a2aa1fe5bc042023",
+   "company": "Eli Lilly",
+   "title": "Is there a patient assistance program for Inluriyo™ (imlunestrant)? - Eli Lilly",
+   "summary": "Is there a patient assistance program for Inluriyo™ (imlunestrant)? Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmRpTVFTZk11blVNMzRJQlVrS3Z4TXEzOE1CaXo0UHEtOGNJZTVJRllNVVFHWTl5T0lJMzdjV3diZzdwNXNHNV80Mk5rSHUtaXZhSEgyc0N1aHo2SlhxOExQMFBRNmZ0cnRrYWVzVmlST2pNZGZ6UW5uVUV5bnNhWW93UnczZUxSbVpqbUVhRW1nNXFnU1M2S0l4cTNYdW9SYmRhNm5CalZaNGNxSHM4LTZxaEVud1ZHQTlzUFExaTVBZw?oc=5",
+   "published": "2026-12-12T10:50:03Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-12T14:30:35Z"
+  },
   {
    "id": "4abac55d455c4aa8",
    "company": "Roche",
@@ -2061,6 +2083,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-11-23T17:12:46Z"
+  },
+  {
+   "id": "02fddf8517438c46",
+   "company": "Eli Lilly",
+   "title": "Can Inluriyo™ (imlunestrant) be used with Zepbound® (tirzepatide)? - Eli Lilly",
+   "summary": "Can Inluriyo™ (imlunestrant) be used with Zepbound® (tirzepatide)? Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNloxU2Z5R3ZSRFQtOWZDOC1RS3hGcHFMS0lzdkR4X3p1OG8wTk1mQmFNZmdTdXFMbzI1eHlPNUR4QTdIVkZWcE82LUVJV25na0VPdG9vR25FTjB4czdYNGkyQ0JYZ0hVQkxld3JGbG96MEl0T21CZHhDZnRSd2NFOUd5TUladjlTRjdOY2o4VFBvQzFMOG5IQXhXOXpFU25UU2lneUp4TXpfRDdRSDkxdWtMZkI5NDlOdW9yeg?oc=5",
+   "published": "2026-11-23T09:41:18Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-12T14:30:35Z"
   },
   {
    "id": "b1638064a7db9c3d",
