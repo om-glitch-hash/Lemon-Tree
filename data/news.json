@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:30:20Z",
+ "updated": "2026-12-12T07:45:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4646,6 +4646,17 @@
    "outlet": "grafa.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T04:45:18Z"
+  },
+  {
+   "id": "d6365829e699b410",
+   "company": "Pfizer",
+   "title": "Pfizer Advances Today’s Cancer Care and Tomorrow's Potential Breakthroughs at ESMO - Pfizer",
+   "summary": "Pfizer Advances Today’s Cancer Care and Tomorrow's Potential Breakthroughs at ESMO Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTk9EQkdlbTg4LTlKR0tyNmRtS1NTeE1JMTRudDRydllrMzBfVkZnU0tRYWVFVGNENXN4ZngzVHRwLVhOSDBBZ0dDWEc2R3pmQWpIMnVSaE94a0FGOUdYUTZUbS1QQXYxQkxxR2JZN2g5dVYxdkVoRUJIekhSSWFnVmdiWTh6SHNyMVVkLWg0RHRQZFowc1VvQnNZUjdEMi1SZU1UeUdYUGNEVEg5UHhjblk3WWN2WndJN2VwUXpR?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "outlet": "Pfizer",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-12T07:45:18Z"
   },
   {
    "id": "f1fc28288f77ee34",
