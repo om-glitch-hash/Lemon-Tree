@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:30:22Z",
+ "updated": "2026-12-12T11:45:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3271,6 +3271,17 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-20T21:29:14Z"
+  },
+  {
+   "id": "e46b2ff033587fcc",
+   "company": "Olema Oncology",
+   "title": "Olema Oncology Announces Corporate Name Change - Olema Oncology",
+   "summary": "Olema Oncology Announces Corporate Name Change Olema Oncology",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVRWt1WG9aUEdEanY2aW40X3JtMkViNTFoTG5WQzNDOVc0X2JDUFI4S3k5aG9HZ0xlN1RNVk5RMnNVX2Jhc1B3M05Xcw?oc=5",
+   "published": "2026-11-12T08:00:00Z",
+   "outlet": "Olema Oncology",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-12T11:45:27Z"
   },
   {
    "id": "b17f9107dde70f47",
