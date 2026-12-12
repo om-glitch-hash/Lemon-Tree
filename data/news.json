@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:15:17Z",
+ "updated": "2026-12-12T02:30:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3524,6 +3524,17 @@
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "afb8bda673138fd2",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Reports Third Quarter 2026 Financial Results and Corporate Updates - Relay Therapeutics",
+   "summary": "Relay Therapeutics Reports Third Quarter 2026 Financial Results and Corporate Updates Relay Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVlwdHlkNEd0dGN2NmNpQ01NZG9nM0dfX2QxMkFvQWZJeGU2RkRqdUNuSHQ3TXYzZTh4YUxYbFo2VTZGWlAtTVdKa2tpM2pWSmFSOHU2NE1lSEEySmpFbzJSRV92Qm1IMmtad1I1Y1JyNXF4dTNWbC14QXBRaDMxODdPQWNVRG01TUpqZC1Vc09MWWpsZ2h2emNRNjBmVWN2UjZReEFERDZsaF81ZmRqUmx2ZFRvVHNFRlZKVTJDWQ?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "Relay Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-12T02:30:21Z"
   },
   {
    "id": "1e59d30985cb03b8",
