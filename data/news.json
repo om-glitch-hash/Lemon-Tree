@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:02:22Z",
+ "updated": "2026-12-12T18:15:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -666,6 +666,17 @@
    "first_seen": "2026-12-11T14:30:28Z"
   },
   {
+   "id": "aa4fe4cac565cce4",
+   "company": "Eli Lilly",
+   "title": "FDA approves Lilly's Inluriyo plus Verzenio for advanced breast cancer - scanx.trade",
+   "summary": "FDA approves Lilly's Inluriyo plus Verzenio for advanced breast cancer scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXNEemd1aU1wcWdpRFM3Y3Zwek5Od0FUaXJyaFlFb3JCNU5Vd3BvUHVacWZvdllOb29GME5jeHA5SWg4VnVGYmZaSU15akZBY05qUTFZeUVJNlNYbVkyM0RtdlQ2ZTJKazJ3cHBZZ3NWWVhtYVpjOHpmbmtaVWExSEVxbzBKUTBOc25CdW9LUm40UkI3dHpoT0w4dW15eXZBczRTZlcyc2I4R0pSdlBvejNwcWpmd0hueTljX2NrQjI?oc=5",
+   "published": "2026-12-10T19:50:28Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "918864f47492f82b",
    "company": "AstraZeneca",
    "title": "FDA approves Guardant Health test for AstraZeneca's camizestrant in breast cancer - scanx.trade",
@@ -842,6 +853,17 @@
    "first_seen": "2026-12-11T17:30:24Z"
   },
   {
+   "id": "534ecf304fd11546",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly Eyes 8 New Cancer Treatments As It Expands Beyond Weight Loss Drugs - Blavity News",
+   "summary": "Eli Lilly Eyes 8 New Cancer Treatments As It Expands Beyond Weight Loss Drugs Blavity News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNazJBeFNzQUlzSWtBQXctVDFBSDZ4c2hFVFNhOGZabWFvNHJMRW9qZndsTFlMZjNzS2NLaUFTQ0trTDRWaEtnX0RydkQtSHh6UnRYTHlJOVQzNE1ZYXNlVktNM3U1WTZpMk9fT3RGc3BqWFZxaTBtMm15dVJyZGo2YXV1MTk?oc=5",
+   "published": "2026-12-08T16:40:22Z",
+   "outlet": "Blavity News",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "3262b96d6eef357b",
    "company": "Pfizer",
    "title": "Oncology and Obesity Pipeline Key to Pfizer's Growth Revival - TradingView",
@@ -967,8 +989,8 @@
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next - TradingView",
    "summary": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next TradingView",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb2JJUm1hVUhwc054eGV4VWd1eWU4YXpUc0lvMDg4NjJDcFdUeTBHVmtWb2tqaXJBT1lvMFlPUzc4ODcwQUNkenkwcEc1Z3BOVUtXeXEwQm1XZTNXejhYLUE4MEJrRzUtRWV0VVNqRVRlTEYzQm1ob1JieVZVLUVPODlpaDBGaGRHWVhXeVNJRllUR2xFT0VXc0Z0b3haQnh5d1hkRy00MWd5a2VFLUpLcXhDTXJQNXpBSzFmZWFlWTZQMWJjQlNXSUZtOGZSbXJwNEczTkFsZGNxQU1pTnk0akZlT1VDLTJBcHludlJYNXI3TkFBU05VMW9lTnBmLVhLUlRhQnJjTQ?oc=5",
-   "published": "2026-12-07T02:46:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+   "published": "2026-12-07T02:46:00Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
@@ -1326,6 +1348,17 @@
    "first_seen": "2026-12-11T17:30:24Z"
   },
   {
+   "id": "15b94d6b14be29c7",
+   "company": "Eli Lilly",
+   "title": "Can Oncology Emerge as Eli Lilly's Next Major Growth Driver? - The Globe and Mail",
+   "summary": "Can Oncology Emerge as Eli Lilly's Next Major Growth Driver? The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc3ZRRmNJbWV4QVdIV3lFaE9FSWlKc2wxX1hJYWJBSnZnZ29RUzFYS0tGUENwenREenVWOWhKcW1BSzJDT1BVU0dFQ3o1SThMZUFtaXhENkJvcFBvSHFXMmtXRkRraThoYm5wYThOckJtS05nZFRXOUQ4S0l0Y1FxMUhGQVQtZWZQcFRGSXNpQmFQTUphT0JwY2t1V2h3eU0tZ2d5S0libTBmZVhTdmxaTDl6NldDMEozVlRRMG53VnJQcWRZOGl6UnBUbEhzblRUYTFRZmxoNGJtZw?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "outlet": "The Globe and Mail",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "1d543b35f32bde27",
    "company": "Roche",
    "title": "Roche wins FDA nod for Wilserdly in early-stage breast cancer, cuts recurrence risk by 30% - Indian Pharma Post",
@@ -1491,17 +1524,6 @@
    "first_seen": "2026-11-24T12:43:38Z"
   },
   {
-   "id": "f119493b1c683bb9",
-   "company": "Roche",
-   "title": "Roche wins second US approval for breast cancer pill Wilserdly - PRESS Insider",
-   "summary": "Roche wins second US approval for breast cancer pill Wilserdly PRESS Insider",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamZnS3Bkb29HNVVocTRhYVg2VTBQZlFJT3BucWo3SXZ5ZFZvY2ZBWnBsblk4OG8zZHBqdldUSTQyQnFwaExlR1BITnZtTnVpLTU1VGpnNjlwV256LXlieXY3VHVhN2lGaEtWd0JaMGIzUERXVlVKd3poRzdFZVJQeTVNdjdJT0d0SWg4?oc=5",
-   "published": "2026-11-24T11:20:38Z",
-   "outlet": "PRESS Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T11:35:17Z"
-  },
-  {
    "id": "a4db4f732bf60382",
    "company": "Roche",
    "title": "Roche expects approved cancer pill to become its best-selling drug - Yahoo Finance",
@@ -1566,6 +1588,17 @@
    "outlet": "Investing.com India",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T10:35:10Z"
+  },
+  {
+   "id": "f119493b1c683bb9",
+   "company": "Roche",
+   "title": "Roche wins second US approval for breast cancer pill Wilserdly - PRESS Insider",
+   "summary": "Roche wins second US approval for breast cancer pill Wilserdly PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamZnS3Bkb29HNVVocTRhYVg2VTBQZlFJT3BucWo3SXZ5ZFZvY2ZBWnBsblk4OG8zZHBqdldUSTQyQnFwaExlR1BITnZtTnVpLTU1VGpnNjlwV256LXlieXY3VHVhN2lGaEtWd0JaMGIzUERXVlVKd3poRzdFZVJQeTVNdjdJT0d0SWg4?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "PRESS Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T11:35:17Z"
   },
   {
    "id": "51f60cbfaaa20933",
@@ -1711,6 +1744,17 @@
    "first_seen": "2026-12-06T13:07:52Z"
   },
   {
+   "id": "576d7226c216762b",
+   "company": "Eli Lilly",
+   "title": "Lilly to Present New Breast Cancer Treatment Data at SABCS 2026 - Oncodaily",
+   "summary": "Lilly to Present New Breast Cancer Treatment Data at SABCS 2026 Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SaUdDUS0tRFpsdlBxVUNsZzBZRFo5ZV92UDBMN0F2Mm1rUmVBMWRqR0RQbG5UR2RfMWlNUjctOURvMHdxUVh5T3hGY2tQb2MxM1FhUS1FX2ZTVDJsbXU0aEktdTI4VzZHTEt6Y3V3?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Oncodaily",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "7c73cae6a6a87e6a",
    "company": "Roche",
    "title": "ESR1-Mutated Breast Cancer Therapeutics Market to Reach USD - openPR.com",
@@ -1852,6 +1896,17 @@
    "outlet": "Scrip",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T22:16:04Z"
+  },
+  {
+   "id": "319f93a64f8339be",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly Bets $20 Billion on M&A Pivot to Oncology, With Eight Cancer Drugs Set to Hit Market Within Five Years - BigGo Finance",
+   "summary": "Eli Lilly Bets $20 Billion on M&A Pivot to Oncology, With Eight Cancer Drugs Set to Hit Market Within Five Years BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SaXczLTFaQThuVkE3Q3lOVUo3NEpHa2RlcEFkOWJIejZQdFppV256TjRjakJGRWtSYnBycTNZMHRla05LMTBUQk5HOTE1YW9KbHRleGtaeElpcUJJZEdvNVVTMlFScmExOGRya3pTRjRFcXN6YVE?oc=5",
+   "published": "2026-11-23T21:05:00Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "cbda24b2b9f996f9",
@@ -4241,6 +4296,17 @@
    "first_seen": "2026-12-10T09:30:23Z"
   },
   {
+   "id": "bdaab7236d449357",
+   "company": "Eli Lilly",
+   "title": "How Is Eli Lilly's Oncology Portfolio Poised Ahead of Q3 Earnings? - TradingView",
+   "summary": "How Is Eli Lilly's Oncology Portfolio Poised Ahead of Q3 Earnings? TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZTNKTkd0WEFQQ2pQcklRNE1SRVQ3YVJPb216S21jZ2RESzZyNWIwMUlsRzBTX2FXYmVHaUNVUGRtTXN2VTZndWVpaW91b0RDcndQUHdzMC1pOTJOZ0FhWGZacE1IT0VJUmk4NVVHSlBPRTNPRG41RWx5U3RxalZ5eVEybnktRTY3WXp3UUlhYjExb2dZeUxTY3JFcWNmcElxN2J3aVIwVzBYamJSaUdTcUt0TFNyemxQZ25XT0RR?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "17a392cb1702f1cf",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics Appoints Herb Cross as Incoming Chief Financial Officer - Avenzo Therapeutics",
@@ -4736,6 +4802,17 @@
    "first_seen": "2026-12-03T17:44:19Z"
   },
   {
+   "id": "db18bf868b3a33a2",
+   "company": "Eli Lilly",
+   "title": "FDA Approves Lilly’s Inluriyo-Verzenio Combo for ESR1-Mutated Breast Cancer - Voice of Healthcare",
+   "summary": "FDA Approves Lilly’s Inluriyo-Verzenio Combo for ESR1-Mutated Breast Cancer Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTlpjVjBJaGtxVnA2THFRRTFsb3dMTUl0cG4xX1JkeldRejMyZHpfQy1FMXlxOFltcV91YjFsOE5YQXE1RUh1R0k5YzRrU2ItZlpOR0FjTFRocVEtSzVKQm94ZTU3WmJYeEdUeGRVdW9aRnYzaThQQ01nc0d4NFVyTi11UFFnbjdnazZ4MkkxeGU3X0ZEOFVqVmYxeVNqVGR0SlUxbkk0eEE5bVhZb1ZZ?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "42e33865c6ca7679",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics Expands Leadership Team",
@@ -4780,6 +4857,28 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "a78175b7bdda0810",
+   "company": "Eli Lilly",
+   "title": "FDA Approves Imlunestrant Plus Abemaciclib for Breast Cancer - The American Journal of Managed Care",
+   "summary": "FDA Approves Imlunestrant Plus Abemaciclib for Breast Cancer The American Journal of Managed Care",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEZxV3RoemFrVlRISjJManh0bzdNRzR1Yndyd0ZUQjdsMTk0RnI4NjhUYmJzMFdjTmZheTVEeFA4cFdkX0xmSVdHUlVNdTFiYkhPSWp4d05lSFB4T3IyaEFqQ0VJVXNRNXo0di1nU0xwcnVjc2owX2Zlb2pOTU9GSWM0bkFMWTdYNHVmUFpDcw?oc=5",
+   "published": "2026-09-22T07:00:00Z",
+   "outlet": "The American Journal of Managed Care",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "b7ec69e30df42b05",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly Gets Full FDA Approval for Inluriyo in ESR1-Mutated Breast Cancer - Benzinga",
+   "summary": "Eli Lilly Gets Full FDA Approval for Inluriyo in ESR1-Mutated Breast Cancer Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2oyX0M2UUlISkVOeVZUbGl1NEQwa1Q0RTNQSVFUZ293aGYyeThSRmU4QjBIM0dUN1Q3NVdlY3psZ2hZT0M3ZzdxN1VPWGlrODNyOWd0MDZzRWZDZjg3VElpY25Fc3hWNUV5YnRhQW1DZk8xQVRtNE8zRnlWV1RPNFh5Nnk3UU1VSDI3U3NqRlZYdGlUT014dGJwR3FQS3lxZjdtZUUtMmJqYk1xWGluVE1zUHVYdnlyWXNEX1lNdnFqSm5WMDFxRGZxTUw4bTFYcnpRWFZwN2ltUVVlR2RPazFYdHMtdw?oc=5",
+   "published": "2026-09-22T07:00:00Z",
+   "outlet": "Benzinga",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "b337cb2f3c232f34",
    "company": "Relay Therapeutics",
    "title": "Brenton Mar: Reflecting on Transformative Journey in Cancer Drug Development at Relay Therapeutics - Oncodaily",
@@ -4791,6 +4890,72 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "8f3e39609286fa66",
+   "company": "Eli Lilly",
+   "title": "Lilly wins FDA approval for Inluriyo-Verzenio breast cancer combo - AllSci",
+   "summary": "Lilly wins FDA approval for Inluriyo-Verzenio breast cancer combo AllSci",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb1I2dU5HVDItdWozSU9jMDBtRVJxZDRjRmNGZHJRZkdraXFQYmpRN1pCQ0Z2aVBQN0pObV9UT29GNzlCQmJKSXhyWkhlbU9lUkdpWGRlQmJnXzNlQ21KbVg2bjAxNkU5Zjc1SDRNVE5VZlVRU3Y2VVlCenpqQllGTUl5SHVqdw?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "8fe175a78a2022a3",
+   "company": "Eli Lilly",
+   "title": "Lilly’s breast cancer combo wins approval - STAT",
+   "summary": "Lilly’s breast cancer combo wins approval STAT",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZU5VSXljemNNTnVtWDdnRnZzMWlfZUNMbV9Uc3M1T2JvLVRmVWdHSTNPUkVkcEd3SDZ5dVJwVEpVYThpRGF1Z2lxdjRsenI1QmpQRkhOXzVGLVBhNlJONktLTl9HNjBqcjloMTdNQzVtTjl3QU0xalVjclc5V0V6UmxuT3NGU2Zydmhtc0NqMkVnTU0?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "outlet": "STAT",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "dd748114e1522bab",
+   "company": "Eli Lilly",
+   "title": "Lilly secures full FDA nod for Inluriyo-Verzenio breast cancer combo - The Pharma Letter",
+   "summary": "Lilly secures full FDA nod for Inluriyo-Verzenio breast cancer combo The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlpDRUJtZUFDMU5nX3doNzN6Wktob0wxeWRpUkJHUGlDQWFwX2MzaWVaMmhValpKQjB4RXBIVzVHUGFtQzA4NlZXUGJqRm53UVR2LW9HV3FJTEkyYkYtUk5PRzVZY21UZnFsSVhHaEJFeWlYaDZYbXJQcTltRDJrcThCVllXa3RhWS1semNZOEtvRmpIS0pnM1o1bUpUTThobS1McGZvemxCYXNITlJ4WW1jU2tBckYxMVhRVWlhUno?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "6ae1474e5e7d6ec6",
+   "company": "Eli Lilly",
+   "title": "Inluriyo-Verzenio Combo Doubles PFS, Adds Oral Complexity - PharmTech.com",
+   "summary": "Inluriyo-Verzenio Combo Doubles PFS, Adds Oral Complexity PharmTech.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjF5MC03b214bXgwYUU4aVVVd0wwX2JWTmRKaXNYUlpYTXVzOEh4RU43eXNQVS1VYU9WTmpaWjZockVoUHphMmh3YndicWFYSENzUDNSZkxoNWJ5Y3ZLeTFfM1E0T1l2ampfS2lxRlRjX0RRNXoxdHRPa0x1WHowRFppOVdBZkpPbnVKVjFVQ2o0a2RFNDVOTFpUbTk?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "outlet": "PharmTech.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "fb3169178473f7d6",
+   "company": "Eli Lilly",
+   "title": "FDA Approves Imlunestrant, Abemaciclib Combo for ESR1+ Metastatic Breast Cancer - Pharmacy Times",
+   "summary": "FDA Approves Imlunestrant, Abemaciclib Combo for ESR1+ Metastatic Breast Cancer Pharmacy Times",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHQzWUxrOTROUHZhYW5EUzFweEpWbTFZazFmUjBSZDdUdTRncWF5bkc0ZHp3czd0NTB5UWVxbkVRZzU1c3JjUFBlUU41cXg0MmRLQlNWbm5nRDZvdFhIMEg5VmdaODVfZS1ERlZmeDFrQlUtbWE3NjhNS1ZwMXp6bExhZnBpUjcwNjRWY2VSb3dOcEx4TnF2NF9DV0lmNlBFOU4yc1Y2c3NYb09TOE92WVBR?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "outlet": "Pharmacy Times",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "f1725318b7bfe81a",
+   "company": "Eli Lilly",
+   "title": "FDA approves Lilly’s Inluriyo-Verzenio combination for advanced breast cancer - Indian Pharma Post",
+   "summary": "FDA approves Lilly’s Inluriyo-Verzenio combination for advanced breast cancer Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUUJRV2UwRmdYNXpDWmZYSHQyTHlKQjNBclN5U0pLdTNUYkJIXzVGX3ltVFdUYnVqdXVLR29aUHNfUlVpZkJhRnc1RGMyOFFqTEk2Y0c5TnI1QXJ2ZTZHMm16T1VTMjgyVjRpcmZuNkNHSWtjVmFOcDQycVVnd1d5dHZnTEdFb2ZacVk0SHo3R1cybWZBN0hTa0t6cHp0YkpXUG9FMnl1eklnZVl3UjFBTmVEdGQ1RzhsZmMxXzc5RE9PT3l00gHLAUFVX3lxTE9XYUcyczhSMVVoM0FsNVFOT3RrN2R2amJPY3dRb0NwcnlweGJtbmtNcVpKWG43bjZRdzBKTDJNNTFKX2k3M0hQYW9XOEFSOU5ZZ283LXozemtXVmVfbkxrdnBvNnFQLWVDbGxrVG50MWEtNzVvSUY4MFA4d1hJSzFiR21ZU3NRRldzMTZ6ODFiT1hGb3VtbkVqUE9NbmxKR0UycGhvQVJJZDk0V3ZPelQ2My1OaVRrdDI3aHRIb3JGRGgwQ1RJdTY2UEVR?oc=5",
+   "published": "2026-09-21T07:00:00Z",
+   "outlet": "Indian Pharma Post",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "a455dea73e3a7167",
    "company": "Eli Lilly",
    "title": "npj Breast Cancer - Eli Lilly",
@@ -4800,6 +4965,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-20T06:48:31Z"
+  },
+  {
+   "id": "30dd2cf47e28da12",
+   "company": "Eli Lilly",
+   "title": "FDA fully approves Inluriyo plus Verzenio combo for advanced ER+ breast cancer, doubling progression-free survival. - Pluang",
+   "summary": "FDA fully approves Inluriyo plus Verzenio combo for advanced ER+ breast cancer, doubling progression-free survival. Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0Voc2t0ZTR0djZ0Zklram91dzNWaWhjOHo1d2V4OFBjTWhEQkRHNzNxT05yR2JMWVJ2ZTN6Zko4Q2xZaVRMX1BaNnNWdEstWHpfQ0ZHcmVfZzgzRzNkbXlQM25zTlF1dmZuR0pjS21nZFRXODl3QUpzZXM4VkFYV2VmdTJFbzdneU5leUtOVDE?oc=5",
+   "published": "2026-09-19T07:00:00Z",
+   "outlet": "Pluang",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "dbe34e3644a212f9",
@@ -4844,6 +5020,94 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-28T17:15:21Z"
+  },
+  {
+   "id": "db32364dd8da5e01",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly escalates oral SERD battle with FDA approval for Inluriyo, Verzenio combo - Fierce Pharma",
+   "summary": "Eli Lilly escalates oral SERD battle with FDA approval for Inluriyo, Verzenio combo Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0N2MWtvOEN0djRCMFZOc1hNcVZsZ3JZT0FDczhaWFdrZmZtV1I3QnZiNDdia2ttTXlkUHM4RzZKRUNvUV9VQWZudHZ3NkJkejQwWE5hYWVJYlFqMm9iUkRkYXpqR2FmYk5hSmdkYnBuaE1UNVVVY0x0U2dmVU1oejkxX3ZHaDh5SmRyQU1lOHpmMlhKZDA4b2gxNXhKVlV3WDcyOURIWEl0bVVRYVE?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "41c8a6c412742d3e",
+   "company": "Eli Lilly",
+   "title": "Lily gets FDA nod for SERD-CDK 4/6 combo in breast cancer - pharmaphorum",
+   "summary": "Lily gets FDA nod for SERD-CDK 4/6 combo in breast cancer pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeG5nRzgyeGUwZjFOQ2hVSkFOMFFRMFZxOEQ5eFhvNXU2TzhuOGJnSjluclh3ZFM0ZS1KMXYxd1l1VzZZekUwbmdyY0hBTXcxVUJzeWdyNDRhN3Y0UnVld18xVVp6b1FHSVIzZjhPLTF4cjZGMVBKM2xMVXNIU1NNaWlwTGZNQQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "7442509f6728b0ac",
+   "company": "Eli Lilly",
+   "title": "FDA Approves Inluriyo Plus Verzenio for Certain Advanced Breast Cancers - Cure Today",
+   "summary": "FDA Approves Inluriyo Plus Verzenio for Certain Advanced Breast Cancers Cure Today",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVy1wQUZNVDJWR3dWdU5uMkZZTEJfNDh6cGt4MHF1Q1NKQU1CWHdvU3Q1NDNDV0N2ZEJ4MS1tdVpORk8yYnpSeHlIMTJpZ3hXMkZ0RXVrZmc0ZXFMeC1hZ29EOWQ2WUZQdDdLX3lUcnBFMVZlaUktZDN4R1d3cnBSb1FzY3JUNHhnazdLWk05UlR3bzdxMzd6ZFZrMnZ5eGtlM0R0Rg?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Cure Today",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "88274e2856b8896a",
+   "company": "Eli Lilly",
+   "title": "FDA Expands Approval for Imlunestrant To Treat ER+, HER2-, ESR1-mutated Advanced Breast Cancer That Resists Standard Therapy - Memorial Sloan Kettering Cancer Center",
+   "summary": "FDA Expands Approval for Imlunestrant To Treat ER+, HER2-, ESR1-mutated Advanced Breast Cancer That Resists Standard Therapy Memorial Sloan Kettering Cancer Center",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblVlOUlrcHpldE5hdmpsbnpPUGNXN2hhTndEMmJneU9lOWNRTzhsbGhTNHd6RS1LOGI0ZmxSWnpLQnpLTmFhNE8tbHhhR3Y2WVpISVN5TElvbllqSmh3ZUN6VWtOX1RRRU5XelVZVlhHbF8xSFJfdjVxMVlQNFFjQXFwclRZUW40bWZ5Zk1fOU1FeElUUXFaYVUxZVFpWnFqREJna2ZPenBfRjdGeV9IR2F2SzI5RzQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Memorial Sloan Kettering Cancer Center",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "16c58cb3659b6cf4",
+   "company": "Eli Lilly",
+   "title": "US FDA approves Lilly's breast cancer drug combo - Reuters",
+   "summary": "US FDA approves Lilly's breast cancer drug combo Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXlJZ0pUc3JoMHBCd2tEY2N5NWxsbHRXTFZFQ0RVaXRzV0UxZEM2TFNMcjVWUldkaUFaandZbHIxVmRqaUV3b2tPUzRKV3BPZ281TlRMblRGeTlZdjBrb1o3M0xnaHpEV1NyaExrdkFSSkFZcUJndVBQS2FGMHJwSXdJajlmZDV3amYzN2xRYVZZTWxlX1dscllPSjJDYWRxekE?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "00223cb4353f28e0",
+   "company": "Eli Lilly",
+   "title": "FDA Approves Lilly’s Inluriyo-Verzenio Combo With Guardant360 CDx for ESR1-Mutant Breast Cancer - GenomeWeb",
+   "summary": "FDA Approves Lilly’s Inluriyo-Verzenio Combo With Guardant360 CDx for ESR1-Mutant Breast Cancer GenomeWeb",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3o0WE9jSHBQb1drVGVJMkhnUFpodTMxb1gwNWxTbkotTldwOWFYRmFYSFdweVFoQlBNZE1BQTJjS01SVjVwQTZMZWtwNFVvUDBSazg4QW1HRmtTcVZrdzFWQWFYV0dKZXdxSEhPMmZoWnpaWHF4eFlMVEgzR2NraVdvMi1CY0pwcFdsR19mQ3pzeFpmcmd1ejZnN0k2Yzl3NUVFUXJQd0pBVU5aUmc?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "GenomeWeb",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "4417d002f020f97f",
+   "company": "Eli Lilly",
+   "title": "U.S. FDA approves Inluriyo (imlunestrant) in combination with Verzenio (abemaciclib) for adults with ER+, HER2-, ESR1-mutated advanced or metastatic breast cancer - PR Newswire",
+   "summary": "U.S. FDA approves Inluriyo (imlunestrant) in combination with Verzenio (abemaciclib) for adults with ER+, HER2-, ESR1-mutated advanced or metastatic breast cancer PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPeXBxak1NTVZpUVpkWm9XR21IRFlUcXVZd18wN1BmVEstSEYwVUotMjQwaFE4VFdVT2NHOWFIaHBuVTJ4N2NERFJVdk9PMkc4d2NIQ1h3X0tYNjFUckhYRXdUeVZnS1NnV0x4M3BubWpKZE4yOExTdTJYcjFBRXhpeXkyRUdUcUZKNy12MlJmWmQ5Vk9mMy1jcUlpZXZWX3dmWjJPaXZLZ0lxYnZ5ZnNXVDUzTmFtVFBxNkRxN0ZKVFZ0SHdBbndhUU1RZXNveWpsc2RHTHVXXzBDVWRVWkJ3YXZVUm9QQktHeFdTWk94TWt3c25CTmdGT25QYUJwMXI3b0dMUnhmZ1hyZEh3cnlfSVhIbXRKVDBFNVNNQ0p2NzY4TU9CcEI4VThZSm8xMTBmN1E?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "PR Newswire",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "ab2b431b5f24d34b",
+   "company": "Eli Lilly",
+   "title": "FDA approves Lilly’s Inluriyo-Verzenio combo for breast cancer - Investing.com",
+   "summary": "FDA approves Lilly’s Inluriyo-Verzenio combo for breast cancer Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmtiTTNQZEdvbXhZbXl1bkxlX2F5cW1rM0duU3pvZ2ZkYXEzei1RX0VrUC1seW5nOGt0SFd5SkpwQ0h5WUJoUXFrZGdlME1sSDlVMHk2d2Z1M005VnpDLTJGX1IxZXFnd2RYMlV6eDBDWUFKUVRadjNTX193WFlObE5kdU9WSWZzRVUtT2FUeGFKXzFOc1lLNy1nVVFLNm01ODJaZ1hSNV8zaHFZNVFLTmpSOWEyVnNK?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "3e26b58cde6b1096",
@@ -5482,6 +5746,17 @@
    "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-07T08:01:48Z"
+  },
+  {
+   "id": "351d7a2fe91a6e09",
+   "company": "Eli Lilly",
+   "title": "Can Eli Lilly's Oncology Portfolio Drive Growth Beyond GLP-1 Drugs? - qz.com",
+   "summary": "Can Eli Lilly's Oncology Portfolio Drive Growth Beyond GLP-1 Drugs? qz.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWXVmcWJ3alQ2WWhFbU04NmpNZmZrS1RDQXNlLVVIbENQaDRNNEZqNk9pS2lNWjJuZkxrenhxMjRrUUZPcXFXNl8xblF4bHFrWFhuX0F5NzM5RFFkY1pRTzN0bXZSU0JOVUtMc2txRlVOTUtzOWhubkt6TkQwWGVUSEZvYkNHdkV3?oc=5",
+   "published": "2026-08-27T16:38:05Z",
+   "outlet": "qz.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "3fca05adbdfebdb4",
@@ -6529,6 +6804,17 @@
    "first_seen": "2026-12-03T19:30:55Z"
   },
   {
+   "id": "a9ed0abe8c1ae4a5",
+   "company": "Eli Lilly",
+   "title": "Scorpion Therapeutics: The Boston Biotech That Stung Cancer - and Sold to Lilly for $2.5B - yespress.io",
+   "summary": "Scorpion Therapeutics: The Boston Biotech That Stung Cancer - and Sold to Lilly for $2.5B yespress.io",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MMDVxcFNKcG9RX2ZjdWxDeE43MkIxVUhOdDNkUFRfRFdnX0oxU1h5MEpKX2o4LWNMMDYzdXRrajg5ekRGa05IVmFjZ0lyaFhhVmJR?oc=5",
+   "published": "2026-07-18T06:27:18Z",
+   "outlet": "yespress.io",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "b9ff6064a7e430f0",
    "company": "Celcuity",
    "title": "Celcuity's REVTORPYK Approval: A Multi-Billion Dollar Breakthrough Despite High Expectations - Kavout",
@@ -6958,6 +7244,17 @@
    "first_seen": "2026-12-10T05:15:18Z"
   },
   {
+   "id": "f82e468d95abcbdb",
+   "company": "Eli Lilly",
+   "title": "Novartis pays Antares $105M to illuminate undruggable cancer targets - Fierce Biotech",
+   "summary": "Novartis pays Antares $105M to illuminate undruggable cancer targets Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRC13RW1mWUpiLTZNdl9zMDNvcmRYZ0lzcDJuSGtUdUQ3aUZlR3lJVzRRai1VdEcxTjZfQzI4aFNHMkxZWnp1WWRMSHA5SzF1WURIUDl6RTJpcGgtd3lQSlpPbFc0bVJOVHBTRVRTLWF0RmE4b09VcnBIa2FMLVg0Ty1XSWRYX0M1YkhaTmJjc1dGSUdJczZ5dEliUGtUTWMzMUxqRQ?oc=5",
+   "published": "2026-06-24T07:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "713212870a4de1c9",
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "Here is Why BeOne (ONC) One of the Most Promising Long-Term Stocks to Buy According to Analysts - Yahoo Finance",
@@ -7055,6 +7352,17 @@
    "outlet": "BeOne Medicines",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-11T14:30:28Z"
+  },
+  {
+   "id": "c4488b2f275ef10e",
+   "company": "Eli Lilly",
+   "title": "Drug pricing policy in Japan, U.S. delays sales of new drugs - 朝日新聞",
+   "summary": "Drug pricing policy in Japan, U.S. delays sales of new drugs 朝日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83aTVmaDE1MGhSc3RJYXhNVDBHSFRfN0R2eUNXbXBkX2V0SC1VNF9vWVpjZUN2QjFZSU5manQzNjNmY3h0ZXZ4QmtvR3p5VkhPZmNMNzRR?oc=5",
+   "published": "2026-06-10T07:00:00Z",
+   "outlet": "朝日新聞",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "86bf5a77198ffb39",
@@ -7651,6 +7959,17 @@
    "first_seen": "2026-11-22T09:40:28Z"
   },
   {
+   "id": "94812965ce432f2e",
+   "company": "Eli Lilly",
+   "title": "Oral Wegovy backed by CHMP at May meeting - pharmaphorum",
+   "summary": "Oral Wegovy backed by CHMP at May meeting pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vTUlZSEkzcHB3bWhLTC13b0N2b0pPNkl5M2ctTjdYemF2LVhUNFVNSWtmem5PdVhNMDhZOV9MNGFFa29CTkpNdnU5LTBGeWllbmFTLVdqXzRNaC0tYkRUeHNKVkE3dkREckhoSTZJTzg2Mk0?oc=5",
+   "published": "2026-05-25T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "ab14ac55ae53f03c",
    "company": "Arvinas",
    "title": "Absorption, Metabolism, Excretion, and Pharmacokinetics of [14C] Vepdegestrant in Healthy Adult Participants - Arvinas",
@@ -7990,6 +8309,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "8bcf763a0e5e1ea6",
+   "company": "Eli Lilly",
+   "title": "Relay ‘full steam ahead’ on PI3K inhibitor fueled by first phase 2 data in blood vessel disorder - Fierce Biotech",
+   "summary": "Relay ‘full steam ahead’ on PI3K inhibitor fueled by first phase 2 data in blood vessel disorder Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXB2bnlKcWtFZ0NMR01HUGVncVRNRWxieXVfRjAzNG4zQWdmaUFoeG8wYmVoT3Nva0VLQnlDWTVqdXRsa1hON09OVlU5dmhNdjgwSFNfTHZ6aXpoU2hJdVB4MTkyWU1oRHlTVWtuVjFfQjRjSWZDWU1kTS1SV0FnTnBQY0lwZzZ5LXNHWlBERmJsYnNOM2ZlSlBMd1R0aG8tdDdpMWJJaEQtcDNYUFhoMEQ0Y3Y1eUU?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "51ba8d6c32488e75",
@@ -8509,6 +8839,17 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "3f37f306c95566d5",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly: No Big Gap To Competition (NYSE:LLY) - Seeking Alpha",
+   "summary": "Eli Lilly: No Big Gap To Competition (NYSE:LLY) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQnJXM01YWjMzb1FCOG1iRHAyMHd3V1gtYnRHZHBCMEY0WFdneG81Z2htQ1FFZldlU0hENndmSlAzMGszaWtrR0VseEQyNlUzRmMxeWJoV00xM0NnZVEySkM4WVlFS3RObWtqSVgybWNEYlc2Q3VYeXBXUUNoTE5ZOXVB?oc=5",
+   "published": "2026-05-05T07:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "96b42729f96a994f",
    "company": "Celcuity",
    "title": "Celcuity’s gedatolisib beats Novartis’ Piqray in phase 3 breast cancer study - Fierce Biotech",
@@ -8971,6 +9312,17 @@
    "first_seen": "2026-12-11T21:45:17Z"
   },
   {
+   "id": "d8f89fb0ec84035c",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly Posts Strong Kisunla Growth at $124M in Q1 - GenomeWeb",
+   "summary": "Eli Lilly Posts Strong Kisunla Growth at $124M in Q1 GenomeWeb",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnEzZXpUMGx6V0laci0zUGlzVHhDa2RiZm1najJoZld4emlsaHdJY0R2TDBXU3Z3bnQzbEFpTHByeDVDQ0lUNVU2OUN5UjdRSEt2MlQ1aWotVGRFYThkQmlGNHJNLTRxcU4tQUJ5YVd3OXVQZEQxcDVWanZPTkoyZV93V01iemZCNF9Wa3BoZw?oc=5",
+   "published": "2026-04-30T07:00:00Z",
+   "outlet": "GenomeWeb",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "0908728f4171096f",
    "company": "Olema Oncology",
    "title": "Olema Oncology Appoints Prakash Raman, Ph.D., to Board of Directors - Olema Oncology",
@@ -9158,6 +9510,17 @@
    "first_seen": "2026-12-10T03:15:26Z"
   },
   {
+   "id": "4fad4d5ce81e979f",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly to buy Ajax Therapeutics for up to $2.3 billion in blood cancer bet - CNBC",
+   "summary": "Eli Lilly to buy Ajax Therapeutics for up to $2.3 billion in blood cancer bet CNBC",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uTktCYUo2NmxQWFlwUmtZSHFWT1NzSnRJNjJFdkhTVkxlZHloNlhNT3d0MkhyRU5oS0dCamtZcHpMYnVwOHU0ODFVNTRQQWJmQWQ0WHM4VlNMYU9OX2t2SUp5QjE4cGctSlZ2NXZLalpQVElzbWtPWTlMY9IBgAFBVV95cUxPUm1QUlBUU2tYUHpUMVA0blBmQWl2NDRRYXN0U3VZb2IxdDE5NVVzR0xaNjN1SEZjY3k4RjlaZlI4TzdoUEdKNFVleGRWLVdaZDRzSXdvYUl1NENhbjdyVEo2NE1qbzhPeElKd2U3LUttRkJheVpVMlZDcGh0RVkwXw?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "outlet": "CNBC",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "b95bd0b92fdafc8b",
    "company": "Roche",
    "title": "Roche Earnings: Raising Our Valuations as Broad Giredestrant Launch in 2027 Comes Into Focus - Morningstar",
@@ -9189,6 +9552,17 @@
    "outlet": "Fierce Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "1c0ef6fedd079f7f",
+   "company": "Eli Lilly",
+   "title": "Despite data concerns, Roche’s oral SERD can still be largest product in company history: exec - Fierce Pharma",
+   "summary": "Despite data concerns, Roche’s oral SERD can still be largest product in company history: exec Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOHlWbWpJbXByb1ZrazVvNkJrUzRIdUhHNGdHZWlFT2RSMXByT1hDM1A5S2U2TXlTLWFXTjVTUzJsb1MtcndjYkdiMmtfS0pzNk9QUklvYWR4RHdqUGI5ZEZuUllTSlctVkZmQlpKWjZsazRxZE5Lc1FqME5PdDlSR1NwRjlteWdpLURpeHg1bXlBU0kxN3JsNVdqVGppcjhkUFlmWEpVTW5VWGp4NjkySGtncllVRm1mSk1EYkY1dHFpZkZz?oc=5",
+   "published": "2026-04-23T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "cfff5001d0059444",
@@ -9444,6 +9818,17 @@
    "first_seen": "2026-12-08T18:30:23Z"
   },
   {
+   "id": "401f83289593623d",
+   "company": "Eli Lilly",
+   "title": "Navigating Post-Progression Therapy in HR-Positive Metastatic Breast Cancer: What Pharmacists Need to Know Now - Pharmacy Times",
+   "summary": "Navigating Post-Progression Therapy in HR-Positive Metastatic Breast Cancer: What Pharmacists Need to Know Now Pharmacy Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMS0wNFpvYmp6NjYwOVVVNGFwMDZfUUV3Rk5uZTVuN29MVmtYd0lJZloxMlR4TXZoYUgtTFdKVTNGUDVReUg5S1FRaXpuVmowbXRYRk9YOTg3YjRER01jNnJtMjVKMFZiQmJRd25Vd2UwdkM0ME80eENYcnNpWFdTRlZKR2VsMjJaclVoczNhVkpvczdXZ0p4eklqa2lJLU1GOWx2TzRBUzRmYXVXbjlTa0pUZUQ0akN1WVNLSXhHUjRsM3lpek5vd2xSYTBQU1A3eFhDOW1ic05rZkJn?oc=5",
+   "published": "2026-03-26T07:00:00Z",
+   "outlet": "Pharmacy Times",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
    "id": "3f490776ee26e71b",
    "company": "Celcuity",
    "title": "Celcuity Inc. Reports Release of Fourth Quarter and Full Year 2025 Financial Results and Provides Corporate Update - Celcuity",
@@ -9464,6 +9849,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T15:08:30Z"
+  },
+  {
+   "id": "6beaf3a6626d3def",
+   "company": "Eli Lilly",
+   "title": "Novartis snaps up PI3Kα breast cancer drug in $3bn deal - pharmaphorum",
+   "summary": "Novartis snaps up PI3Kα breast cancer drug in $3bn deal pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGt3elZYT09SdDdmTW13b1FtOUpxbEdUT2NCWktJakpDWlpPejJsak93Ti1GYXN3WXpxM2JudzJMUFNpZVhTcENRNy14UWhGRUplUFhGeW9XMTlSeUNqbjNlUHozX2g1N1lsaVJIZ25LWVNSN0dpWTZ1SEVVRld4ZENuNGI?oc=5",
+   "published": "2026-03-20T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "c6b77400c0295169",
@@ -10465,6 +10861,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "a4095cd9917ddfba",
+   "company": "Eli Lilly",
+   "title": "Imlunestrant Combo Will Not Be Pursued for FDA Approval in Breast Cancer - CancerNetwork",
+   "summary": "Imlunestrant Combo Will Not Be Pursued for FDA Approval in Breast Cancer CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ3hpQ2FjTFRSclI2S3ZJZUpLdXJhZkhlaWtCdy1rd3RTLWdDM0xzLUYxc19nQzdqdVY4VXg4OVJtSnNuYTJhVlV5dXNnVlZJcTY1SHdBZVJYcmYtUExwRkNPcnU4YW85M0dvOHg5aVA5RlVEbTFvbUNpaWtHTElZZkF1UlpFRUVtR1JmbHMzVWJBSzVrMXc4Z0cydzBWTi1RLXl4amN6cXVXbk0?oc=5",
+   "published": "2025-12-17T08:00:00Z",
+   "outlet": "CancerNetwork",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-12T18:15:28Z"
   },
   {
    "id": "a7135dfff2dc845f",
