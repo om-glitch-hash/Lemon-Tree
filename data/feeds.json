@@ -39,7 +39,7 @@
   "method": "newsroom via Google News (site:) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.olema.com/\", \"https://ir.olema.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-12-13T11:00:31Z"
+  "checked": "2026-12-13T14:45:23Z"
  },
  "Relay Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Arelaytx.com&hl=en-US&gl=US&ceid=US:en",
@@ -91,7 +91,7 @@
   "method": "news search (no newsroom found)",
   "filter": false,
   "sig": "[null, null, null, \"\\\"GenSci145\\\" OR (\\\"GeneScience\\\" \\\"PI3K\\\") OR (\\\"GenSci\\\" \\\"PI3K\\\")\", null]",
-  "checked": "2026-12-13T10:45:28Z"
+  "checked": "2026-12-13T14:45:23Z"
  },
  "AstraZeneca": {
   "feed": "https://news.google.com/rss/search?q=site%3Aastrazeneca.com+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -137,15 +137,11 @@
   "checked": "2026-12-10T19:45:25Z"
  },
  "Totus Medicines": {
-  "feed": "https://www.totusmedicines.com/news",
-  "scrape": {
-   "url": "https://www.totusmedicines.com/news",
-   "pattern": "article\\?url="
-  },
-  "method": "newsroom page (scraped)",
-  "filter": true,
+  "feed": "https://news.google.com/rss/search?q=site%3Atotusmedicines.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
+  "filter": false,
   "sig": "[\"https://www.totusmedicines.com/news\", null, {\"url\": \"https://www.totusmedicines.com/news\", \"pattern\": \"article\\\\?url=\"}, null, null]",
-  "checked": "2026-12-13T10:45:28Z"
+  "checked": "2026-12-13T14:45:23Z"
  },
  "Roche": {
   "feed": "https://news.google.com/rss/search?q=%22Roche%22+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
