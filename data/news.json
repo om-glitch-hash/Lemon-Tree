@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:00:28Z",
+ "updated": "2026-12-13T02:15:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1615,7 +1615,7 @@
    "id": "280ec438b6f2b09a",
    "company": "Roche",
    "title": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of market - FirstWord Pharma",
-   "summary": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of market FirstWord PHARMA",
+   "summary": "Spotlight On: Roche's high hopes for Wilserdly undiminished despite question marks over size of market FirstWord Pharma",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YRmJhSWtxd244Mk1NWVhXNWRuY0ZlOVkxOFlLV19vVXRMRFh4SmdvcmdfYTAzd0JEWDNuc2wtNWxBRmJyTUFVM3NyeTZZaHBmaFNZ?oc=5",
    "published": "2026-11-24T08:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -5280,7 +5280,7 @@
    "title": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial - Yahoo Finance UK",
    "summary": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXZuTlJUUFdrR240ckk5RmxjbmR3WHlIb0gyNUlZVFJ5NzAxX1N6TnVPLWI3dWNhMF9rUWxsOTFxNXBJY25XZDJMUklWc1dmNnNpUnFtZWNib255RFFKbVlJQUpmZWNkWVZPSkI0aHpzWEFWMUxFRFYwU291UE1mYXNZYWlmNDNRa1R5QWVuTDFyMGROWTRN?oc=5",
-   "published": "2026-09-13T07:00:00Z",
+   "published": "2026-09-14T07:00:00Z",
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T09:40:28Z"
@@ -10443,6 +10443,17 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:25:38Z"
+  },
+  {
+   "id": "ad7b1b37fda85571",
+   "company": "Celcuity",
+   "title": "Form 8-K for Celcuity INC filed 08/24/2023 - Celcuity",
+   "summary": "Form 8-K for Celcuity INC filed 08/24/2023 Celcuity",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05NWhZb1Rzd3pFZ1V4RjVDUlBwT2RkNVpPR1FBZDhFRnpKV05yc0Z2QkU5Tlc4WjRaa21VZ1FYSG56TklkTkpRVElxN1FxLWhVaVFobjV4MDBScTI1U05hRGpwYTFHUVBDUV96a1hfMzFtZklRVmk5amhVdkwxZw?oc=5",
+   "published": "2026-02-13T07:16:47Z",
+   "outlet": "Celcuity",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-13T02:15:18Z"
   },
   {
    "id": "1e9340d0910d3c52",
