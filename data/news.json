@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:00:26Z",
+ "updated": "2026-12-13T00:03:00Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5405,6 +5405,17 @@
    "outlet": "GenomeWeb",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T10:12:57Z"
+  },
+  {
+   "id": "49cb26a067fdc67a",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca : Update on SERENA-4 Phase III trial of Etcamah in combination with palbociclib in upfront 1st-line advanced ER-positive breast cancer - marketscreener.com",
+   "summary": "AstraZeneca : Update on SERENA-4 Phase III trial of Etcamah in combination with palbociclib in upfront 1st-line advanced ER-positive breast cancer marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWNkTTBDdHpHbnk1YU5ObmFId0pUa0xxMkQ0QXNQcTBDNi15TVVGallQQUtMY1NsdGFSOXF4eWhkQlVCaHBzUk9lUzVnZ2ROOElBalFEVEVSdExjLU5zbTBDWlhkckZ6dno0RDlVbWR5aWRsRXNTRkdPSWNmUVNPN003NkdjTWNGSzVkY1cwV2ZjSW5KcUItcDJFeHRnVkp5VDY0ekR6cWl4U0FvcGRiMDZMdkctMEkwVVgxNUZQM3BhMHJ3Q0JHdGdoUmhKVDduTnNXVWNqVzBBUER0bHdvSWtIT3BTUQ?oc=5",
+   "published": "2026-09-11T07:00:00Z",
+   "outlet": "marketscreener.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:03:00Z"
   },
   {
    "id": "bda41c139636a469",
