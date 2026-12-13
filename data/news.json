@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:15:20Z",
+ "updated": "2026-12-13T15:30:25Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3810,6 +3810,17 @@
    "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-03T19:30:55Z"
+  },
+  {
+   "id": "92dbf27f95ec63fd",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics to Present Preliminary Phase 1 Results from ORION-1 Study of AVZO-023, a Selective CDK4 Inhibitor, at the 2026 San Antonio Breast Cancer Symposium - Avenzo Therapeutics",
+   "summary": "Avenzo Therapeutics to Present Preliminary Phase 1 Results from ORION-1 Study of AVZO-023, a Selective CDK4 Inhibitor, at the 2026 San Antonio Breast Cancer Symposium Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNY3p5Njc2R0N0b3B5MjJFamZmSVV0MmlDRGtURTk1ZU1fdjUwTkJhYjRPdGllYk5jRkdaZl96WWRuWjR0QnNVZElqb2NSZC16MFN1Z1JiYmh1dFVPX1JTdnFSalBtRHVZTmxTRU90UDlmZWFjY1o5anVOVGZ4UTNoZjVCWnlPWUlpbTQ3d2I1YUhKYlNFZDVZNWhGX0piZUdoOWVfQ2RpeVAyM2RwbFpVMUxkM3hDbG9aT0FNWEhCSmRRU0hWcm9LdGQ5N1ZWTFpqMWRrVjUxRnNEQ1dJMmYwak04Y19HTGthcHAxVWZmSlNKNEpxTWVqdXVYazZ3S3VidEJaVGhZeVNxc3NNcXlLcW1kWkx4QTNRTmRPUEJ4S21jczZobEdJVnN3Yy00SlM2RG93a243VjA4elJoTlVwWWh2ZnNCVXZEMUR0OEEyMWJqZGdOM3UxX0xrc3JTZw?oc=5",
+   "published": "2026-10-30T07:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-13T15:30:25Z"
   },
   {
    "id": "67182e96460fa079",
