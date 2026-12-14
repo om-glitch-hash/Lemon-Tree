@@ -94,11 +94,11 @@
   "checked": "2026-12-14T03:45:19Z"
  },
  "AstraZeneca": {
-  "feed": "https://news.google.com/rss/search?q=%22AstraZeneca%22+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aastrazeneca.com+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "filter": false,
   "sig": "[\"https://www.astrazeneca.com/media-centre/press-releases.html\", null, null, null, [\"camizestrant\", \"Etcamah\", \"SERENA\", \"HR-positive\", \"ER-positive\", \"ESR1\"]]",
-  "checked": "2026-12-14T03:45:19Z"
+  "checked": "2026-12-14T12:00:26Z"
  },
  "Sermonix Pharmaceuticals": {
   "feed": "https://sermonixpharma.com/feed/",
@@ -148,6 +148,6 @@
   "method": "newsroom via Google News (site:)",
   "filter": false,
   "sig": "[\"https://www.roche.com/media/releases\", null, null, null, [\"giredestrant\", \"Wilserdly\", \"inavolisib\", \"Itovebi\", \"GDC-4198\", \"RGT-419B\", \"evERA\", \"lidERA\", \"persevERA\", \"INAVO\", \"HR-positive\", \"ESR1\", \"PIK3CA\"]]",
-  "checked": "2026-12-14T09:45:18Z"
+  "checked": "2026-12-14T12:00:26Z"
  }
 }
