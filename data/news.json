@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:45:19Z",
+ "updated": "2026-12-14T07:00:30Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -655,17 +655,6 @@
    "first_seen": "2026-12-14T03:36:22Z"
   },
   {
-   "id": "4abac55d455c4aa8",
-   "company": "Roche",
-   "title": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer - Indian Pharma Post",
-   "summary": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer Indian Pharma Post",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdXo2RmdfZXUzbUEzQlp0a01PcDlrNzFZdDZXX0RkaGxhVkJXRXhRM1NDVWRYY3FIdEJaYzZSNU5FcEd6UVlxRFhrX29zbDdGM2JpeUxzUUdRbDF0YmJxcGJXN3BxZUc0WHRqUE5ZX0lOakh0RXVjRkRKRXJFdlh5cWdhNmVkM1lNRXN2bEdQRmZLRm1UbmFPVjhheTRWSDB2aEVreS1qQ1V2bjBVZ25DV1Q0S1o4UzRIV01OSlkyc2hUelhUYjFyNzFiRG1KQnZMQkNpM2t1RGlJeXFlenZTcnc2QljSAesBQVVfeXFMTmhhWVBnTkxxS2ZkV25TdzVjeThlZWhhbm9Sd0JUYmhKV3o4MDBLV1NzQVpVVXJRMzRJR1lmelhVWnFzN1RaWTdUdVRNYzhubDFRZ3pXUkNPUXFfTlFVZGNCVTJNUTRPQ0dNTkNudXBWNWRlUDk3SHoxNG9GWmRBZXk3eEVla1YwcTlBMG1EWmw3TjFyRTBaWk5xYXBtd2lWTDNBeXdEZ3l3RUtDMlczYWxPc1JsV1FEYmx3MXg0czg4aUZlYWNfQnhOWDFjNGNjQjNOUGZ3Wl9Dd2FsNEpJUWZLZVNVRkNKNFZiZw?oc=5",
-   "published": "2026-12-11T19:34:43Z",
-   "outlet": "Indian Pharma Post",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T23:00:30Z"
-  },
-  {
    "id": "bd416c90246a3016",
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "Five Key Takeaways from BeOne Medicines Third Quarter 2026 Results - BeOne Medicines",
@@ -752,6 +741,17 @@
    "outlet": "Voice of Healthcare",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T19:15:24Z"
+  },
+  {
+   "id": "4abac55d455c4aa8",
+   "company": "Roche",
+   "title": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer - Indian Pharma Post",
+   "summary": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGFZUGdOTHFLZmRXblN3NWN5OGVlaGFub1J3QlRiaEpXejgwMEtXU3NBWlVVclEzNElHWWZ6WFVacXM3VFpZN1R1VE1jOG5sMVFneldSQ09RcV9OUVVkY0JVMk1RNE9DR01OQ251cFY1ZGVQOTdIejE0b0ZaZEFleTd4RWVrVjBxOUEwbURabDdOMXJFMFpaTnFhcG13aVZMM0F5d0RneXdFS0MyVzNhbE9zUmxXUURibHcxeDRzODhpRmVhY19CeE5YMWM0Y2NCM05QZndaX0N3YWw0SklRZktlU1VGQ0o0VmJn0gHrAUFVX3lxTE5oYVlQZ05McUtmZFduU3c1Y3k4ZWVoYW5vUndCVGJoSld6ODAwS1dTc0FaVVVyUTM0SUdZZnpYVVpxczdUWlk3VHVUTWM4bmwxUWd6V1JDT1FxX05RVWRjQlUyTVE0T0NHTU5DbnVwVjVkZVA5N0h6MTRvRlpkQWV5N3hFZWtWMHE5QTBtRFpsN04xckUwWlpOcWFwbXdpVkwzQXl3RGd5d0VLQzJXM2FsT3NSbFdRRGJsdzF4NHM4OGlGZWFjX0J4TlgxYzRjY0IzTlBmd1pfQ3dhbDRKSVFmS2VTVUZDSjRWYmc?oc=5",
+   "published": "2026-12-10T13:00:00Z",
+   "outlet": "Indian Pharma Post",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T23:00:30Z"
   },
   {
    "id": "827d931f879c0df6",
