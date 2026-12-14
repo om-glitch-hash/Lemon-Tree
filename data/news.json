@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:00:29Z",
+ "updated": "2026-12-14T10:15:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10707,6 +10707,17 @@
    "outlet": "Pharmaceutical Technology",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "efa42068378b3187",
+   "company": "Olema Oncology",
+   "title": "Olema Oncology to Participate in Upcoming Investor Conferences - Olema Oncology",
+   "summary": "Olema Oncology to Participate in Upcoming Investor Conferences Olema Oncology",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wSnZvcWJteGZoN1NIbGdvVWVUejB0eGktWE9na2IzZmRxbXExLUtZVTMyLTY2UG41dGRUTXhuVGxBM1dFMDFzb0tTaw?oc=5",
+   "published": "2026-02-04T08:00:00Z",
+   "outlet": "Olema Oncology",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-14T10:15:19Z"
   },
   {
    "id": "9e6a46bfdd93aeb4",
