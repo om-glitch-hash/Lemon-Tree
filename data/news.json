@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:15:21Z",
+ "updated": "2026-12-14T09:30:38Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -655,17 +655,6 @@
    "first_seen": "2026-12-14T03:36:22Z"
   },
   {
-   "id": "4abac55d455c4aa8",
-   "company": "Roche",
-   "title": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer - Indian Pharma Post",
-   "summary": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer Indian Pharma Post",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdXo2RmdfZXUzbUEzQlp0a01PcDlrNzFZdDZXX0RkaGxhVkJXRXhRM1NDVWRYY3FIdEJaYzZSNU5FcEd6UVlxRFhrX29zbDdGM2JpeUxzUUdRbDF0YmJxcGJXN3BxZUc0WHRqUE5ZX0lOakh0RXVjRkRKRXJFdlh5cWdhNmVkM1lNRXN2bEdQRmZLRm1UbmFPVjhheTRWSDB2aEVreS1qQ1V2bjBVZ25DV1Q0S1o4UzRIV01OSlkyc2hUelhUYjFyNzFiRG1KQnZMQkNpM2t1RGlJeXFlenZTcnc2QljSAesBQVVfeXFMTmhhWVBnTkxxS2ZkV25TdzVjeThlZWhhbm9Sd0JUYmhKV3o4MDBLV1NzQVpVVXJRMzRJR1lmelhVWnFzN1RaWTdUdVRNYzhubDFRZ3pXUkNPUXFfTlFVZGNCVTJNUTRPQ0dNTkNudXBWNWRlUDk3SHoxNG9GWmRBZXk3eEVla1YwcTlBMG1EWmw3TjFyRTBaWk5xYXBtd2lWTDNBeXdEZ3l3RUtDMlczYWxPc1JsV1FEYmx3MXg0czg4aUZlYWNfQnhOWDFjNGNjQjNOUGZ3Wl9Dd2FsNEpJUWZLZVNVRkNKNFZiZw?oc=5",
-   "published": "2026-12-11T19:34:43Z",
-   "outlet": "Indian Pharma Post",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T23:00:30Z"
-  },
-  {
    "id": "bd416c90246a3016",
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "Five Key Takeaways from BeOne Medicines Third Quarter 2026 Results - BeOne Medicines",
@@ -752,6 +741,17 @@
    "outlet": "Voice of Healthcare",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T19:15:24Z"
+  },
+  {
+   "id": "4abac55d455c4aa8",
+   "company": "Roche",
+   "title": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer - Indian Pharma Post",
+   "summary": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGFZUGdOTHFLZmRXblN3NWN5OGVlaGFub1J3QlRiaEpXejgwMEtXU3NBWlVVclEzNElHWWZ6WFVacXM3VFpZN1R1VE1jOG5sMVFneldSQ09RcV9OUVVkY0JVMk1RNE9DR01OQ251cFY1ZGVQOTdIejE0b0ZaZEFleTd4RWVrVjBxOUEwbURabDdOMXJFMFpaTnFhcG13aVZMM0F5d0RneXdFS0MyVzNhbE9zUmxXUURibHcxeDRzODhpRmVhY19CeE5YMWM0Y2NCM05QZndaX0N3YWw0SklRZktlU1VGQ0o0VmJn0gHrAUFVX3lxTE5oYVlQZ05McUtmZFduU3c1Y3k4ZWVoYW5vUndCVGJoSld6ODAwS1dTc0FaVVVyUTM0SUdZZnpYVVpxczdUWlk3VHVUTWM4bmwxUWd6V1JDT1FxX05RVWRjQlUyTVE0T0NHTU5DbnVwVjVkZVA5N0h6MTRvRlpkQWV5N3hFZWtWMHE5QTBtRFpsN04xckUwWlpOcWFwbXdpVkwzQXl3RGd5d0VLQzJXM2FsT3NSbFdRRGJsdzF4NHM4OGlGZWFjX0J4TlgxYzRjY0IzTlBmd1pfQ3dhbDRKSVFmS2VTVUZDSjRWYmc?oc=5",
+   "published": "2026-12-10T13:00:00Z",
+   "outlet": "Indian Pharma Post",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T23:00:30Z"
   },
   {
    "id": "827d931f879c0df6",
@@ -1821,6 +1821,17 @@
    "first_seen": "2026-12-12T18:15:28Z"
   },
   {
+   "id": "f62342f28ef727f3",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics Announces Preliminary Phase 1 Results from the ORION-1 Study of AVZO-023, a Potentially Best-in-Class Selective CDK4 Inhibitor, to Be Presented at the 2026 San Antonio Breast Cancer Symposium - Avenzo Therapeutics",
+   "summary": "Avenzo Therapeutics Announces Preliminary Phase 1 Results from the ORION-1 Study of AVZO-023, a Potentially Best-in-Class Selective CDK4 Inhibitor, to Be Presented at the 2026 San Antonio Breast Cancer Symposium Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNMFBpRGRNdTREUEYwU1dnNFMyaWM0YmtINVluV2paalVmLWl0ajJfV0RyRG9fbVlGSUsySGJmNEcyaWdaUUZMMHc5eFhMOTc5bFRuaUpfbkQyRzM4dzNYR0ZBbFl2SlhJbFh5cVIwMm5GUG1QaDIteGdpSnZ5MEt5MHFJa3hIaVpRa21NbUZMSTltZWFUZEZoZW5IS2MyeEJ5MExRUnptRWgzeERvdGFjUGpzeXBfMGZWc3FNUC0weEI0QXNZRk9ZM29GSjIyLWpwTTNNSHo0X0tFcFBaTHFwZHEzcmlLc2x6NkxHQy1RaF9yRWdrWFVZRDZTMDlVT3B3QWREMVp1eW5kdENIUVh0T0RqdjlTSWxsYzlXSlVvN0hfVno0V3p1LUhoSEd4MlZLN2twVFl0bUJjUWdsUHFkZ1l6dzNHQ2NfX21id2daX215YzhYN05CdGlVR3lrbzB3dGZ1d0NLcjhTSGViTFk2akpBNEh4Y2pkdTBGY0Z3bE8wTUpNQ3RBOUJyeHBMYU5Rb1RMMmlPcUZZQQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-14T09:30:38Z"
+  },
+  {
    "id": "7c73cae6a6a87e6a",
    "company": "Roche",
    "title": "ESR1-Mutated Breast Cancer Therapeutics Market to Reach USD - openPR.com",
@@ -2673,7 +2684,7 @@
    "title": "Better medicines for breast cancer and beyond – Olema Oncology Presents Preclinical Data on Selective KAT6A Degraders in ER+/HER2- Breast Cancer Models at EORTC-NCI-AACR Symposium - Olema Oncology",
    "summary": "Better medicines for breast cancer and beyond – Olema Oncology Presents Preclinical Data on Selective KAT6A Degraders in ER+/HER2- Breast Cancer Models at EORTC-NCI-AACR Symposium Olema Oncology",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXFUMjdjZkFVeHM0MkR0U2dzYlhUQVB4RDRIVVByU19JdEVrVTdmSkpYdmk1T1FaUlc2SE15cGtoVzhfd3VZYjR6ZnJBcXV5YWtPbzF5dHVkd0lSZnZiSkE4emdMeXlwaV9PQmRLNkRPaGtZV0Yza0FiN2ZpQkI1aVFPMDBjV3RNNncwRi0xcFE5VWxlTjdfZWhaaHAtRS1HdlpqXzllb1pQYW56YWR3VUlCOA?oc=5",
-   "published": "2026-11-18T08:00:00Z",
+   "published": "2026-11-18T07:30:20Z",
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T10:35:10Z"
