@@ -7,11 +7,11 @@
   "checked": "2026-12-14T04:00:33Z"
  },
  "LeonaBio (ex-Athira; lasofoxifene licensee)": {
-  "feed": "https://news.google.com/rss/search?q=%22LeonaBio%22+%28%22lasofoxifene%22+OR+%22ELAINE%22+OR+%22breast%22+OR+%22Sermonix%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed) (own feed blocked)",
-  "filter": false,
+  "feed": "https://leonabio.gcs-web.com/rss/news-releases.xml",
+  "method": "newsroom rss (configured)",
+  "filter": true,
   "sig": "[\"https://leonabio.gcs-web.com/\", \"https://leonabio.gcs-web.com/rss/news-releases.xml\", null, null, [\"lasofoxifene\", \"ELAINE\", \"breast\", \"Sermonix\"]]",
-  "checked": "2026-12-14T04:00:33Z"
+  "checked": "2026-12-14T12:40:05Z"
  },
  "Celcuity": {
   "feed": "https://news.google.com/rss/search?q=site%3Acelcuity.com&hl=en-US&gl=US&ceid=US:en",
