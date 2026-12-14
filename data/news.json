@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:30:23Z",
+ "updated": "2026-12-14T11:45:29Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4417,17 +4417,6 @@
    "first_seen": "2026-12-12T18:15:28Z"
   },
   {
-   "id": "17a392cb1702f1cf",
-   "company": "Avenzo Therapeutics",
-   "title": "Avenzo Therapeutics Appoints Herb Cross as Incoming Chief Financial Officer - Avenzo Therapeutics",
-   "summary": "Avenzo Therapeutics Appoints Herb Cross as Incoming Chief Financial Officer Avenzo Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXRWVEdJaTFEd0xEbFZaeHNxV3VsYlpOSmJlM3BfQmxCS0lmM0NMNHRZaGYzWk5QanVUX0NKV1k3dG1kSVo1cDZiR3hNVnMzdmNQOHoxSFBUeThVMzJva2d3ZzgwTGQ5UXMtOTBYYjVxOXc0YTYwYUIyaXZWUlRqdXRmc3hqNll3bzhBSmx3RFp2Ui00WTdHSUMySGNfbGhEcHgxRkRINlZRcWxfbTlxdWp3?oc=5",
-   "published": "2026-10-07T17:57:17Z",
-   "outlet": "Avenzo Therapeutics",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-23T13:54:36Z"
-  },
-  {
    "id": "9b34e43e07fbdbaa",
    "company": "Pfizer",
    "title": "Pfizer’s TUKYSA Regimen Receives FDA Approval as Front-Line Maintenance Treatment for HER2+ Metastatic Breast Cancer",
@@ -4602,6 +4591,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
+  },
+  {
+   "id": "17a392cb1702f1cf",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics Appoints Herb Cross as Incoming Chief Financial Officer - Avenzo Therapeutics",
+   "summary": "AVENZO THERAPEUTICS APPOINTS HERB CROSS AS INCOMING CHIEF FINANCIAL OFFICER Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQak5HcXdiTXVCSzZ3aUF1RjBJNlozV3dCV3lCR1JFdzVzNlMwNjd5OWxQVDhDZXVJRGpjaGoxVlEyVjI4WFdGZENTQVE4dW40aUlSSzA4UFZyY0ZtYUpFZGpJMm5lVkhjZ3NBcWlVWGQ5NVc2Y1RNR002TkU5QlEwaXlPODhvQmg2UWstaHc2cUlBZi1RelFQSGp5NzFmSWdEMVJEY2RCOWIyaE8waWwwcmtseUZTaTFPNEl6UXFCaGV3a191RWxYM01WUnRWSWYtUGdDWWRtTWlIUHd3WEZNOTMxaGI5VWFvLUlnXzIxamNuMFFLNEE?oc=5",
+   "published": "2026-10-05T07:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-23T13:54:36Z"
   },
   {
    "id": "324c2f6eeda73b5e",
@@ -5379,7 +5379,7 @@
    "title": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial - Yahoo Finance UK",
    "summary": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXZuTlJUUFdrR240ckk5RmxjbmR3WHlIb0gyNUlZVFJ5NzAxX1N6TnVPLWI3dWNhMF9rUWxsOTFxNXBJY25XZDJMUklWc1dmNnNpUnFtZWNib255RFFKbVlJQUpmZWNkWVZPSkI0aHpzWEFWMUxFRFYwU291UE1mYXNZYWlmNDNRa1R5QWVuTDFyMGROWTRN?oc=5",
-   "published": "2026-09-13T07:00:00Z",
+   "published": "2026-09-14T07:00:00Z",
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T09:40:28Z"
