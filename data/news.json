@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:31:29Z",
+ "updated": "2026-12-15T01:45:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3711,6 +3711,17 @@
    "outlet": "Bloomberg",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T03:21:16Z"
+  },
+  {
+   "id": "de5c4cb96bdffb6b",
+   "company": "Olema Oncology",
+   "title": "Olema Oncology at Stifel 2026 Healthcare Conference 2026: key trial inflection - Investing.com Canada",
+   "summary": "Olema Oncology at Stifel 2026 Healthcare Conference 2026: key trial inflection Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcndDcUhLQkh6RFpCLUpmSHJPbU1udjF4azUyeF84MEpOb3drYlZLSEZSMEdqc01ENTVlVjlMZVNrZE5WcUR3YWozcW1tWU1Qbkx4MUtzdGFrY2dhM3B1N0NrdEtpR18teVdfZHR0TnRVN0VwNW1aZ2VFbV9KSkx2a1phdVAxVVg1SzBfVVFuc2NOcUp5QUk4Tlk1c1pWTTJ6RFJIc3VLWW9HUXVJQXMxLS1OaDcyTFFGWFdVVkZ6S3FES1g5OXVhcmVTMTRzZEpHVHppaw?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-15T01:45:19Z"
   },
   {
    "id": "2bf5b87fe6cbf70b",
