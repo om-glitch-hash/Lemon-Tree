@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:15:19Z",
+ "updated": "2026-12-15T23:30:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2129,17 +2129,6 @@
    "first_seen": "2026-11-19T18:25:38Z"
   },
   {
-   "id": "4d5a190d7e17863a",
-   "company": "Eli Lilly",
-   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium | Eli Lilly and Company - Eli Lilly",
-   "summary": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium | Eli Lilly and Company Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbnl3QTRDb1dlZl9HY3R2RnhPalVUQ0UxV2w4eHN2MFJLLXIxdWJlRWlBbURvQ2s0YkI0Wi1fa0RPRXgtUmtyMXA5TkJUd3NDNGJOa2ZKYTRxbk5PMFZiSmFhUWU5MlUtMHR6eWdkUm5IdDQzMDRrWEFSX2xlNk5lb0VUbjZ2UlJvaFB3YXQxQndaSDN3QnZNaGdUNXZaeE1udFNQWXcyODBjSEVLMzJQZ1AxblVybVlVMjFGdQ?oc=5",
-   "published": "2026-11-23T21:40:30Z",
-   "outlet": "Eli Lilly",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-28T18:03:47Z"
-  },
-  {
    "id": "b5e2a456fcc07491",
    "company": "Eli Lilly",
    "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium - Eli Lilly",
@@ -2457,6 +2446,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-12T14:30:35Z"
+  },
+  {
+   "id": "4d5a190d7e17863a",
+   "company": "Eli Lilly",
+   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium | Eli Lilly and Company - Eli Lilly",
+   "summary": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium | Eli Lilly and Company Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbnl3QTRDb1dlZl9HY3R2RnhPalVUQ0UxV2w4eHN2MFJLLXIxdWJlRWlBbURvQ2s0YkI0Wi1fa0RPRXgtUmtyMXA5TkJUd3NDNGJOa2ZKYTRxbk5PMFZiSmFhUWU5MlUtMHR6eWdkUm5IdDQzMDRrWEFSX2xlNk5lb0VUbjZ2UlJvaFB3YXQxQndaSDN3QnZNaGdUNXZaeE1udFNQWXcyODBjSEVLMzJQZ1AxblVybVlVMjFGdQ?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-28T18:03:47Z"
   },
   {
    "id": "b1638064a7db9c3d",
