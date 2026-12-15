@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:15:22Z",
+ "updated": "2026-12-15T22:18:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -589,6 +589,17 @@
  ],
  "items": [
   {
+   "id": "9f745c835d953bd2",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly bets on oncology with $20 billion in deals this year - scanx.trade",
+   "summary": "Eli Lilly bets on oncology with $20 billion in deals this year scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMk9zMklWcGw1clhPUG5PUXVVSFcxMXJYZE9KSHJFc3JvTWpYMWxobnl3X2FhLWk3M1VfM0E4SlRHZnhIVXAtb1pRQ21WVUdKRWkwLUlxdDdnMlBnZ3cwaHl1NUdxbG5xeFR2eEZyZ0l4UWNCMS01dGF3enZrMXBBUFBhS0J0TC1SZjEzUEx5SkVaU2JmR2ZxM29xdktlLVctSkFiMk9oLTgydWRlMEFWdA?oc=5",
+   "published": "2026-12-15T20:57:13Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-15T22:18:27Z"
+  },
+  {
    "id": "a1251b72b6c41625",
    "company": "Pfizer",
    "title": "Pfizer’s ELREXFIO Meets Primary Endpoint and Outperforms Standard of Care in Phase 3 Study - Pfizer",
@@ -730,6 +741,17 @@
    "outlet": "BeOne Medicines",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-11T14:30:28Z"
+  },
+  {
+   "id": "b82e76e5fcec3c03",
+   "company": "Eli Lilly",
+   "title": "Imlunestrant Patients With ESR1-Mutated Breast Cancer… - inkl",
+   "summary": "Imlunestrant Patients With ESR1-Mutated Breast Cancer… inkl",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQU42RDZZTXNnV2VYSW8xOVdtRXVtT0x6VjNuU1hSWWpnN1RoNmo1UDd5V21pTHRmWF9LVWdCTG5uaXdhMGRfOEdscGVkdzZraWlzUkU4YWhUQ3ZHRE5OXzY2ZEpMYkIxYmJpeW5TSUE2ZzI5SXk2UjZiVkduaW03MXAzTVRwQUNQM3VqTFhzUVJEcDlVOG5CUzN5YnR5UzBSMFBXeTBFUkZUTFo2WVZUTFloQlhjS21Ra1R3dmxEdGx4U1o1MWw1eWZSZl9yUFpBWDR2cGRUS3R4MkJNR2tMXw?oc=5",
+   "published": "2026-12-10T22:20:12Z",
+   "outlet": "inkl",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-15T22:18:27Z"
   },
   {
    "id": "aa4fe4cac565cce4",
