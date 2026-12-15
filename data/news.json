@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:00:25Z",
+ "updated": "2026-12-15T02:15:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -875,6 +875,17 @@
    "first_seen": "2026-12-08T20:03:53Z"
   },
   {
+   "id": "e89c079268cbe49e",
+   "company": "Olema Oncology",
+   "title": "Olema Oncology (OLMA) Presents Three Breast Cancer Poster Studies at 2026 SABCS - GuruFocus",
+   "summary": "Olema Oncology (OLMA) Presents Three Breast Cancer Poster Studies at 2026 SABCS GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDJGUml1eTV6Y1Z2X3lUVWV1RTY0RGliX21WY1oxUDBrUnFUTzF0aFhPUkFWWE5aME84Z3QxRm83cFRKSkhzWXhuRnF6UVY2Z3dxWWdjVW91Q3hYbUYxNjhDMWVhRlJVY2Q2Z2hVaWZUeDFneFl4STFsemlDd0tWTXJOQ0NqenR6T1V4R2J1WUVhM3gyaGRhNnJWUVhfSXpqSWhzbGc2VW02b2MweDNhNWpTQTRNeUE?oc=5",
+   "published": "2026-12-08T18:03:26Z",
+   "outlet": "GuruFocus",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-15T02:15:19Z"
+  },
+  {
    "id": "091f93679f4b59c9",
    "company": "Roche",
    "title": "Roche présente de nouvelles données sur le Wilserdly - TradingView",
@@ -1610,6 +1621,17 @@
    "outlet": "FlipItMoney",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T02:52:09Z"
+  },
+  {
+   "id": "a70bdf6a76355e85",
+   "company": "Avenzo Therapeutics",
+   "title": "Investors - Resources - Investor Email Alerts - Avenzo Therapeutics",
+   "summary": "Investors - Resources - Investor Email Alerts Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81TXFQRnZYOGZENDJnY3RGdHlwVTNwTDJQVFpYLTVPVEdQZ2FnNlNLVnpVNjAxS1Zhd0J5NUl5X04zZEN5X0lZMEdVZVF4SWlDZ0RRUHdDOEpvV2JxQ2NJcVlLMXFsdXFOcVZocUdYUkdRWFBBU1JvS2NPR2RJdw?oc=5",
+   "published": "2026-11-25T02:23:55Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-15T02:15:19Z"
   },
   {
    "id": "aaf74b427e79d9d1",
