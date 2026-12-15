@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:30:31Z",
+ "updated": "2026-12-15T20:45:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "a1251b72b6c41625",
+   "company": "Pfizer",
+   "title": "Pfizer’s ELREXFIO Meets Primary Endpoint and Outperforms Standard of Care in Phase 3 Study - Pfizer",
+   "summary": "Pfizer’s ELREXFIO Meets Primary Endpoint and Outperforms Standard of Care in Phase 3 Study Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMkw2Z2hlZ3pYUEFUNVpUMG5rT2h6VTExYWlzU3M4Vm1waGxSMTREUUhLcGxmaXQxN0ZJQS12QkJJVXJOY3JiemVROHhGWEZUNUE3NFBvbGZnbFJMY0s3YndXR09QQnVZZGxJOXVtbVJ1YlhYSnN2UUFGNkFhZVQ0S1lHVXJBamh2aHlRMjVtRkZ2RldpOG9wMVVDaGFPanRvS1ZfZUhxTHBlallpdDgzZHZyRzhnY1VJUWc?oc=5",
+   "published": "2026-12-15T13:30:00Z",
+   "outlet": "Pfizer",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-15T20:45:26Z"
+  },
   {
    "id": "d9e373b79dfc71b0",
    "company": "Relay Therapeutics",
