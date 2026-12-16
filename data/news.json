@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:40:26Z",
+ "updated": "2026-12-16T18:45:18Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -809,6 +809,17 @@
    "first_seen": "2026-12-13T17:06:17Z"
   },
   {
+   "id": "e6b472de16c563dd",
+   "company": "Totus Medicines",
+   "title": "Totus Medicines Presents Updated Phase 1b Data at the 2026 San Antonio Breast Cancer Symposium for TOS-358 + Fulvestrant ± CDK4/6 Inhibitor in HR+/HER2- Metastatic Breast Cancer - Yahoo Finance",
+   "summary": "Totus Medicines Presents Updated Phase 1b Data at the 2026 San Antonio Breast Cancer Symposium for TOS-358 + Fulvestrant ± CDK4/6 Inhibitor in HR+/HER2- Metastatic Breast Cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcmtfZEoyM0oydHJ5TGRxTWlBcWdQVnpyODlPa25ncDZXUmhqM2NyTFdlME5qcmhTVElQOGpNZ0pXazdmcDh3ajBRYThKUmRwQjFlZlVnYjNyaksxQ0w5Z1ZZQTVacElabm1Pa3JvSHVQMVd0THBidEVkcGJ6Qnd6U3pVM2NsVUx5SUpfc3pqR21uLW1ta3IwNEFjREJfOEVN?oc=5",
+   "published": "2026-12-10T16:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T18:45:18Z"
+  },
+  {
    "id": "918864f47492f82b",
    "company": "AstraZeneca",
    "title": "FDA approves Guardant Health test for AstraZeneca's camizestrant in breast cancer - scanx.trade",
@@ -1601,17 +1612,6 @@
    "first_seen": "2026-11-27T08:08:37Z"
   },
   {
-   "id": "ce5f24ffaab8ed9b",
-   "company": "Roche",
-   "title": "Friday Five — Sanofi delivers much needed M&A, Kymera touts an 'oral Dupixent,' Roche's high-hopes for Wilserdly…and more - FirstWord Pharma",
-   "summary": "Friday Five — Sanofi delivers much needed M&A, Kymera touts an 'oral Dupixent,' Roche's high-hopes for Wilserdly…and more FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mV2l3ZW1FcnpUUmNLXzVCaGo1a0QyUEtCdHI1MmpMcTNXWG9xejhBUlhLNk9MbFRfcldqcmpHeXhub0VUaDlaTHdXNUx2WnpsOVBZ?oc=5",
-   "published": "2026-11-26T18:06:44Z",
-   "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-26T16:50:44Z"
-  },
-  {
    "id": "2b796de55b29bce3",
    "company": "Roche",
    "title": "Roche’s new breast cancer treatment Wilserdly is approved for broader use | Los Angeles Times - newspaper - Magzter",
@@ -1621,6 +1621,17 @@
    "outlet": "Magzter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-26T19:50:12Z"
+  },
+  {
+   "id": "ce5f24ffaab8ed9b",
+   "company": "Roche",
+   "title": "Friday Five — Sanofi delivers much needed M&A, Kymera touts an 'oral Dupixent,' Roche's high-hopes for Wilserdly…and more - FirstWord Pharma",
+   "summary": "Friday Five — Sanofi delivers much needed M&A, Kymera touts an 'oral Dupixent,' Roche's high-hopes for Wilserdly…and more FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mV2l3ZW1FcnpUUmNLXzVCaGo1a0QyUEtCdHI1MmpMcTNXWG9xejhBUlhLNk9MbFRfcldqcmpHeXhub0VUaDlaTHdXNUx2WnpsOVBZ?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-26T16:50:44Z"
   },
   {
    "id": "387bfc1c79223c92",
@@ -4558,6 +4569,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-04T19:55:55Z"
+  },
+  {
+   "id": "87498189e4a257df",
+   "company": "Roche",
+   "title": "Adjuvant Giredestrant Preserves QOL With Sustained Tolerability in ER+, HER2– Early Breast Cancer - OncLive",
+   "summary": "Adjuvant Giredestrant Preserves QOL With Sustained Tolerability in ER+, HER2– Early Breast Cancer OncLive",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTEVGcWFyT1c4Zi13SnBacWptdmEwTlFPaE5mcGFrNkljZnRiTURDeUtJLUN0bks2TWw0R3VKM2tYdk5lY0NfMUR2UHJMVHYtZjdCbmJyMV9wMy1OeVIxLUdDNDEwNzM1VUktQTAybkFOV3dNSzY3MUl5SGV4UUpvVkJ0bW9XSjZUcng5X1NSNzhyRXh6cnRmZVp3TUtqRUtZMHhOOHZ5UHlDLVBTWkFYMGFrZFJtVGR0T1hVMmh5cXA?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "outlet": "OncLive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T18:45:18Z"
   },
   {
    "id": "7b144ab455773ee9",
