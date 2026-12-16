@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:47:58Z",
+ "updated": "2026-12-16T11:00:33Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -622,6 +622,17 @@
    "first_seen": "2026-12-15T03:00:36Z"
   },
   {
+   "id": "9403636b3d06a080",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines AG (6160.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "summary": "BeOne Medicines AG (6160.HK) stock price, news, quote and history Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEY2ajZkSjFMM09nZjQ3RE93YzE5SDNoTWVvbFJfbmdoRnRKR3huc1pMby02Y2I2TzU5bG1NRmFfX3h1VlluZEdvdlloSzlnYkZITDRn?oc=5",
+   "published": "2026-12-13T16:55:04Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "a63a261f3a26a713",
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "BeOne Medicines AG (ONC) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -908,17 +919,6 @@
    "first_seen": "2026-12-09T04:15:19Z"
   },
   {
-   "id": "9403636b3d06a080",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "BeOne Medicines AG (6160.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-   "summary": "BeOne Medicines AG (6160.HK) stock price, news, quote and history Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEY2ajZkSjFMM09nZjQ3RE93YzE5SDNoTWVvbFJfbmdoRnRKR3huc1pMby02Y2I2TzU5bG1NRmFfX3h1VlluZEdvdlloSzlnYkZITDRn?oc=5",
-   "published": "2026-12-08T19:45:21Z",
-   "outlet": "Yahoo Finance Singapore",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T17:30:24Z"
-  },
-  {
    "id": "b97ee9ac33d5cbb0",
    "company": "Roche",
    "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - Roche",
@@ -1005,6 +1005,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "eb4d5d181c5df7ef",
+   "company": "Roche",
+   "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - Yahoo Finance",
+   "summary": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUFvMVRfTE1KOEFsc0FHYXotbmtrRUhHWU4xOU9NTnNVYmVkVjFQQnpkMEF5NjhHMTlYeXlsT2oyMUxleXFGWEtzeEdkbVdYTUVjZk1pbW5VLU82OXhXV1phcWtJaWFYazBPOEh5MS1ZTWdsWnNWcVBmeG5TdmVBbWNIUmhqUTkwUGo4UHlEbkNKN0pIdEZv?oc=5",
+   "published": "2026-12-08T17:15:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T11:00:33Z"
   },
   {
    "id": "e950fa18cb332c38",
@@ -1945,7 +1956,7 @@
    "id": "37a0c67a649b5be1",
    "company": "Roche",
    "title": "Roche two for two with breast cancer approval for Wilserdly - pharmaphorum",
-   "summary": "Roche two for two with breast cancer approval for Wilserdly pharmaphorum",
+   "summary": "Roche two for two with breast cancer approval for Wilserdly Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUM3SlR5alQ1T0xqVTgtYVY5Sk5KcERnVVl3cmFsYTVUNnRKcE51dF9MWXJ5RzlkSEEtRFRNRFNYdTRRQzRNejBZUUlXUTBDQUt6V2xsaGlOWlptWjc1X1FvenlOTlFDbHcxVjFiZ0FxYmlPUXpqNEpObndHNWlmbWh3?oc=5",
    "published": "2026-11-24T08:00:00Z",
    "outlet": "pharmaphorum",
@@ -2074,6 +2085,17 @@
    "first_seen": "2026-12-14T09:30:38Z"
   },
   {
+   "id": "0fa9924557f51291",
+   "company": "Roche",
+   "title": "FDA Approves Roche's Wilserdly for Early Breast Cancer - Voice of Healthcare",
+   "summary": "FDA Approves Roche's Wilserdly for Early Breast Cancer Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEFwR08ybURNNUlsUV9BQWs5Q1hXSU9XREc0YU9XV1RUMHVWWFJPM1l4Ui0waVJ4UUl2cmliRWdxcXJFeDNlWlY3X1pjUnIxT1ZRYzBxbklsUVpUZ0dkNkd2R0t0SEVsUGx4S1FIWmM2SG9maFlkVHpfVUQybTZ2OGhLZ3lfY1NQZmRubExHbGx3blk?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T09:34:19Z"
+  },
+  {
    "id": "7c73cae6a6a87e6a",
    "company": "Roche",
    "title": "ESR1-Mutated Breast Cancer Therapeutics Market to Reach USD - openPR.com",
@@ -2083,17 +2105,6 @@
    "outlet": "openPR.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T10:35:10Z"
-  },
-  {
-   "id": "0fa9924557f51291",
-   "company": "Roche",
-   "title": "FDA Approves Roche's Wilserdly for Early Breast Cancer - Voice of Healthcare",
-   "summary": "FDA Approves Roche's Wilserdly for Early Breast Cancer Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEFwR08ybURNNUlsUV9BQWs5Q1hXSU9XREc0YU9XV1RUMHVWWFJPM1l4Ui0waVJ4UUl2cmliRWdxcXJFeDNlWlY3X1pjUnIxT1ZRYzBxbklsUVpUZ0dkNkd2R0t0SEVsUGx4S1FIWmM2SG9maFlkVHpfVUQybTZ2OGhLZ3lfY1NQZmRubExHbGx3blk?oc=5",
-   "published": "2026-11-24T06:35:00Z",
-   "outlet": "Voice of Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T09:34:19Z"
   },
   {
    "id": "f452042f853690b6",
@@ -2635,6 +2646,17 @@
    "first_seen": "2026-12-11T09:48:44Z"
   },
   {
+   "id": "9fcb6cdf70839c36",
+   "company": "Roche",
+   "title": "FDA Approves Genentech’s WILSERDLY (giredestrant) for Early-Stage ER-Positive Breast Cancer, Making it the First New Endocrine Therapy in This Setting in Over 20 Years - Yahoo Finance",
+   "summary": "FDA Approves Genentech’s WILSERDLY (giredestrant) for Early-Stage ER-Positive Breast Cancer, Making it the First New Endocrine Therapy in This Setting in Over 20 Years Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWmxEQmJidnN6RnFIWVlWZHNjcmpad2FsVnhpS1JmMERnYmJFYlhyc0Zlb0RoS3pMcjBqbDQ2WW9wNjFDdi0ydlVmOEpVWUxKMlZXZy1tWVhPc2sxemNSb0JtQ1dyMVI0c0pjN3NtaVhZRjdNVm9YX3l2Zm5qX0JzdGNqVmtIaHhnMG9jTHFVV3ZLVVljeEhvNldQc2FjN0VpYjljTGxYNTJlZw?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T11:00:33Z"
+  },
+  {
    "id": "4d0ea200d6cc2838",
    "company": "Roche",
    "title": "RBC: Roche Confident Oral Breast Cancer Drug Wilserdly Will Be 'Biggest Ever' Drug - marketscreener.com",
@@ -3064,6 +3086,17 @@
    "first_seen": "2026-11-21T19:13:56Z"
   },
   {
+   "id": "516380b9b0c91964",
+   "company": "Roche",
+   "title": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer - Dealroom",
+   "summary": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2RMUVBYQkFxMllZQk1NSXlFOXNMQ0xibXJDUGpXQ3VOVEYzWXFOR0Q4M21IUk53VDRUMDlybXFwektPZWdxVWZjOWY2UWZYVnNYZVQtNzUxMXlQQzFiRFg0aHplUldOX0xqZ2w1S2NsUmpYY1pTQkhUUXdObzBaYTB2VTJxMXVzMFRwM1hieDRocFViTjV1LS1iNk91Y2FoN1BGSG5acG80U3ZMQTY5Tm5ZTjFLbzdH?oc=5",
+   "published": "2026-11-17T08:20:20Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
    "id": "847fbe269c5204e5",
    "company": "Roche",
    "title": "Roche’s breast cancer pill Wilserdly approved in the U.S. - Seeking Alpha",
@@ -3401,17 +3434,6 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vQmhrNlNXWlBnOGhSbV96T3pSN1Y4WmhqOElKNWlIbF9iUTl4Q1owbVlaOEt6bHBsWG42d0QtWXZ2ZWVZRTJ5OG9rdFRWWG9Fc1RxMVhCbEpvbEJncDdvR25jTQ?oc=5",
    "published": "2026-11-17T06:13:00Z",
    "outlet": "TradingView",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
-   "id": "516380b9b0c91964",
-   "company": "Roche",
-   "title": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer - Dealroom",
-   "summary": "FDA approves Roche's WILSERDLY (giredestrant) for ESR1-mutated advanced breast cancer Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2RMUVBYQkFxMllZQk1NSXlFOXNMQ0xibXJDUGpXQ3VOVEYzWXFOR0Q4M21IUk53VDRUMDlybXFwektPZWdxVWZjOWY2UWZYVnNYZVQtNzUxMXlQQzFiRFg0aHplUldOX0xqZ2w1S2NsUmpYY1pTQkhUUXdObzBaYTB2VTJxMXVzMFRwM1hieDRocFViTjV1LS1iNk91Y2FoN1BGSG5acG80U3ZMQTY5Tm5ZTjFLbzdH?oc=5",
-   "published": "2026-11-17T03:00:25Z",
-   "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
   },
@@ -4637,6 +4659,17 @@
    "first_seen": "2026-12-15T01:31:29Z"
   },
   {
+   "id": "011409a616a050c9",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines to Present New Solid Tumor Clinical Data Across Four Priority Programs at ESMO 2026 - Yahoo Finance",
+   "summary": "BeOne Medicines to Present New Solid Tumor Clinical Data Across Four Priority Programs at ESMO 2026 Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTWVNZEhwT2FaeGdja2YtN3RqaGdoNVZWZU8xaVRSVWpRRS1OVzBCdkJPZElJNUhzTDRhZk9wSU9zTVNQZFRHaVBlQkRrSXZLczhvZ25RM1c5QnhrY0V2S2dxWWlWWVJWTUpfM2Q2TGQ5Y29OR2V2cHFiOXRUSmMyYVh5WHFuMDFvQTFibVN5NDdGTlFOZWh5S0xLVWU?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T11:00:33Z"
+  },
+  {
    "id": "ae060a456e697345",
    "company": "Pfizer",
    "title": "[MA] Office-based Medical Affairs Scientist (MAS), Breast Cancer team, Oncology Medical Affairs - Pfizer",
@@ -4816,7 +4849,7 @@
    "id": "f6acf39f89c0a7f6",
    "company": "Pfizer",
    "title": "Pfizer's Tukysa greenlit for earlier use in breast cancer - pharmaphorum",
-   "summary": "Pfizer's Tukysa greenlit for earlier use in breast cancer pharmaphorum",
+   "summary": "Pfizer's Tukysa greenlit for earlier use in breast cancer Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ1ZqcTB3cUhORTZ2U2RLRzYtV1ltcTZYZGgta01PTjhQVldsaVBHUFFWUWZNNDBIbXFqTTRZT2dmY3ltVEs2T1ZseUVLMVlYTXpYR3c1X2tSMXVlZ21xRENGeGhmbHhTNVdZQzdMMXpuV1I4aEh4Zlo3clpMeUh1SlZiWjgzdw?oc=5",
    "published": "2026-10-08T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -6362,6 +6395,17 @@
    "outlet": "Avenzo Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-23T13:54:36Z"
+  },
+  {
+   "id": "1afbbec714f136e0",
+   "company": "Roche",
+   "title": "Breast Cancer Treatments Awaiting FDA Decisions: 4 to Watch - Cure Today",
+   "summary": "Breast Cancer Treatments Awaiting FDA Decisions: 4 to Watch Cure Today",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUHJIeFRKMUJJSmRUZWJseGMyNXhLeGV2c2ZrZ0dvQ3p1bnVIRkxsQWZPcUNiS1hub0VDNzFfbXpncklpa1M1eldNVUdWRjNvZEEtZVVuVlpkTXI1Zm9iNUlRSHFpMnFsNjdLUTdnSzdDOHlWaVZDYVBRQi00UnZ3bHJpbU85dFpLWnl2dzFNWFpSQWc?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "outlet": "Cure Today",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T11:00:33Z"
   },
   {
    "id": "176d70d67828f077",
@@ -9477,6 +9521,17 @@
    "first_seen": "2026-12-15T01:31:29Z"
   },
   {
+   "id": "052ea96d5c9f468b",
+   "company": "Pfizer",
+   "title": "Rigel Enters Exclusive Global Licensing Agreement for VEPPANU™ (vepdegestrant), an oral PROTAC, for the Treatment of 2L+ ER+/HER2-, ESR1m Advanced or Metastatic Breast Cancer - PR Newswire",
+   "summary": "Rigel Enters Exclusive Global Licensing Agreement for VEPPANU™ (vepdegestrant), an oral PROTAC, for the Treatment of 2L+ ER+/HER2-, ESR1m Advanced or Metastatic Breast Cancer PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQdWMwVWVOMklXanY5Y2EwNUlUeWpiT2V3bjBHRHB4d1lvUllUSmExSnBMdERVdXRQajlDb2xlQXg5SDBjUnE2LVctMUpfZHQ3TXhZMl9heDdtWkdxMkFUaEl2S0F0bVpJWmo2RzF0emlpSmVUc3RrZ0xPODhpanVsQVhZQm41UUlZMXg0cUtaWEtVNnU4WFFHWmR3cW1Zc1BHcHJQNXhmaUYxMFQ3RW9WSXhobFJnZ3RNZ3A0Rkh1TnhuMHVXLV9taW1IVkNaMFdFUlhtVEZyWU9EZGtwSGE1TnpkamNzc2ZRQjA0QmN1MEdqTE1pcnJkQk15SVI1dkYyd0gxTG0xcnhNdE9Cbm04dHZYclhqOWNrSUZybzNXNmE1UjFKbGt1YVlWWDVsbjZNUTBUd2Y5NlhjLV8xYTN6ajlLRQ?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "PR Newswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T11:00:33Z"
+  },
+  {
    "id": "a2724dba5abed2cc",
    "company": "Pfizer",
    "title": "Pfizer Advances Oncology Portfolio While Extending Vyndamax Cash Flow Visibility - Yahoo Finance",
@@ -9596,6 +9651,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": null
+  },
+  {
+   "id": "620f8c263b3cf754",
+   "company": "Pfizer",
+   "title": "April Social Media Round-Up—Webby Award, World Immunization Week, and More - Pfizer",
+   "summary": "April Social Media Round-Up—Webby Award, World Immunization Week, and More Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanR6LVM5LVh6cXJzcEMtMzlSOFdpUmVNdl9LZE82MVdZSy00azByVDM0S0U2VHAyNklWMFc2Y3ByLXllaUxFcXFrWDctUFJWRl9PMW1zN1JSdm9HVzVMWHBucWg4WDJUNXJlSERtZkh1NWdvOHlXUXZHTnlyNTk2bHJpdlVxNDluQ1dCbm1HSnI0TTR1LVowM2ZjLWlTeVgteEZqUFJFeTVOZw?oc=5",
+   "published": "2026-05-06T10:27:19Z",
+   "outlet": "Pfizer",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T11:00:33Z"
   },
   {
    "id": "95d25d8d1e3d8f99",
