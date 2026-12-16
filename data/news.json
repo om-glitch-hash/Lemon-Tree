@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:00:41Z",
+ "updated": "2026-12-16T18:15:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -627,7 +627,7 @@
    "title": "BeOne Medicines AG (6160.HK) stock price, news, quote and history - Yahoo Finance Singapore",
    "summary": "BeOne Medicines AG (6160.HK) stock price, news, quote and history Yahoo Finance Singapore",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEY2ajZkSjFMM09nZjQ3RE93YzE5SDNoTWVvbFJfbmdoRnRKR3huc1pMby02Y2I2TzU5bG1NRmFfX3h1VlluZEdvdlloSzlnYkZITDRn?oc=5",
-   "published": "2026-12-14T15:14:34Z",
+   "published": "2026-12-14T15:41:34Z",
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
@@ -3845,6 +3845,17 @@
    "first_seen": "2026-12-15T01:31:29Z"
   },
   {
+   "id": "7c3224389a515485",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Liporaxel, Yescarta advance in Korean coverage review; Tevimbra falls short in SCLC - Korea Biomedical Review",
+   "summary": "Liporaxel, Yescarta advance in Korean coverage review; Tevimbra falls short in SCLC Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lU2llbFFZMlluYVJYbXpCYXQ1ZFBsb24tQm45Z3JrVEt2dzVVcmpMa0xuTU0tVzNDT1M5MWxNQUJNNHMyeDZTYkxHRC1Eczl0Q1EwSXdhQVF4RTFIa0JpcXYwLUNyQV9rdHVzOWdB0gFyQVVfeXFMUFhEc3hocDJQeFNoNDlHclpfYVVqVTVEaVlSd3NwVk85LV9RUzNaeUM5ZEtkMmVoTDQ1V0oxeXd1a3VodjlkTG0zZFYxOU5yd3dVU1FELVZLdm14ODFhcWpMNFphRDByX1pXMGhDSmVYV1Zn?oc=5",
+   "published": "2026-11-12T08:00:00Z",
+   "outlet": "Korea Biomedical Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T18:15:19Z"
+  },
+  {
    "id": "b17f9107dde70f47",
    "company": "Avenzo Therapeutics",
    "title": "Avenzo Therapeutics Corporate Presentation – Nov 2026",
@@ -5141,6 +5152,17 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "f7b1f976a0deb7b9",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Which Drugs and Pharma Shaped Oncology in the First Half of 2026? Breaking Down FDA Approvals - Oncodaily",
+   "summary": "Which Drugs and Pharma Shaped Oncology in the First Half of 2026? Breaking Down FDA Approvals Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rQkxzaFRzb21ueUJRWDJuY3Bnd214SllYRWlvckQ1VFFldll0eW1Jc0xVSkVXUmdOQTFTYnE1YzJMd29YODRLeFBFbldRVk9pZ01MTWlvZWdrUGIyeTJ6WEdfOFJTWEtiQTVXUlFLYVRXQQ?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "outlet": "Oncodaily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T18:15:19Z"
   },
   {
    "id": "01a1c742c0821612",
