@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:30:30Z",
+ "updated": "2026-12-16T22:32:30Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "dcb957f019dc1341",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines invests $300 million in New Jersey expansion - scanx.trade",
+   "summary": "BeOne Medicines invests $300 million in New Jersey expansion scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGg1WXQ2eHktTzdib01WOXF5REI3QjR5VUJnLVBPcTlULVk0bzlwLWRvQmh4TWcwTjNVTzZidndFSU1zbXc5d1BhRVhIX0VyaU9JZk1wT3NSNklVUWpWRzJ5VUl1Y2NzRlAzN2dYY2kwN044ZDd2UXZicEpqRE5kdlNNMUxfMjlHWUFuOUFtOTFGUFRVekZpLWFpdFdXdWNBWXg5WUFmeXNacDZmaExWOXVCNFdva0k?oc=5",
+   "published": "2026-12-16T05:52:57Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T22:32:30Z"
+  },
   {
    "id": "9f745c835d953bd2",
    "company": "Eli Lilly",
@@ -6450,6 +6461,17 @@
    "outlet": "Cure Today",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T11:00:33Z"
+  },
+  {
+   "id": "98c4b30a25fd64ac",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Induced proximity comes of age - Nature",
+   "summary": "Induced proximity comes of age Nature",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGYlM4YVAzS3JtdHgyVl9Xb2lkbXBCMGJWTk16c3JDdHRYM3ZHRXpCTHBtdmhFQUpCVDZScWlHVzNUU3Jucy1Ea3FhTzIxaHBoeWZnYUlObFo2NlpRTUpR?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "outlet": "Nature",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T22:32:30Z"
   },
   {
    "id": "176d70d67828f077",
