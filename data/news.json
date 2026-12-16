@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:00:27Z",
+ "updated": "2026-12-16T10:15:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -686,6 +686,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-14T03:36:22Z"
+  },
+  {
+   "id": "e6474765b064635e",
+   "company": "Eli Lilly",
+   "title": "Persistent Recurrence Risk in ER+, HER2− Early Breast Cancer - Eli Lilly",
+   "summary": "Persistent Recurrence Risk in ER+, HER2− Early Breast Cancer Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZldUNkI2UF9Hbld5ZERwYnZTbEpjWnZDc0x2QXBXcVlNZ21HbE5HVG5kdlN0bE1QWFZfajlZa2xVX3hQZHYwSnNqclVMNzNNRFhJcHd0N1kzNkN5Z056TGRId3ZueFUyX0JDdTBkZjVYUVFWSGc1Qlo5OFJDcW1wNFh4eTY4cWo4MnY5T0NPS3ZQc2xBQVM4bGplenB3OTl1M29ZYkFGN3BXRVV6SXVLWFlpWjE2N0E?oc=5",
+   "published": "2026-12-11T18:28:49Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-16T10:15:19Z"
   },
   {
    "id": "c62efb8811c81b48",
