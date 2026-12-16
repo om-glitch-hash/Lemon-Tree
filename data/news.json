@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:30:25Z",
+ "updated": "2026-12-16T01:45:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2039,6 +2039,17 @@
    "outlet": "Avenzo Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-14T09:30:38Z"
+  },
+  {
+   "id": "32bd90870c4a3eb6",
+   "company": "Eli Lilly",
+   "title": "Lilly to present final survival data for Inluriyo at SABCS 2026 - scanx.trade",
+   "summary": "Lilly to present final survival data for Inluriyo at SABCS 2026 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa251bktKQ29YZFNNNkZhbmxidGdCMjVVc3dqVzlzVDZZZ3NJVkZ0NDZpcUZwY3lCYXRVdjdhcWQycV9adjdKdTF5S1RjZ0h2bEktWmZOLTI5ZHNtSWxGYVgwRFE5Y3V6TDVvWE4wWkRBQ0ZGVkpPb0pQRWVWVHFFZUtraDgxcEJ5b2JRRmE5RmZ3Nm5uQlhmZGx0ck9PeVZIc3M5MDJyTEhfVnluMXo0bFNoVVkxMU9hYUE?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-16T01:45:19Z"
   },
   {
    "id": "7c73cae6a6a87e6a",
@@ -11837,17 +11848,6 @@
    "summary": "SEC Filings Celcuity",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CaTdoYlFoU25LdFVLbmFmYkxVWFhaLW1hQUxrdE52a0F5dDlLdERPbmhGT0lwNU90VmhUeHppeXN6RjJmLWkyMEU5bw?oc=5",
    "published": "2025-12-16T02:32:40Z",
-   "outlet": "Celcuity",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
-   "id": "9236f573fd6faf33",
-   "company": "Celcuity",
-   "title": "Email Alerts - Celcuity",
-   "summary": "Email Alerts Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1NXNod1ZXNlJfaXoySnloSUotUzdoZHlGTkxvNDhHVWtIQ1BJbEpWZzN4VlYyU2lyU3RoRF9uLXNfRXVpTll1ajBGRVJONE9FdzFxdXpJY3htaWRXSVE?oc=5",
-   "published": "2025-12-16T01:36:40Z",
    "outlet": "Celcuity",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
