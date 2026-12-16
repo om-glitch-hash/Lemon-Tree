@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:00:29Z",
+ "updated": "2026-12-16T08:15:25Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -6923,6 +6923,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-08T14:59:58Z"
+  },
+  {
+   "id": "5e5946653ce51c85",
+   "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
+   "title": "LeonaBio’s lasofoxifene to feature at Dava Oncology breast cancer summit - scanx.trade",
+   "summary": "LeonaBio’s lasofoxifene to feature at Dava Oncology breast cancer summit scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHJHbEhRZDhyQnRHcVBxMk1GcmstbmpFVzBWUkJRYy1ISjhDMW5kemQxekVwWlRDWTV6T1hnSWJMVFhUNGZ4X2FDZ1pVWF94U3hiNTV6d2pYWE1Vb1pMOXQ2XzFaR3JpNjQ5elBRTHhHZC1oUWFuS3FZMWtzVENkT1ZTOFZQTWcwYlRIeUNQUHQxZDMxTkozSm5VR21Yb0RPc21KNmI4LU9Pbk5TaGFKZHFBdFE3Tlg4ZmZWVTVVZw?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-16T08:15:25Z"
   },
   {
    "id": "361e9ee023e4a5c2",
