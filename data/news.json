@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:15:21Z",
+ "updated": "2026-12-17T21:30:32Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10885,6 +10885,17 @@
    "first_seen": "2026-12-10T02:45:21Z"
   },
   {
+   "id": "62c065bfd03dde74",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BGB-43395-302 - BeOne Medicines",
+   "summary": "BGB-43395-302 BeOne Medicines",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY0hzbDVGQVZTQUpVUlFQU0RteXo2amVVWnpkQXZwU0hGT0VGaG9GT3dsQ2tPV01GUllBYXVRc1llWWZBaFFadko1OHZNaXdfYWlTaC1mQjZXNjgtZ3dVX0lRMUNNbUNoSkVwQmJIOFpNdUY0S0lPZFotOWQ2bWlRWVNwVU0wV0h2YVBycDM4aWdmOC1Ea3RoNV91OHFuSnN3aDc5LThUdFpFTTQ2Z05FNDVWcGk?oc=5",
+   "published": "2026-04-04T02:47:55Z",
+   "outlet": "BeOne Medicines",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T21:30:32Z"
+  },
+  {
    "id": "0971cf3b7b5529d1",
    "company": "Avenzo Therapeutics",
    "title": "TPS908 - Avenzo Therapeutics",
@@ -11598,6 +11609,17 @@
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T04:46:24Z"
+  },
+  {
+   "id": "ccc6dbdd183ccd33",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "A Study of BGB-43395 in Breast Cancer and Other Advanced Solid Tumors - NCT06120283 - BeOne Medicines",
+   "summary": "A Study of BGB-43395 in Breast Cancer and Other Advanced Solid Tumors - NCT06120283 BeOne Medicines",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmdLQndRMHRkdVpaQVNidktYZnZiUTdNc0IxaUJTT1czT0ZTSlAxcFU0MS1OR1ZnbDdkQzR2UGZPa0JqUVQ4SHVVc2RBZm1jcWJaREdKa3NrNWVIRzRRekFUYlVlc0FVQWN0dlFLY3J3cXVIdGJxZlhCTk95aFFKMXJNWmM2bnVMQ25fQmxuQTNuQWk2VE1jcUNySm41WG1rVTlmTnpOb2lneUpXdG9rMDBjcnVVc2dxTXhaS3RacmI?oc=5",
+   "published": "2026-02-18T03:08:45Z",
+   "outlet": "BeOne Medicines",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T21:30:32Z"
   },
   {
    "id": "efded776328cf574",
