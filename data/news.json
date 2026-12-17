@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:15:21Z",
+ "updated": "2026-12-17T17:30:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3854,6 +3854,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-26T12:02:23Z"
+  },
+  {
+   "id": "1820b98c1f93e2a3",
+   "company": "Pfizer",
+   "title": "‘My boys need their mum’: Women plead for life-extending cancer drug - Nine.com.au",
+   "summary": "‘My boys need their mum’: Women plead for life-extending cancer drug Nine.com.au",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYktTeldkR0dxaEVXVWo3cVJkd2JyeGc2ck9scFZfaDlOTUNjY0ExWnB1dThtZmt6Y2QtWExzNGNpV3NXSXF4VDc4eHlFaDRZRmpxZUlacUsyTnN6OWM1S0tBZ25sTTBRZXJFOEJmNWg0cllWTTN3aVFCRUhNTVJPQWRlbjlJMTJ0MzkyQmtxck9wSFZnWGNnaTlfcF84QUhoY093RWpNTWNmR1NCN2d0US1hdzBVcEhGUDBqdnp3?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "outlet": "Nine.com.au",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T17:30:24Z"
   },
   {
    "id": "7816d0c56ca35089",
