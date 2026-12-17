@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:45:26Z",
+ "updated": "2026-12-17T01:50:09Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -6505,6 +6505,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "75d3a5303e3ebb5f",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines announces voluntary agreement with U.S. Government to expand access to innovative cancer medicines - News-Medical",
+   "summary": "BeOne Medicines announces voluntary agreement with U.S. Government to expand access to innovative cancer medicines News-Medical",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWWxWTlhsMWMyOG9jYXl5Z2ljUU1lSjd4X1FoWkMxUEJVcTFONlRBOXNiZXdlMkI2U3ZUbFNHU1R6dXRfbUFCSTVmbXdOLUhPSW1BaHFiNEliX0tFWHNjdzJ0WmtzYnJfSmJTS2taNUl4cGZfNTJsTXAzLWNOS0F5RUFMQ0hyeVVDLTY0eUh2MEhObmFsS1VpSzJJVG9YM0FJVVFVaGJpYk5hYTFGZFhjQ3hscm1ESmhmMTRkOVZzSWM1RlZSUVpKeTljaW9zclZUZXFCRFp4eWVZTjFvZ0pPMDBOTXJaTmk2VHVjcUhMNDQyUQ?oc=5",
+   "published": "2026-09-01T07:00:00Z",
+   "outlet": "News-Medical",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T01:50:09Z"
   },
   {
    "id": "43af0eed2331f3ee",
