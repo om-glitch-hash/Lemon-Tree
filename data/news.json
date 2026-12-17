@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:30:24Z",
+ "updated": "2026-12-17T17:31:00Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -598,6 +598,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T22:32:30Z"
+  },
+  {
+   "id": "8d677bcc646a96b3",
+   "company": "Pfizer",
+   "title": "Pfizer’s TALZENNA Plus XTANDI Approved by European Commission for Earlier Metastatic Prostate Cancer - Pfizer",
+   "summary": "Pfizer’s TALZENNA Plus XTANDI Approved by European Commission for Earlier Metastatic Prostate Cancer Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNi1oOFNuaDdSOWUtT3hRRm1fTnV6QkJCQzRzal9ydlF5S1RfdDZwYnRqdV9kaHZwXzFjX1JwSTNkS3Z5NGZka253TXBBc0xZRE45TnhjM05jRldnbV9UT1pOb0FMc2VqZENZa0JJX2FFdHRPNEYtbzB6QzRFc2VhMFRfa3dLMTJMWnJlU0lHLUFUekNtZk9BOFNVRG9NdDRnN0t3SUtzV0M1cFZDSWZhWDVZSzhsTFg1ai1xZQ?oc=5",
+   "published": "2026-12-16T11:52:00Z",
+   "outlet": "Pfizer",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T17:31:00Z"
   },
   {
    "id": "9f745c835d953bd2",
