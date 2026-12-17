@@ -32,7 +32,7 @@
   "method": "newsroom rss (configured)",
   "filter": true,
   "sig": "[\"https://www.rigel.com/investors/news-events/press-releases\", \"https://www.rigel.com/investors/news-events/press-releases/rss\", null, null, [\"Veppanu\", \"vepdegestrant\", \"breast\", \"ESR1\"]]",
-  "checked": "2026-12-10T19:45:25Z"
+  "checked": "2026-12-17T20:00:26Z"
  },
  "Olema Oncology": {
   "feed": "https://news.google.com/rss/search?q=site%3Aolema.com&hl=en-US&gl=US&ceid=US:en",
@@ -53,7 +53,7 @@
   "method": "newsroom rss (configured)",
   "filter": true,
   "sig": "[\"https://www.carricktherapeutics.com/news-media/press-releases\", \"https://www.carricktherapeutics.com/news-media/press-releases/rss\", null, null, null]",
-  "checked": "2026-12-10T19:45:25Z"
+  "checked": "2026-12-17T20:00:26Z"
  },
  "Novartis": {
   "feed": "https://news.google.com/rss/search?q=site%3Anovartis.com+%28%22SNV4818%22+OR+%22ECI830%22+OR+%22Pikavation%22+OR+%22Synnovation%22+OR+%22PI3K%22+OR+%22CDK2%22+OR+%22Kisqali%22+OR+%22ribociclib%22+OR+%22HR%2B%22+OR+%22HR-positive%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -102,7 +102,7 @@
   "method": "newsroom rss (configured)",
   "filter": true,
   "sig": "[\"https://sermonixpharma.com/\", \"https://sermonixpharma.com/feed/\", null, null, null]",
-  "checked": "2026-12-10T19:45:25Z"
+  "checked": "2026-12-17T20:00:26Z"
  },
  "Genentech (Roche US)": {
   "feed": "https://www.gene.com/media/press-releases",
@@ -113,7 +113,7 @@
   "method": "newsroom page (scraped)",
   "filter": true,
   "sig": "[\"https://www.gene.com/media/press-releases\", null, {\"url\": \"https://www.gene.com/media/press-releases\", \"pattern\": \"/media/press-releases/\\\\d+/\"}, null, [\"giredestrant\", \"Wilserdly\", \"inavolisib\", \"Itovebi\", \"GDC-4198\", \"RGT-419B\", \"evERA\", \"lidERA\", \"persevERA\", \"INAVO\", \"HR-positive\", \"ER-positive\", \"ESR1\", \"PIK3CA\"]]",
-  "checked": "2026-12-10T19:45:25Z"
+  "checked": "2026-12-17T20:00:26Z"
  },
  "Menarini Group / Stemline Therapeutics": {
   "feed": "https://www.menarini.com/en-us/news.html",
@@ -124,14 +124,14 @@
   "method": "newsroom page (scraped)",
   "filter": true,
   "sig": "[\"https://www.menarini.com/en-us/news.html\", null, {\"url\": \"https://www.menarini.com/en-us/news.html\", \"pattern\": \"news-detail/\"}, null, [\"elacestrant\", \"Orserdu\", \"MEN2312\", \"KAT6\", \"ELEVATE\", \"ELECTRA\", \"ELCIN\", \"ADELA\", \"breast\"]]",
-  "checked": "2026-12-10T19:45:25Z"
+  "checked": "2026-12-17T20:00:26Z"
  },
  "Junshi Biosciences (TopAlliance)": {
   "feed": "https://www.junshipharma.com/en/feed/",
   "method": "newsroom rss (configured)",
   "filter": true,
   "sig": "[\"https://www.junshipharma.com/en/news-center/\", \"https://www.junshipharma.com/en/feed/\", null, null, [\"JS105\", \"RP903\", \"PI3K\", \"breast\", \"Risen\"]]",
-  "checked": "2026-12-10T19:45:25Z"
+  "checked": "2026-12-17T20:00:26Z"
  },
  "Totus Medicines": {
   "feed": "https://news.google.com/rss/search?q=site%3Atotusmedicines.com&hl=en-US&gl=US&ceid=US:en",
