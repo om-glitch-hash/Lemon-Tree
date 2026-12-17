@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:15:24Z",
+ "updated": "2026-12-17T12:30:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -622,6 +622,17 @@
    "first_seen": "2026-12-15T20:45:26Z"
   },
   {
+   "id": "9276e23600735ea5",
+   "company": "Novartis",
+   "title": "Novartis receives FDA approval for Khondaya® (ianalumab), first targeted treatment for Sjögren's disease - Novartis",
+   "summary": "Novartis receives FDA approval for Khondaya® (ianalumab), first targeted treatment for Sjögren's disease Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2JhM2F2dWEtVmlmbFp0SzhJWmY0UnJwa1NnOFY0XzVBbWF5V1NUblRtSVB3RWtQRTBRN3RqaDA3NEpuajh6VWk5Z3ljaGYyS2xWT0kxd21HNl9TbnVwanZMLWlrdGplbGRSdHhrcnlDc1BYZVlkdG44anhnWUtuRVNyMjhRY1J4cG9jZXBaaTIyOFhqRnR2NFA2TERjaEppbkFmUlUtNFRoNkNnMDI4b0tab3N0ekY3aUxZbTZvYmZzSEQ2QlNMLW5GbS1qbVNXNTFNSXp6NlMwQQ?oc=5",
+   "published": "2026-12-15T05:56:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
+  },
+  {
    "id": "d9e373b79dfc71b0",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting - Relay Therapeutics",
@@ -708,6 +719,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-14T03:36:22Z"
+  },
+  {
+   "id": "95745ac04f3feb89",
+   "company": "Novartis",
+   "title": "Breast Cancer Doesn't End with Treatment: Why Recurrence Risk Can't Wait - Novartis",
+   "summary": "Breast Cancer Doesn't End with Treatment: Why Recurrence Risk Can't Wait Novartis",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdUNYV3h4c21Ba2JtZUlJUDFjb3BwUGdtRm9WTjUwZVNzWDNGdk4yUGpJUE4tRU5oWEhFczgydXU1R1gxVG1wWjZWX1p2aFJLZDFXSXdxQ2xKZzJ3QWpTXzE5QWItbGxfeVRFVm1DNkszeklvWkk0SGxGbFhOTzVJZC1rc2NEYzJQaHhZY1VSY1cwTkJhSWhHM09lZFVOWHBKX0VZSV9TX0lpbGNaUTl1T0JBelZMQQ?oc=5",
+   "published": "2026-12-11T21:17:23Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
   },
   {
    "id": "4abac55d455c4aa8",
@@ -2778,6 +2800,17 @@
    "first_seen": "2026-11-20T16:43:07Z"
   },
   {
+   "id": "5f68cc566f324fc2",
+   "company": "Novartis",
+   "title": "Service resources: Oncology The Novartis Breast Cancer Health Inequalities Tool - Novartis Pro",
+   "summary": "Service resources: Oncology The Novartis Breast Cancer Health Inequalities Tool Novartis Pro",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFc1cmNpWEFGVEwxY21PNUgxSVZsNEhHM2QyYmw0cDhJMFhyYU9ySFVXZzhUb19MeUItc1FPMVZMamtyNjctUDJ4ZGNTTERJZHBaVUtKMFI4bUI0MnpISFMwY08wSmRBNEQyQWhKQXhHZWk0ajluclZnX1Y3V2JNbXR0TGtpTC1QMk1SRFZNdm5CLUZlZHJicXd2Tk9VWHNMcWZQZA?oc=5",
+   "published": "2026-11-20T11:38:58Z",
+   "outlet": "Novartis Pro",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
+  },
+  {
    "id": "5e62c2855f1bd488",
    "company": "Roche",
    "title": "Metastatic Breast Cancer Market Advances as Roche's - openPR.com",
@@ -3029,6 +3062,17 @@
    "outlet": "Investing.com Canada",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T01:31:29Z"
+  },
+  {
+   "id": "85b682c9191e9d5a",
+   "company": "Novartis",
+   "title": "Novartis showcases hematology momentum and continued breast cancer leadership at ASH and SABCS - Novartis",
+   "summary": "Novartis showcases hematology momentum and continued breast cancer leadership at ASH and SABCS Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQW1TdGtqc2VhVEF0Z3J4QjlLUlBBcmdZcVRxZ1ZZcUhrenhkT0k2RnQ0cGlLcGx4TC1hVWJnNl9mOGVkR2g4U3ZEeENaWHVvOVNhSFNCczVCVkhGSzdMMmlwVTF1cXVlWWFJM2ozSWxKaUVZOGdhU0xOODU3NU5oRzN2Z2ZxMHFRbEwzU3paRDZSeXN5MmRiMEJfTTlDUV9TRDkwcGxzbjlySjdHX1MyU2JaTVpFQk9xVFdhMUNGOTZYOUJ5RFVUVDVjb2Fxakd6amNHVC1aOTdhZw?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
   },
   {
    "id": "2b038ee235511c3e",
@@ -3933,6 +3977,17 @@
    "first_seen": "2026-12-15T01:45:19Z"
   },
   {
+   "id": "34036a8cea485227",
+   "company": "Novartis",
+   "title": "Pink microphone: New stories and expert perspectives on living with breast cancer - Novartis",
+   "summary": "Pink microphone: New stories and expert perspectives on living with breast cancer Novartis",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmdHMVMtODlCbTZ5Ri1FMHZkLTBoT3kzSlNFdU5LVkJpcW0xa2Vxak0zcGxKakFCd0FTdTg1dFdJTThSVzhhS1Z5SUpnakxsbDZmQnFUMENHVWJaSFZVbG9wQkN0NmI2RV9vRW00MHRBSl9mckVJTTlrLVVtUExHNUlsY2Vwcy02Z2pvVnlFN25pbmdXbTZLbzY0MTdQbndMUm1fZ1N4VUdfUkQ0?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
+  },
+  {
    "id": "2bf5b87fe6cbf70b",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics at Guggenheim conference: safety drives zovega push - Investing.com",
@@ -4296,6 +4351,17 @@
    "first_seen": "2026-11-21T07:47:10Z"
   },
   {
+   "id": "8e894f59a9e186fa",
+   "company": "Novartis",
+   "title": "INESSS recommends reimbursement of KISQALI® for all eligible patients with early-stage breast cancer at high risk of recurrence - Novartis",
+   "summary": "INESSS recommends reimbursement of KISQALI® for all eligible patients with early-stage breast cancer at high risk of recurrence Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTjFSVk9kQS1iNURhRTF0VlU2VTdhTEthQ09ENXNlWVFpUVdwS2dZNklXa2s4OV8wcGFKNW5EQlQtMTljcWEyZzRnOG5SWnVQZ2FmMnVScDVQWlFIaEc4ZEVpMlgzQVZDOTJJZC1UTjB3X1RZckVDbGxHWWxHN3o2RDNmbFFraVZ6NEFSem1EUDNmZGR0RDZUb1dJNXVfTWp4V2hELS1WU2tZUE1hbGswZFBIdzctcVNpcW90bDRFUjlyYVdDT19uX1U1cGtaZzJmcEtMN09pQkcwMmlDMl9RV2xDV1NaTDVnYng1b0wtMU4?oc=5",
+   "published": "2026-11-02T15:28:38Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
+  },
+  {
    "id": "74181b7bffbc2690",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics to Participate in Three Upcoming Investor Conferences in November - Relay Therapeutics",
@@ -4602,6 +4668,17 @@
    "outlet": "OncLive",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T18:45:18Z"
+  },
+  {
+   "id": "3317141a6c7bf8c4",
+   "company": "Novartis",
+   "title": "Kisqali® shows clinically meaningful overall survival in broadest HR+/HER2- early breast cancer population at high risk of recurrence - Novartis",
+   "summary": "Kisqali® shows clinically meaningful overall survival in broadest HR+/HER2- early breast cancer population at high risk of recurrence Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbEM2aHItNmZWT0VDZER2eWVhZXgxaExhbThicHlkTXVnYmItc0l3RV9LQmxHRUh2SHprSG9wRzZDZHZoMjNxT1ZXQjRRY0VpdEltaHZFenhyWHRmcVBFa283TlA4LUl3YXI3Q21EWk9LQzB3ZEtLa2NVRDlkemdQdXpnaHJfdDZfcU41OVdianA5N1lLRzliZFVPZEZUdTQ1S0FVajgxQm1zN3dWZWJzcW5LNVpDQ1RSRzRwU0hVay1nZXg5ZzVHSi1jUVA3ZElqR1NfXzdBMzdzaUdxNDFnVjFBZ3BOd05Ud1BoQlUyTUJ0X1VhTm42Nw?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
   },
   {
    "id": "7b144ab455773ee9",
@@ -9620,6 +9697,17 @@
    "first_seen": "2026-12-16T11:00:33Z"
   },
   {
+   "id": "4a5bac235d166033",
+   "company": "Novartis",
+   "title": "A Conversation Women Wish They’d Had: Understanding the Risk of Breast Cancer Coming Back - Novartis",
+   "summary": "A Conversation Women Wish They’d Had: Understanding the Risk of Breast Cancer Coming Back Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0hvRWNiY2NtWHFmX0hhNmU4eHd2RlFJamlONE5EcTEyOThuOTBzX0N6UGE0WEhDaGtGSFJGQy1zZFdjdzkxRmF6SHZhV2hPX0pySHFiN2lHUTM4aUVzdzlaVlpJdE4yMTlQSjQ4STkzWkVaRWpVQ2dXazVmWXZBNnZxN3Vzc0R1WXc?oc=5",
+   "published": "2026-05-12T07:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
+  },
+  {
    "id": "a2724dba5abed2cc",
    "company": "Pfizer",
    "title": "Pfizer Advances Oncology Portfolio While Extending Vyndamax Cash Flow Visibility - Yahoo Finance",
@@ -10698,6 +10786,17 @@
    "first_seen": "2026-12-11T14:30:28Z"
   },
   {
+   "id": "d07c07526fc1fb58",
+   "company": "Novartis",
+   "title": "Helping you afford KISQALI® (ribociclib) - Novartis",
+   "summary": "Helping you afford KISQALI® (ribociclib) Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2k3NWI3ZWNuT0lmSW5oT0lram14UEJkYTlGMDctM2F2SmZXcE0yRmdNZkFhVXdqQzRHMWFTNGdrb2Fsa1M3bmwyWUdyNkVOS09VbjJVYnpCOHlkZ1BhdDVOQmo1U01oR05HVm00NEE5bFdZbkQ3MlFYNU5HSjJlQjFPeDBkQl9mUU9sSzBFYm9FbTVmRU5vN1hDNF9FZ0hlMHJLUlhpNmdtblQ1VXhWc1lmVmpGZFpXZDJneVlGcFQ?oc=5",
+   "published": "2026-04-11T03:57:32Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
+  },
+  {
    "id": "033d56fed09f464e",
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "Gilead and Roche Bet on Protein Degraders for Their Cancer Drug Pipelines - MedCity News",
@@ -10907,6 +11006,17 @@
    "first_seen": "2026-12-12T18:15:28Z"
   },
   {
+   "id": "a56275386a006b4c",
+   "company": "Novartis",
+   "title": "Novartis agrees to acquire a pan-mutant-selective PI3Kα inhibitor, strengthening its breast cancer pipeline - Novartis",
+   "summary": "Novartis agrees to acquire a pan-mutant-selective PI3Kα inhibitor, strengthening its breast cancer pipeline Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMlFacF91MTQyR05yTVBjWU5yZjFMM3QweVhRdzJSenNUREotVHljOFFpc0xueUdTc0J6WVJDQzRoajUtR3N5a2lPN3pxWmM0ZVg5d2hqelJSQzJTWUZEYzdxUEdpVG11SkhCRVdSdlprRDN0MG5fbHpwVWF6LXNMWUw0Ykl5dW9fdENwLVNsSTBYaU5fNWFsa18zQWlvS0Nrb3ZJdnBKWldMSExRdU1FN2tKX1lYRFhyZzkxSlM1VUVxSkVuYktPU0JvSl9FOEZGUG4wVi1CZDFXb3lFU1FB?oc=5",
+   "published": "2026-03-20T07:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
+  },
+  {
    "id": "c6b77400c0295169",
    "company": "Pfizer",
    "title": "Pfizer’s breast cancer therapy demonstrates 40% efficacy - Новости GxP",
@@ -10960,6 +11070,17 @@
    "outlet": "Clinical Trials Arena",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
+   "id": "e38c2c98b4f5ddef",
+   "company": "Novartis",
+   "title": "The Early Breast Cancer Learning Program - Novartis Pro",
+   "summary": "The Early Breast Cancer Learning Program Novartis Pro",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55d3dVbWlydmEwekpnMU53RXhQU1NBN2JIWUZuanczeU9oWXZVbmM1Y1pHVlFoTGlsRU9pNzR2SzdFcE5iTnhWQ3BXZFIwNmVjR1d3VkxMVmh1LVZveDA5Qmd5QXJnSFg2ZTdrUUVBS2loblFPZzBRcmJSdw?oc=5",
+   "published": "2026-03-18T05:09:35Z",
+   "outlet": "Novartis Pro",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
   },
   {
    "id": "ddec7b7ddefaf152",
@@ -11136,6 +11257,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T01:31:29Z"
+  },
+  {
+   "id": "15ac8314bb2f9c77",
+   "company": "Novartis",
+   "title": "EHR Guides for Adding ECG and CBC/LFT Testing for KISQALI to Breast Cancer Treatment Plans - Novartis",
+   "summary": "EHR Guides for Adding ECG and CBC/LFT Testing for KISQALI to Breast Cancer Treatment Plans Novartis",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEJJYkhvbF9zM09xX3BtTC1fV18wakhvTmdQN0huZ2tLWlNUcEFvOWkybWdLSHNtVWVjUzAzdk9YVkdzMTI5REU2THRXYWRvVEUzRjJXX0tfQThYQnZ2aERUMjRNQldibWtuNmk5TTBId3ktYnlfZENRcmp1WkdwZXhiSjFINHNpay1fSUwzbGVMM3I5?oc=5",
+   "published": "2026-03-13T03:25:38Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
   },
   {
    "id": "8f8d607ea0cb956c",
@@ -11917,6 +12049,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T22:45:09Z"
+  },
+  {
+   "id": "6abea27d4bd93515",
+   "company": "Novartis",
+   "title": "Kisqali® (ribociclib) - Novartis",
+   "summary": "Kisqali® (ribociclib) Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQ3lMX1I1Q29kSzNXZHRvd25lZC14T2M2LXpYV3c4eFVfaEVybUVaUldOVVJqZUFIUDZRcjlMd2V4eXhlMlUwMVN3d1poQ0hWaUFCeFZVZl9yanZBcThYSVVEV25xVEVXbHc?oc=5",
+   "published": "2025-12-24T17:27:33Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-17T12:30:24Z"
   },
   {
    "id": "1633b6d680d62b58",
