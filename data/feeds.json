@@ -42,11 +42,11 @@
   "checked": "2026-12-17T17:31:00Z"
  },
  "Relay Therapeutics": {
-  "feed": "https://ir.relaytx.com/rss/news-releases.xml",
-  "method": "newsroom rss (configured)",
-  "filter": true,
+  "feed": "https://news.google.com/rss/search?q=site%3Arelaytx.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:) (own feed blocked)",
+  "filter": false,
   "sig": "[\"https://ir.relaytx.com/\", \"https://ir.relaytx.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-12-17T17:31:00Z"
+  "checked": "2026-12-17T17:45:21Z"
  },
  "Carrick Therapeutics": {
   "feed": "https://www.carricktherapeutics.com/news-media/press-releases/rss",
@@ -70,11 +70,11 @@
   "checked": "2026-12-17T17:31:00Z"
  },
  "Arvinas": {
-  "feed": "https://ir.arvinas.com/rss/news-releases.xml",
-  "method": "newsroom rss (configured)",
-  "filter": true,
+  "feed": "https://news.google.com/rss/search?q=site%3Aarvinas.com+%28%22vepdegestrant%22+OR+%22Veppanu%22+OR+%22VERITAC%22+OR+%22TACTIVE%22+OR+%22breast%22+OR+%22estrogen+receptor%22+OR+%22ER%2B%22+OR+%22Rigel%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:) (own feed blocked)",
+  "filter": false,
   "sig": "[\"https://ir.arvinas.com/\", \"https://ir.arvinas.com/rss/news-releases.xml\", null, null, [\"vepdegestrant\", \"Veppanu\", \"VERITAC\", \"TACTIVE\", \"breast\", \"estrogen receptor\", \"ER+\", \"Rigel\"]]",
-  "checked": "2026-12-17T17:31:00Z"
+  "checked": "2026-12-17T17:45:21Z"
  },
  "BeOne Medicines (ex-BeiGene)": {
   "feed": "https://news.google.com/rss/search?q=%22BeOne+Medicines%22+%28%22BG-75202%22+OR+%22CDK2%22+OR+%22CDK4%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
