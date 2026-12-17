@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:15:20Z",
+ "updated": "2026-12-17T13:30:29Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -12170,17 +12170,6 @@
    "outlet": "",
    "method": "newsroom rss (configured)",
    "first_seen": null
-  },
-  {
-   "id": "aa503cfe22e77132",
-   "company": "Arvinas",
-   "title": "Development of a Commercial Manufacturing Process for Vepdegestrant, an Orally Bioavailable PROTAC Estrogen Receptor Degrader for the Treatment of Breast Cancer - Arvinas",
-   "summary": "Development of a Commercial Manufacturing Process for Vepdegestrant, an Orally Bioavailable PROTAC Estrogen Receptor Degrader for the Treatment of Breast Cancer Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQUURlZlFUS09YUF9mU2VjM21JV1JMUDhxSnJobU1rbXItc0NLMW5GVkk4NGZiLUZUc0pPekFPNnRnRWNidGNuMnJzNWtsNUh5eC1VcU5CakIxdHhmTDQwVEdmUGhtb1pmRnE2a1BUanRydURpbnNpWGRwVUU3aE55dGVxS1VNTkM0TThYTUlHRXBUWUF3Vng5Rms2bUJ5RXdYcXlZc05ZNVZVblhJbkQ3Nl9jVEtlN2RFWnVKZllScFMzdzI0X2J0TFl0VkZjVHdFSGpnSG5NakdXTVJmckVGdlFvVFpPSjhpTHZ1Q0x0ZjhudUYtb2RHUnoybGVueEdIWm9wSU0zVVF3RGdRQ1RTcjVubnhSM0NNVkQtbUxwMVp1UQ?oc=5",
-   "published": "2025-12-17T13:15:28Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T18:21:53Z"
   }
  ]
 }
