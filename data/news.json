@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:45:20Z",
+ "updated": "2026-12-17T12:00:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10245,6 +10245,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-08T11:45:21Z"
+  },
+  {
+   "id": "5146143c7fc5d3ab",
+   "company": "Pfizer",
+   "title": "FDA Approves Vepdegestrant for ESR1-Mutated ER+/HER2− Advanced Breast Cancer - Targeted Onc",
+   "summary": "FDA Approves Vepdegestrant for ESR1-Mutated ER+/HER2− Advanced Breast Cancer Targeted Onc",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHJBMjFKU0NZVGU2QmUxLVYtZ3BqOW1LNzB1Umh5dE5DbFVIZmhIbkppOXA1aFFmdE9qSDVIUGRiU05ZRlRtaWFCZFptUnp6N2ZCRE9WZTdOOWNibWpRQ2xBQVNRemVLRkt6RVRFal8xaDJxRmFJcXYwQTRiRERrUGRhUFJfNGtIQWttb201TGViVDNydGVHWHk4TGNwTm9TYWtIVmtaZFppQU9DTFNxUjU0YlFYX3k5Z2hWdnZPRQ?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Targeted Onc",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T12:00:27Z"
   },
   {
    "id": "4c4c375109797813",
