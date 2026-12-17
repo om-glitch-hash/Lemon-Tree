@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:15:22Z",
+ "updated": "2026-12-17T16:30:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10676,6 +10676,17 @@
    "first_seen": "2026-12-12T18:15:28Z"
   },
   {
+   "id": "a34ed47f6492d8b7",
+   "company": "Roche",
+   "title": "Untitled - Roche",
+   "summary": "Untitled Roche",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51d2Q2SUZTOVhIZWsyVDBWZmlid1RoSXFSNXBGVFFrR0JSVjJ5MTlIVWxlZUxuSndHbjB0aUFvblNqRW5sMDIxSQ?oc=5",
+   "published": "2026-04-23T07:00:00Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "cfff5001d0059444",
    "company": "Celcuity",
    "title": "0001493152-26-012801 | 10-K | Celcuity - Celcuity",
@@ -11829,17 +11840,6 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T01:31:29Z"
-  },
-  {
-   "id": "a34ed47f6492d8b7",
-   "company": "Roche",
-   "title": "Untitled - Roche",
-   "summary": "Untitled Roche",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSHQtdkt5ZXdUX3BHbklhT3hzSkFsUWRPOEplOGVoM0xoVl9qeWJEOENXRmpxc21oV2RLeVJGUEV1Wk05cDBTX2I0al9BYkZ1Y0lwTjVmNUZpTTYzVjBGYTlqdEg2ZnQyS0RQVzhjVQ?oc=5",
-   "published": "2026-01-29T08:00:00Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "1c1f55cad9d104b7",
