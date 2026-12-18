@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:45:22Z",
+ "updated": "2026-12-18T01:50:35Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4536,6 +4536,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "db5ca8b5518efb90",
+   "company": "AstraZeneca",
+   "title": "Enhertu approved in the EU as adjuvant treatment for patients with residual disease after neoadjuvant treatment for HER2-positive early breast cancer - AstraZeneca",
+   "summary": "Enhertu approved in the EU as adjuvant treatment for patients with residual disease after neoadjuvant treatment for HER2-positive early breast cancer AstraZeneca",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODNMRE1qS3U5ZTFCc193WHREcmFmSjlGeGdLRUxNQjNfYkJyQ1FUSXduMjRmQlp0a1VnT2R3MldvTUNHQjNkWjRaX2tuSU5yZnB2N1JEeFNtNnMtamxFR180bkV0VVV4c2dnei1nSjNwcFlUVXNqUHI1MVlKOEI1eDFnOXEyblZRNVk2UkRCbGdIeEJMbTVUM1l1MmVaUllueXR3eUYzZ1V3aVU?oc=5",
+   "published": "2026-10-27T07:00:00Z",
+   "outlet": "AstraZeneca",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-18T01:50:35Z"
   },
   {
    "id": "f4031b65596e0b4c",
