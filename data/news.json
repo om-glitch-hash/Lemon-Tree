@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:45:24Z",
+ "updated": "2026-12-18T07:58:12Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -598,6 +598,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-18T05:15:23Z"
+  },
+  {
+   "id": "ce0d701ba0d1d950",
+   "company": "Eli Lilly",
+   "title": "PIKALO-2 Tersolisib in PIK3CA+ BC / SABCS 2026 / Lilly HCP - Eli Lilly",
+   "summary": "PIKALO-2 Tersolisib in PIK3CA+ BC / SABCS 2026 / Lilly HCP Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVzZxZWdXU1QtS1BCTFp2cFo4R1VpeUFjTTE5NkZ4Tkk2WENWRkxuOU1jSnlIN25TM3J2a24xbWEzVTVKVTVTTFo4TlI0a1o2M05YLWhpU1ZWN0RIY0NJZ1R4bEVqVUZCVDIySklnUF9XYm5iUFBkUENwMV9neG81STRfTlh4cXJfSXVkYmhtcm1vdDNGN3BzYy13dGMydw?oc=5",
+   "published": "2026-12-17T18:26:03Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-18T07:58:12Z"
   },
   {
    "id": "dcb957f019dc1341",
