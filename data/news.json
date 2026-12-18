@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:15:24Z",
+ "updated": "2026-12-18T21:30:30Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -12995,17 +12995,6 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T18:21:53Z"
-  },
-  {
-   "id": "10aa037f6789c79f",
-   "company": "Sermonix Pharmaceuticals",
-   "title": "Athira Pharma Announces Exclusive License to Lasofoxifene Phase 3 Development Program for Metastatic Breast Cancer Candidate and a Financing for up to $236 Million",
-   "summary": "",
-   "link": "https://sermonixpharma.com/athira-pharma-announces-exclusive-license-to-lasofoxifene-phase-3-development-program-for-metastatic-breast-cancer-candidate-and-a-financing-for-up-to-236-million/",
-   "published": "2025-12-18T21:21:03Z",
-   "outlet": "",
-   "method": "newsroom rss (configured)",
-   "first_seen": null
   }
  ]
 }
