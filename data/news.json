@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:00:33Z",
+ "updated": "2026-12-18T10:15:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4701,6 +4701,17 @@
    "outlet": "GenomeWeb",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T04:00:29Z"
+  },
+  {
+   "id": "6050ef777c3af7d9",
+   "company": "Novartis",
+   "title": "What Novartis (NVS) Said on Its Q3 Earnings Call - TradingView",
+   "summary": "What Novartis (NVS) Said on Its Q3 Earnings Call TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVhMdjJwRUNCcjFsQ0MzNEpLYjV3aVRPRlN6NF83ZmF1WDN2LVJGWUtFMWJSMUJPYlI4QkFPZjUxdXN3Zld1cnUzYlRQcEc1RWFkbE92QlBtQ2Y4RFc2TUtWa0JkaHJfckZVS0RvWElkVDI0MFFEY1FHVlFLS1EtMV9vRVVjOXdGamlheUdJRHNyeFlhdU0wRklTRkpOZi1rTi1kQUZCUFRiM1k?oc=5",
+   "published": "2026-10-27T07:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T10:15:24Z"
   },
   {
    "id": "f4031b65596e0b4c",
