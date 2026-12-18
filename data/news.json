@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:00:29Z",
+ "updated": "2026-12-18T05:15:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "558f82b197153d2b",
+   "company": "Eli Lilly",
+   "title": "The Next Frontier: Strategic Sequencing and Biomarker-Driven Therapy in HR+ Metastatic Breast Cancer - Eli Lilly",
+   "summary": "The Next Frontier: Strategic Sequencing and Biomarker-Driven Therapy in HR+ Metastatic Breast Cancer Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXFrWG9vNTZfbnhYWFU3WGRyOElNd1c4RGFqdnV5ZGpyUXJoUjdtV2hsR05PMWpFbXlDeXJKX0RFbEx3MTQydmJja0lDckJwQmVhaklfeTU3dnMySFV1SEo2WFI2OWdOcTJCcFpQTVR5ZEVOZVpZbmxJWi1LdkRPbg?oc=5",
+   "published": "2026-12-17T20:55:24Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-18T05:15:23Z"
+  },
   {
    "id": "dcb957f019dc1341",
    "company": "BeOne Medicines (ex-BeiGene)",
