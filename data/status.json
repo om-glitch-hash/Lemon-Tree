@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:00:46Z",
+ "updated": "2026-12-18T23:15:33Z",
  "sources": [
   {
    "company": "Celcuity",
@@ -10,7 +10,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -22,7 +22,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -34,7 +34,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -46,7 +46,7 @@
    "items": 6,
    "latest": "2026-12-08T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z"
+   "checked": "2026-12-18T23:15:33Z"
   },
   {
    "company": "Olema Oncology",
@@ -57,7 +57,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -69,7 +69,7 @@
    "items": 1,
    "latest": "2026-12-09T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z"
+   "checked": "2026-12-18T23:15:33Z"
   },
   {
    "company": "AstraZeneca",
@@ -80,7 +80,7 @@
    "items": 3,
    "latest": "2026-09-11T20:15:00Z",
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z"
+   "checked": "2026-12-18T23:15:33Z"
   },
   {
    "company": "Pfizer",
@@ -91,7 +91,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -103,7 +103,7 @@
    "items": 2,
    "latest": "2026-12-09T13:05:00Z",
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z"
+   "checked": "2026-12-18T23:15:33Z"
   },
   {
    "company": "Arvinas",
@@ -114,7 +114,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -126,7 +126,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -138,7 +138,7 @@
    "items": 1,
    "latest": "2026-01-09T19:12:42Z",
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z"
+   "checked": "2026-12-18T23:15:33Z"
   },
   {
    "company": "Relay Therapeutics",
@@ -149,7 +149,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -161,7 +161,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z"
+   "checked": "2026-12-18T23:15:33Z"
   },
   {
    "company": "Novartis",
@@ -172,7 +172,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -184,7 +184,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -196,18 +196,19 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z"
+   "checked": "2026-12-18T23:15:33Z"
   },
   {
    "company": "Totus Medicines",
    "site": "https://www.totusmedicines.com/news",
-   "feed": "https://www.totusmedicines.com/news",
-   "method": "newsroom page (scraped)",
-   "ok": true,
-   "items": 7,
-   "latest": "2026-12-10T12:00:00Z",
+   "feed": "https://news.google.com/rss/search?q=%22Totus+Medicines%22&hl=en-US&gl=US&ceid=US:en",
+   "method": "news search (newsroom not indexed)",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z"
+   "checked": "2026-12-18T23:15:33Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "GenSci (Changchun GeneScience)",
@@ -218,7 +219,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -230,7 +231,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-18T23:00:46Z",
+   "checked": "2026-12-18T23:15:33Z",
    "error": "feed unreachable or empty"
   }
  ],
