@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:00:31Z",
+ "updated": "2026-12-18T13:15:26Z",
  "assets": {
   "Gedatolisib": {
    "company": "Celcuity",
@@ -9,7 +9,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Imlunestrant": {
    "company": "Eli Lilly",
@@ -19,7 +19,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Tersolisib": {
    "company": "Eli Lilly",
@@ -30,7 +30,7 @@
    ],
    "ok": true,
    "count": 11,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Giredestrant": {
    "company": "Roche",
@@ -40,7 +40,7 @@
    ],
    "ok": true,
    "count": 32,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Inavolisib": {
    "company": "Roche",
@@ -50,7 +50,7 @@
    ],
    "ok": true,
    "count": 37,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "GDC-4198": {
    "company": "Roche",
@@ -61,7 +61,7 @@
    ],
    "ok": true,
    "count": 5,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Palazestrant": {
    "company": "Olema Oncology",
@@ -71,7 +71,7 @@
    ],
    "ok": true,
    "count": 6,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "OP-3136": {
    "company": "Olema Oncology",
@@ -80,7 +80,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Elacestrant": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -90,7 +90,7 @@
    ],
    "ok": true,
    "count": 43,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "MEN2312": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -99,7 +99,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Camizestrant": {
    "company": "AstraZeneca",
@@ -109,7 +109,7 @@
    ],
    "ok": true,
    "count": 24,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Vepdegestrant": {
    "company": "Pfizer / Arvinas / Rigel",
@@ -120,7 +120,7 @@
    ],
    "ok": true,
    "count": 26,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Atirmociclib": {
    "company": "Pfizer",
@@ -130,7 +130,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Tegtociclib": {
    "company": "Pfizer",
@@ -140,7 +140,7 @@
    ],
    "ok": true,
    "count": 4,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Prifetrastat": {
    "company": "Pfizer",
@@ -150,7 +150,7 @@
    ],
    "ok": true,
    "count": 12,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Lasofoxifene": {
    "company": "LeonaBio / Sermonix",
@@ -159,7 +159,7 @@
    ],
    "ok": true,
    "count": 9,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Zovegalisib": {
    "company": "Relay Therapeutics",
@@ -169,7 +169,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "JS105": {
    "company": "Junshi Biosciences",
@@ -179,7 +179,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "SNV4818": {
    "company": "Novartis",
@@ -188,7 +188,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "ECI830": {
    "company": "Novartis",
@@ -197,7 +197,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "ARTS-021": {
    "company": "Avenzo Therapeutics",
@@ -208,7 +208,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "Samuraciclib": {
    "company": "Carrick Therapeutics",
@@ -218,7 +218,7 @@
    ],
    "ok": true,
    "count": 8,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "TOS-358": {
    "company": "Totus Medicines",
@@ -227,7 +227,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "GenSci145": {
    "company": "GenSci",
@@ -236,7 +236,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   },
   "BG-75202": {
    "company": "BeOne Medicines",
@@ -245,7 +245,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-18T13:00:31Z"
+   "checked": "2026-12-18T13:15:26Z"
   }
  },
  "trials": {
@@ -1089,7 +1089,7 @@
    "start": "2024-07-19",
    "primary_completion": "2028-10",
    "first_posted": "2024-09-19",
-   "last_update": "2026-11-18",
+   "last_update": "2026-12-18",
    "enrollment": 64,
    "first_seen": null,
    "changed": null,
@@ -1733,7 +1733,7 @@
    "start": "2025-09-09",
    "primary_completion": "2028-08-01",
    "first_posted": "2025-07-08",
-   "last_update": "2026-11-23",
+   "last_update": "2026-12-18",
    "enrollment": 120,
    "first_seen": null,
    "changed": "2026-11-23T13:54:36Z",
@@ -2757,7 +2757,7 @@
    "start": "2023-06-07",
    "primary_completion": "2027-10-20",
    "first_posted": "2022-12-12",
-   "last_update": "2026-11-23",
+   "last_update": "2026-12-18",
    "enrollment": 420,
    "first_seen": null,
    "changed": "2026-11-23T13:54:36Z",
@@ -4153,7 +4153,7 @@
    "start": "2026-03-25",
    "primary_completion": "2027-07",
    "first_posted": "2026-03-12",
-   "last_update": "2026-05-22",
+   "last_update": "2026-12-18",
    "enrollment": 30,
    "first_seen": null,
    "changed": null,
@@ -4167,20 +4167,26 @@
    "nct": "NCT07873827",
    "title": "KATALYST-HEME-01: Study of the KAT6 Inhibitor MEN2312 in Heme Malignancies",
    "acronym": "",
-   "status": "Not yet recruiting",
+   "status": "Recruiting",
    "phase": "Ph1/Ph2",
    "sponsor": "Stemline Therapeutics, Inc.",
    "conditions": [
     "Hematological Malignancy"
    ],
-   "start": "2026-10-30",
+   "start": "2026-12-02",
    "primary_completion": "2028-05-12",
    "first_posted": "2026-10-14",
-   "last_update": "2026-10-14",
+   "last_update": "2026-12-18",
    "enrollment": 115,
    "first_seen": null,
-   "changed": null,
-   "events": [],
+   "changed": "2026-12-18T13:15:26Z",
+   "events": [
+    {
+     "date": "2026-12-18T13:15:26Z",
+     "type": "status",
+     "text": "Status: Not yet recruiting → Recruiting"
+    }
+   ],
    "assets": [
     "MEN2312"
    ],
