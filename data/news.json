@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:00:30Z",
+ "updated": "2026-12-19T22:15:22Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1841,6 +1841,17 @@
    "outlet": "Quiver Quantitative",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T01:31:29Z"
+  },
+  {
+   "id": "c03fb1ac4fef116a",
+   "company": "Olema Oncology",
+   "title": "Better medicines for breast cancer and beyond – Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium - Olema Oncology",
+   "summary": "Better medicines for breast cancer and beyond – Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium Olema Oncology",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0hOY0xER2VjMkprRWVRWERNVmtoTG5GSlFLcnVWS1ZUejQtNFNKTzRYNHUzLTlDWG5BR1ZWY0JaaThGTjRQYXc5OGtRcE1oTnVhRzVuNWgwWEdZc0F6ci1mWXpXQmR0VWxVRHNlRlo2eHNMUGNSdkFVY203Wm45am5EQVFmV0N0TDZZZGRwRTBHY3psODJmWlBmRndBMld4dFFSYjk4OVIyNS1ZNTlTUw?oc=5",
+   "published": "2026-12-08T17:00:36Z",
+   "outlet": "Olema Oncology",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-19T22:15:22Z"
   },
   {
    "id": "8d11cb4b793b6e45",
@@ -4692,17 +4703,6 @@
    "first_seen": "2026-11-26T02:55:45Z"
   },
   {
-   "id": "c06c3422be1d6989",
-   "company": "Arvinas",
-   "title": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update - Arvinas",
-   "summary": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEttYko5eWNNRzZBT1ZSSTRXZkpfNUFNSHYycTdrbm5Xa2lqRWNzNXpnc2tkSzkyOHh0MzFldVpXdlFIekxFck9aTnFRdGVDc1Y5UXYtb1NFeEV3RDNfY3lVeXJCX2wyN2V3WHdfUlhGSVlfbklNUUk3VUNPNHNUZXAtRENfUmVUSkpLc1d4QktGYkNHdjBCRVRWRlFBOHVXOVJ5RExPQ1hRUjA2S2oyMTBTZkJqUQ?oc=5",
-   "published": "2026-11-15T15:20:22Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-12-17T22:30:22Z"
-  },
-  {
    "id": "af395a21e0eceab2",
    "company": "Eli Lilly",
    "title": "EMERALD & EMBER-3 Efficacy and Safety - Eli Lilly",
@@ -5207,6 +5207,17 @@
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-20T00:21:15Z"
+  },
+  {
+   "id": "c06c3422be1d6989",
+   "company": "Arvinas",
+   "title": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update - Arvinas",
+   "summary": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEttYko5eWNNRzZBT1ZSSTRXZkpfNUFNSHYycTdrbm5Xa2lqRWNzNXpnc2tkSzkyOHh0MzFldVpXdlFIekxFck9aTnFRdGVDc1Y5UXYtb1NFeEV3RDNfY3lVeXJCX2wyN2V3WHdfUlhGSVlfbklNUUk3VUNPNHNUZXAtRENfUmVUSkpLc1d4QktGYkNHdjBCRVRWRlFBOHVXOVJ5RExPQ1hRUjA2S2oyMTBTZkJqUQ?oc=5",
+   "published": "2026-11-03T08:00:00Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-17T22:30:22Z"
   },
   {
    "id": "931da9aa88554a32",
