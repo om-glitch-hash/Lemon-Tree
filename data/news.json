@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:45:27Z",
+ "updated": "2026-12-19T21:00:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -719,6 +719,17 @@
    "outlet": "Investing.com UK",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T14:45:22Z"
+  },
+  {
+   "id": "674d0396834cfd87",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics CEO Sanjiv Patel sells $3.2M in company stock - Investing.com UK",
+   "summary": "Relay Therapeutics CEO Sanjiv Patel sells $3.2M in company stock Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTV3dl80UkFsUkVHdzh6eTV6N2w5SXN6MC1ScEYzeGFPMHQyaHl5MXVRMnEwOFgzYi1YN29mM2NGVFZkOFNWU2dWdXd2U19NOFkxamFOQktlZTVaZTd3eXdkandReXFhMlB6LWQ2dVpJUzI3ajZlMGJoRHU5eFJadXVFcDJHcU10RnBGTy1INkJqTHdzNWdublVteWpXRHppOFhjOFhpS2puaDF4YzF6TzhaXzZ5YXlNWGhZbF8wRUo?oc=5",
+   "published": "2026-12-18T07:22:00Z",
+   "outlet": "Investing.com UK",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-19T21:00:28Z"
   },
   {
    "id": "c9b64da6d99e2cce",
