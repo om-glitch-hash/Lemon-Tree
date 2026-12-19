@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:41:12Z",
+ "updated": "2026-12-19T02:45:34Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -11851,6 +11851,17 @@
    "outlet": "Business Wire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T04:00:29Z"
+  },
+  {
+   "id": "4202fb0ae1229ba9",
+   "company": "Novartis",
+   "title": "Updated: Novartis adds fuel to breast cancer drug race in $2B upfront buy of next-gen PI3Kα inhibitor - Endpoints News",
+   "summary": "Updated: Novartis adds fuel to breast cancer drug race in $2B upfront buy of next-gen PI3Kα inhibitor Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdGpzRzMya2NCa3N3b2VYODQ3aEhZOF95ODZ2WnYwZnRNLWtlMGNvRU9RcnBISWxGQnJWVm1MZHlXeHlQeVR0VHNIZ2RXUzF5RC1nVWY4LUlEaEYxZU5EZ1IxT3FVMS1kcHBmYzlZTXR4cnV6dEZDejFveTczQ2VvN2VpWjB2ZS14cy1BaFZVQnFCRk44VXFqSjBkM2hILTdBVk5QQnZob2o?oc=5",
+   "published": "2026-03-20T07:00:00Z",
+   "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T02:45:34Z"
   },
   {
    "id": "c6b77400c0295169",
