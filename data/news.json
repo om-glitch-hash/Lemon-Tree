@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:30:25Z",
+ "updated": "2026-12-19T02:41:12Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -642,6 +642,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T22:32:30Z"
+  },
+  {
+   "id": "21d6645252bf1a92",
+   "company": "Novartis",
+   "title": "Brazil’s CONITEC Favors Kisqali in Early-stage HR+/HER2-, N+ High-risk Breast Cancer - NAVLIN DAILY",
+   "summary": "Brazil’s CONITEC Favors Kisqali in Early-stage HR+/HER2-, N+ High-risk Breast Cancer NAVLIN DAILY",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQjdUSlR2amQ5M0ZudjBCSGdPV3NXcGltZzFLUW5MWkNHTGR1YkR2YjRncDFqRzVYWXRSOTFXWHo0UDE5THVGOGJuOGpZQUNhQnVBQWdtOFBNZGFCNVE3QjVZUHlaOVRyUmcySFRBNld1VHBTZjh1SjVHcklCWjFaN053TkN2Tk1ZM1VfMEM3MEFqczhfS3oxNXVwZldrOGhpREgtMm1iTXM1bGlESUg2ODhGOTRXYlgwUXZrUVNWMA?oc=5",
+   "published": "2026-12-16T19:34:45Z",
+   "outlet": "NAVLIN DAILY",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T02:41:12Z"
   },
   {
    "id": "8d677bcc646a96b3",
