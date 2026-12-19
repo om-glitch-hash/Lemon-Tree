@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:30:36Z",
+ "updated": "2026-12-19T23:45:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1313,6 +1313,17 @@
    "outlet": "www.marketscreener.com",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
+  },
+  {
+   "id": "fe08f9a57588bdb6",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting - marketscreener.com",
+   "summary": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYWYtVGRIVkFiOVBUblA3aW5VTlpCV2VsUmZaeURBUjJUem42b091YmZmZDRYMlpsTWRhclNOcHRVRkpCUm5Ob1d5Qk1KYUVXeUdxR180SHA4WU91X0NPenRyWHg4empGbzJheHVVYmtnVTNCYjF2TTFqRmFPSldIc1hxOEoxekQzSkFqOVZKbWJMTm5HeUZjX0NUV1loMWIxdlotekhBcjFXS3BfdU5ROFVfMTlIUEg2ZWo2VzQtZVZFZW5RdzJ6a3NkdEtkR1Vkd2dhLW16YjNwaHh0emQyaHhwa3JocWlq?oc=5",
+   "published": "2026-12-14T21:00:08Z",
+   "outlet": "marketscreener.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-19T23:45:23Z"
   },
   {
    "id": "5496fc97f2bdf644",
