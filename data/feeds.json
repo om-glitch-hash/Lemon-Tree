@@ -67,7 +67,7 @@
   "method": "newsroom via Google News (site:)",
   "filter": false,
   "sig": "[\"https://www.pfizer.com/newsroom/press-releases\", null, {\"url\": \"https://www.pfizer.com/newsroom/press-releases\", \"pattern\": \"press-release-detail/\"}, null, [\"vepdegestrant\", \"Veppanu\", \"atirmociclib\", \"tegtociclib\", \"prifetrastat\", \"PF-07220060\", \"PF-07104091\", \"PF-07248144\", \"CDK4\", \"CDK2\", \"KAT6\", \"breast\"]]",
-  "checked": "2026-12-19T02:41:12Z"
+  "checked": "2026-12-19T08:37:04Z"
  },
  "Arvinas": {
   "feed": "https://news.google.com/rss/search?q=site%3Aarvinas.com+%28%22vepdegestrant%22+OR+%22Veppanu%22+OR+%22VERITAC%22+OR+%22TACTIVE%22+OR+%22breast%22+OR+%22estrogen+receptor%22+OR+%22ER%2B%22+OR+%22Rigel%22%29&hl=en-US&gl=US&ceid=US:en",
