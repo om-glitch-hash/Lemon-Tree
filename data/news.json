@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:00:29Z",
+ "updated": "2026-12-19T19:15:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -699,6 +699,17 @@
    "first_seen": "2026-12-19T13:15:45Z"
   },
   {
+   "id": "1f155fe81caa0609",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics CFO sells $967,914 in common stock - Investing.com",
+   "summary": "Relay Therapeutics CFO sells $967,914 in common stock Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1lManMzS3NUTlRMbndJOHBrRFBCWFJTUHdkdlFJeFhDOE43cEpsYWU1YTM1WEZoTnpyY2VRcmhIMVRNMUpSYk05SFZHYkJhR1FFT2JiazBiSTM2SEJmenF1U1JYd09QQ293V19WMVE0U3h5ZnpWUjVUa0Fmc0lQNVZIVXJSaS1lYWJHbmV2ZDVLVW9nbGJVU0ZBUmdJb0FYTGRLckxTTUl3SlBPeG5rLWNkVFc3dm8?oc=5",
+   "published": "2026-12-18T07:31:30Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-19T19:15:23Z"
+  },
+  {
    "id": "3cebf25760331def",
    "company": "Relay Therapeutics",
    "title": "Form 4 Relay Therapeutics Inc: Sanjiv Patel (Director, President and CEO) For: 15 December - Investing.com UK",
@@ -1027,6 +1038,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
+  },
+  {
+   "id": "3d881e4ea9815879",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Soars 16% on 75% Response Rate and Accelerated FDA Approval Path - Yahoo Finance",
+   "summary": "Relay Therapeutics Soars 16% on 75% Response Rate and Accelerated FDA Approval Path Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHBFdkxtX3JKTHJTclFjemt1a0Z4dDdUZjd5bmJBMG9YTGNDNEZMYmFwcEhvLWROTjlteXdtLTdlLXJndUpzMjhGZGpMZHJGZVVfQjkxLVVRNlNZV3NGa2dGMlhfMk1aeHN6b1JaTjdiN1dvc21obUZzMUhBdzhaVWwzWlo3dlNOV1NQQ2FGVzg0b1ItYVE?oc=5",
+   "published": "2026-12-15T16:54:43Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-19T19:15:23Z"
   },
   {
    "id": "1e8f161ab13ab1ab",
