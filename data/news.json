@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:15:21Z",
+ "updated": "2026-12-19T21:30:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4692,6 +4692,17 @@
    "first_seen": "2026-11-26T02:55:45Z"
   },
   {
+   "id": "c06c3422be1d6989",
+   "company": "Arvinas",
+   "title": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update - Arvinas",
+   "summary": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEttYko5eWNNRzZBT1ZSSTRXZkpfNUFNSHYycTdrbm5Xa2lqRWNzNXpnc2tkSzkyOHh0MzFldVpXdlFIekxFck9aTnFRdGVDc1Y5UXYtb1NFeEV3RDNfY3lVeXJCX2wyN2V3WHdfUlhGSVlfbklNUUk3VUNPNHNUZXAtRENfUmVUSkpLc1d4QktGYkNHdjBCRVRWRlFBOHVXOVJ5RExPQ1hRUjA2S2oyMTBTZkJqUQ?oc=5",
+   "published": "2026-11-15T15:20:22Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-17T22:30:22Z"
+  },
+  {
    "id": "af395a21e0eceab2",
    "company": "Eli Lilly",
    "title": "EMERALD & EMBER-3 Efficacy and Safety - Eli Lilly",
@@ -5229,17 +5240,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T01:31:29Z"
-  },
-  {
-   "id": "c06c3422be1d6989",
-   "company": "Arvinas",
-   "title": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update - Arvinas",
-   "summary": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEttYko5eWNNRzZBT1ZSSTRXZkpfNUFNSHYycTdrbm5Xa2lqRWNzNXpnc2tkSzkyOHh0MzFldVpXdlFIekxFck9aTnFRdGVDc1Y5UXYtb1NFeEV3RDNfY3lVeXJCX2wyN2V3WHdfUlhGSVlfbklNUUk3VUNPNHNUZXAtRENfUmVUSkpLc1d4QktGYkNHdjBCRVRWRlFBOHVXOVJ5RExPQ1hRUjA2S2oyMTBTZkJqUQ?oc=5",
-   "published": "2026-11-03T08:00:00Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-12-17T22:30:22Z"
   },
   {
    "id": "a204d8d7bc234eff",
