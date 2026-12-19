@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:45:24Z",
+ "updated": "2026-12-19T19:00:29Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -708,6 +708,17 @@
    "outlet": "Investing.com UK",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T14:45:22Z"
+  },
+  {
+   "id": "c9b64da6d99e2cce",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics CFO sells $967,914 in common stock By Investing.com - Investing.com Canada",
+   "summary": "Relay Therapeutics CFO sells $967,914 in common stock By Investing.com Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3c1QnpjY2QtdGZ1Ry1SdWFIS0hXMzVzYlhNaldMTDRDWTdpYmNxR0N0WGItaW5pd3pVTmFmY3JvWlEwdU43QVk5NHo0bjdJWjVqS291QXU1RDhFbFdLLW1PaUFFWWRCZHJwRUhDUWIySlRXbXBtSG9SNzFCU09WcmdQd2U3WlU1aUltd0VCdW94c2dldENPQ0thUkZ4QXhRMjNFa3BjdEFjWFRLM2xEUTVn?oc=5",
+   "published": "2026-12-18T07:20:19Z",
+   "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-19T19:00:29Z"
   },
   {
    "id": "31a88086b3875ed0",
