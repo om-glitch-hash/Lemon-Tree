@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:45:28Z",
+ "updated": "2026-12-19T00:50:25Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -12731,6 +12731,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-08T03:45:17Z"
+  },
+  {
+   "id": "2bfcbbe1b30e8303",
+   "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
+   "title": "LeonaBio, Inc. (LONA) stock price, news, quote and history - Yahoo Finance Singapore",
+   "summary": "LeonaBio, Inc. (LONA) stock price, news, quote and history Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DUThlOWpJSkY5RTkwZFlnRnM0NWFubzRjSnVDMHBfQ0VUV29wODV6TGxySkN1aVdRWkZOcmxSaHVrWXRSR1d6UEFJY2loNnM4MVE?oc=5",
+   "published": "2026-01-15T10:15:57Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-19T00:50:25Z"
   },
   {
    "id": "e2248e0ea0f52c59",
