@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:30:35Z",
+ "updated": "2026-12-19T13:37:29Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -655,6 +655,17 @@
    "first_seen": "2026-12-19T13:15:45Z"
   },
   {
+   "id": "19a316374e1c9b2d",
+   "company": "Relay Therapeutics",
+   "title": "Form 4 Relay Therapeutics Inc: Peter Rahmer (Officer) For: 17 December - Investing.com India",
+   "summary": "Form 4 Relay Therapeutics Inc: Peter Rahmer (Officer) For: 17 December Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd29MVE1Fb1VtVjhaVG9DakctNzZhWmZWV2ZjSVdPaUYyN3NTYWVfMGRmOHgySjVsdENWYVVyUzctQ25aR2R3OUlwcXB3N3ZGeWdrZHBfSEZTZ25NOWhBVDhvLThfRUdtcWMtZ3pzQmlzSXM0clZsRzRiSnVWX0JIUzNqRW94TUQ1ZXdreFJIT215ODlla01qcVVzZUVSbEpLanEtZHBuTVlZYU1DVG9jaEU1aEl5dUFaYmRkcHhVbnR6ZFZj?oc=5",
+   "published": "2026-12-18T07:56:00Z",
+   "outlet": "Investing.com India",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-19T13:37:29Z"
+  },
+  {
    "id": "a5580fc3b52b317e",
    "company": "Relay Therapeutics",
    "title": "Form 4 Relay Therapeutics Inc: Thomas Catinazzo (CFO) For: 15 December - Investing.com India",
@@ -1084,6 +1095,17 @@
    "first_seen": "2026-12-19T13:15:45Z"
   },
   {
+   "id": "6a3a6b86b34d5ba0",
+   "company": "Relay Therapeutics",
+   "title": "Relay targets accelerated US approval for zovegalisib - The Pharma Letter",
+   "summary": "Relay targets accelerated US approval for zovegalisib The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjFmendJMDBVOEIyQmgxR2Fqa1l0UThjejN0WWFXWGNRcU9DSWRtaEhkSjgybWU2bG5jOXAtMmtHZDJxNnVpZkJXLXlETVVjcmJfeUF5MnZmLXlXVkpETFBQSm5BSjZlaC02VkRuR2l0SWQ0SkU1WmZlNVdFR1BWREVOTHBWd0YtVVhWOWZWOGIwbG9CZzJhZkE0aDE4WjA?oc=5",
+   "published": "2026-12-15T11:10:01Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-19T13:37:29Z"
+  },
+  {
    "id": "9276e23600735ea5",
    "company": "Novartis",
    "title": "Novartis receives FDA approval for Khondaya® (ianalumab), first targeted treatment for Sjögren's disease - Novartis",
@@ -1242,8 +1264,8 @@
    "company": "Novartis",
    "title": "Novartis Breast Cancer Drug Revoked By EPO - Law360",
    "summary": "Novartis Breast Cancer Drug Revoked By EPO Law360",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXFIdWttbW9CcWRIVnNlUXY5Z280eEdmc2otZWJxQmtSU0s5cDk2bUZhQ2VDMlYyRjJNNC1lV0dEWnhwNDI5YTcxY2RJMmkyazNyVUJCY0FXS3E0a3pOdjdHY3JWbjF2LVNLVVhBRklrbm90dnBuYVNOdlUxMEJDUzg1NERKdENneGfSAVZBVV95cUxQS2xHSHVrVkVoMUU0d3RUY3ZVcDNPV0lFa2ZMRUlxRFUwRnVNLTY3S044UXlBc0pNMHBMODA2R1NoMTlFTUR6OThTOGdIS2dWU0dYRkN3QQ?oc=5",
-   "published": "2026-12-14T19:13:57Z",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLbEdIdWtWRWgxRTR3dFRjdlVwM09XSUVrZkxFSXFEVTBGdU0tNjdLTjhReUFzSk0wcEw4MDZHU2gxOUVNRHo5OFM4Z0hLZ1ZTR1hGQ3dB0gFWQVVfeXFMUEtsR0h1a1ZFaDFFNHd0VGN2VXAzT1dJRWtmTEVJcURVMEZ1TS02N0tOOFF5QXNKTTBwTDgwNkdTaDE5RU1Eejk4UzhnSEtnVlNHWEZDd0E?oc=5",
+   "published": "2026-12-14T19:13:00Z",
    "outlet": "Law360",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T04:00:29Z"
