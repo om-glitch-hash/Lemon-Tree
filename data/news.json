@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:00:33Z",
+ "updated": "2026-12-20T06:15:20Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -8850,6 +8850,17 @@
    "first_seen": "2026-12-18T04:00:29Z"
   },
   {
+   "id": "77b7c537b13db514",
+   "company": "Novartis",
+   "title": "Novartis drops Phase 2 radioligand therapy - European Biotechnology Magazine",
+   "summary": "Novartis drops Phase 2 radioligand therapy European Biotechnology Magazine",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGVrcHVlcXJ5ZFNMRTlkWUlocmg3dWwtWHpKS2t1UkN6bk1SbkNfckJ1Zkxfbml4VlBYbzlabU45Mmt2ckxUakV2TkV3S1BJdTVHdnlvWGNQU0k5bFJYYjFCUG9tcXBoVFZaRVI5QmtCWm9hOHd3RUx5NEhTN1dPeURXUXF3QklhMDBQanpLN1U2aTZk?oc=5",
+   "published": "2026-07-22T07:00:00Z",
+   "outlet": "European Biotechnology Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-20T06:15:20Z"
+  },
+  {
    "id": "b74c9e70369a5f6e",
    "company": "Novartis",
    "title": "Novartis drops phase 2 radioligand therapy, but CEO’s commitment to modality ‘unchanged’ - Fierce Biotech",
@@ -12335,6 +12346,17 @@
    "outlet": "Pharmacy Times",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-12T18:15:28Z"
+  },
+  {
+   "id": "d9aed2d2965e644e",
+   "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
+   "title": "LeonaBio Reports Full Year 2025 Financial Results and Provides Business Update - Yahoo Finance",
+   "summary": "LeonaBio Reports Full Year 2025 Financial Results and Provides Business Update Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM1V4WFZ3enJOYTliRTREUW9XbUNBMmd1czRFZXYwQkpYczU1TzkwYi1zV2twcE11NnhEd250WlJ6cEM4bTVrcGJCRkxwSUNESXRQVkNuaE1Jb0g4MnFCRldpLUM3RHZMdHNtQW1FelBESDh0LTJ3ZjNQSjNLZ1FFWlpLN0xJYUY2MFV3Ym5FSmljeUYtcWFDUEMxWi1jU2lxUUtrUXpldGw?oc=5",
+   "published": "2026-03-26T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-20T06:15:20Z"
   },
   {
    "id": "3f490776ee26e71b",
