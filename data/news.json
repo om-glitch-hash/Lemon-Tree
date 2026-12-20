@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:15:23Z",
+ "updated": "2026-12-20T14:30:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2611,6 +2611,17 @@
    "outlet": "R&D World",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T19:36:47Z"
+  },
+  {
+   "id": "ff52b8ef0cf046b8",
+   "company": "Pfizer",
+   "title": "Korea expands Ibrance approval to HR-positive, HER2-positive advanced breast cancer - Korea Biomedical Review",
+   "summary": "Korea expands Ibrance approval to HR-positive, HER2-positive advanced breast cancer Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12WEN2X2NMSlpfR2VWYi1Qcl9WWkwxZldSbkpKcGtlRTFydjJEZUhBeGNGZkcxNUt1ak1JOEc4dmJiYWRyaTJCeDRUTVBaRWFsN2xDVU54R0JOVjVRbDFTTE12dnZNU0l1NGVpMUFB0gFyQVVfeXFMTnFRVWNzUDJxcG1reEFGMUI3SFdkUFlucERvS0RHbkJwSEhhckZ4Y0IyUTBOdFRuUFI2SlhNNTlXb2RiREdwWGN0QVZrdElqcDB1ejZfRTRrdzZ3RW9INjAzOFMyMldIQUNQMl9Ea3ZWaDVn?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Korea Biomedical Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-20T14:30:27Z"
   },
   {
    "id": "c40bcd9bb2cae134",
