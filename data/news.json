@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:00:27Z",
+ "updated": "2026-12-20T01:15:20Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2056,8 +2056,8 @@
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next - TradingView",
    "summary": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-   "published": "2026-12-07T02:46:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb2JJUm1hVUhwc054eGV4VWd1eWU4YXpUc0lvMDg4NjJDcFdUeTBHVmtWb2tqaXJBT1lvMFlPUzc4ODcwQUNkenkwcEc1Z3BOVUtXeXEwQm1XZTNXejhYLUE4MEJrRzUtRWV0VVNqRVRlTEYzQm1ob1JieVZVLUVPODlpaDBGaGRHWVhXeVNJRllUR2xFT0VXc0Z0b3haQnh5d1hkRy00MWd5a2VFLUpLcXhDTXJQNXpBSzFmZWFlWTZQMWJjQlNXSUZtOGZSbXJwNEczTkFsZGNxQU1pTnk0akZlT1VDLTJBcHludlJYNXI3TkFBU05VMW9lTnBmLVhLUlRhQnJjTQ?oc=5",
+   "published": "2026-12-07T02:46:43Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
@@ -4725,6 +4725,17 @@
    "first_seen": "2026-11-26T02:55:45Z"
   },
   {
+   "id": "c06c3422be1d6989",
+   "company": "Arvinas",
+   "title": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update - Arvinas",
+   "summary": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEttYko5eWNNRzZBT1ZSSTRXZkpfNUFNSHYycTdrbm5Xa2lqRWNzNXpnc2tkSzkyOHh0MzFldVpXdlFIekxFck9aTnFRdGVDc1Y5UXYtb1NFeEV3RDNfY3lVeXJCX2wyN2V3WHdfUlhGSVlfbklNUUk3VUNPNHNUZXAtRENfUmVUSkpLc1d4QktGYkNHdjBCRVRWRlFBOHVXOVJ5RExPQ1hRUjA2S2oyMTBTZkJqUQ?oc=5",
+   "published": "2026-11-15T15:20:22Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-17T22:30:22Z"
+  },
+  {
    "id": "af395a21e0eceab2",
    "company": "Eli Lilly",
    "title": "EMERALD & EMBER-3 Efficacy and Safety - Eli Lilly",
@@ -5229,17 +5240,6 @@
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-20T00:21:15Z"
-  },
-  {
-   "id": "c06c3422be1d6989",
-   "company": "Arvinas",
-   "title": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update - Arvinas",
-   "summary": "Arvinas Reports Third Quarter 2026 Financial Results and Provides Corporate Update Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEttYko5eWNNRzZBT1ZSSTRXZkpfNUFNSHYycTdrbm5Xa2lqRWNzNXpnc2tkSzkyOHh0MzFldVpXdlFIekxFck9aTnFRdGVDc1Y5UXYtb1NFeEV3RDNfY3lVeXJCX2wyN2V3WHdfUlhGSVlfbklNUUk3VUNPNHNUZXAtRENfUmVUSkpLc1d4QktGYkNHdjBCRVRWRlFBOHVXOVJ5RExPQ1hRUjA2S2oyMTBTZkJqUQ?oc=5",
-   "published": "2026-11-03T08:00:00Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-12-17T22:30:22Z"
   },
   {
    "id": "931da9aa88554a32",
@@ -5944,6 +5944,17 @@
    "outlet": "Olema Oncology",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-05T15:34:16Z"
+  },
+  {
+   "id": "1fe45e3e5d697e79",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Big Pharma Is Pouring Billions Into a New Class of ‘Protein Degrader’ Drugs - WSJ",
+   "summary": "Big Pharma Is Pouring Billions Into a New Class of ‘Protein Degrader’ Drugs WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRTZMMllPeVZwR1Zjc1hJYkR1aTFBa0ZraHczeENJVU9DNFRKa0oxVFozd0h3V3FGNDFTWEdiYXJKd1FxQjJKNUxsTlNLQ200OXNqaWRiS09FYlVjSHd1a0JXYUVyajFSWDJrMmNOTGRVOFRLa0xOMHB6Y1VGR183cUdZRV9JYW9zSHJaVEFtVlFmNVRNVUhNajQ1aldsU0J4Uy1WRDFhcnVvYjljdUs0b1RKMU5hb0k?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-20T01:15:20Z"
   },
   {
    "id": "6e8ca31d3fd5f8b2",
