@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:15:21Z",
+ "updated": "2026-12-21T19:30:28Z",
  "assets": {
   "Gedatolisib": {
    "company": "Celcuity",
@@ -9,7 +9,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Imlunestrant": {
    "company": "Eli Lilly",
@@ -19,7 +19,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Tersolisib": {
    "company": "Eli Lilly",
@@ -30,7 +30,7 @@
    ],
    "ok": true,
    "count": 11,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Giredestrant": {
    "company": "Roche",
@@ -40,7 +40,7 @@
    ],
    "ok": true,
    "count": 32,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Inavolisib": {
    "company": "Roche",
@@ -50,7 +50,7 @@
    ],
    "ok": true,
    "count": 37,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "GDC-4198": {
    "company": "Roche",
@@ -61,7 +61,7 @@
    ],
    "ok": true,
    "count": 5,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Palazestrant": {
    "company": "Olema Oncology",
@@ -71,7 +71,7 @@
    ],
    "ok": true,
    "count": 6,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "OP-3136": {
    "company": "Olema Oncology",
@@ -80,7 +80,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Elacestrant": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -90,7 +90,7 @@
    ],
    "ok": true,
    "count": 43,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "MEN2312": {
    "company": "Menarini Group / Stemline Therapeutics",
@@ -99,7 +99,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Camizestrant": {
    "company": "AstraZeneca",
@@ -109,7 +109,7 @@
    ],
    "ok": true,
    "count": 24,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Vepdegestrant": {
    "company": "Pfizer / Arvinas / Rigel",
@@ -120,7 +120,7 @@
    ],
    "ok": true,
    "count": 26,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Atirmociclib": {
    "company": "Pfizer",
@@ -130,7 +130,7 @@
    ],
    "ok": true,
    "count": 22,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Tegtociclib": {
    "company": "Pfizer",
@@ -140,7 +140,7 @@
    ],
    "ok": true,
    "count": 4,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Prifetrastat": {
    "company": "Pfizer",
@@ -150,7 +150,7 @@
    ],
    "ok": true,
    "count": 12,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Lasofoxifene": {
    "company": "LeonaBio / Sermonix",
@@ -159,7 +159,7 @@
    ],
    "ok": true,
    "count": 9,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Zovegalisib": {
    "company": "Relay Therapeutics",
@@ -169,7 +169,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "JS105": {
    "company": "Junshi Biosciences",
@@ -179,7 +179,7 @@
    ],
    "ok": true,
    "count": 3,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "SNV4818": {
    "company": "Novartis",
@@ -188,7 +188,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "ECI830": {
    "company": "Novartis",
@@ -197,7 +197,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "ARTS-021": {
    "company": "Avenzo Therapeutics",
@@ -208,7 +208,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "Samuraciclib": {
    "company": "Carrick Therapeutics",
@@ -218,7 +218,7 @@
    ],
    "ok": true,
    "count": 8,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "TOS-358": {
    "company": "Totus Medicines",
@@ -227,7 +227,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "GenSci145": {
    "company": "GenSci",
@@ -236,7 +236,7 @@
    ],
    "ok": true,
    "count": 1,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   },
   "BG-75202": {
    "company": "BeOne Medicines",
@@ -245,7 +245,7 @@
    ],
    "ok": true,
    "count": 2,
-   "checked": "2026-12-21T19:15:21Z"
+   "checked": "2026-12-21T19:30:28Z"
   }
  },
  "trials": {
@@ -860,10 +860,10 @@
     "HR+/HER2- Breast Cancer",
     "Locally Advanced Breast Cancer"
    ],
-   "start": "2026-11-16",
+   "start": "2026-12-08",
    "primary_completion": "2028-10-31",
    "first_posted": "2026-10-29",
-   "last_update": "2026-11-30",
+   "last_update": "2026-12-21",
    "enrollment": 242,
    "first_seen": null,
    "changed": null,
@@ -4673,7 +4673,7 @@
    "start": "2024-08-01",
    "primary_completion": "2029-12-18",
    "first_posted": "2024-04-24",
-   "last_update": "2026-11-30",
+   "last_update": "2026-12-21",
    "enrollment": 788,
    "first_seen": null,
    "changed": null,
@@ -6336,13 +6336,19 @@
     "Extensive-stage Small Cell Lung Cancer"
    ],
    "start": "2025-04-03",
-   "primary_completion": "2028-09-25",
+   "primary_completion": "2030-12-19",
    "first_posted": "2024-12-10",
-   "last_update": "2026-08-27",
+   "last_update": "2026-12-21",
    "enrollment": 280,
    "first_seen": null,
-   "changed": null,
-   "events": [],
+   "changed": "2026-12-21T19:30:28Z",
+   "events": [
+    {
+     "date": "2026-12-21T19:30:28Z",
+     "type": "primary_completion",
+     "text": "Primary completion: 2028-09-25 → 2030-12-19"
+    }
+   ],
    "assets": [
     "ECI830"
    ],
@@ -6583,7 +6589,7 @@
    "start": "2026-06-23",
    "primary_completion": "2028-09-30",
    "first_posted": "2026-06-01",
-   "last_update": "2026-11-30",
+   "last_update": "2026-12-21",
    "enrollment": 118,
    "first_seen": null,
    "changed": null,
