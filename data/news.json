@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:45:26Z",
+ "updated": "2026-12-21T10:00:47Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -638,7 +638,7 @@
    "title": "LeonaBio - The Pharma Letter",
    "summary": "LeonaBio The Pharma Letter",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FamNhUnlfa05MOUJOT09XRUNfN3BJNngtUmtacDBHcEFzTWwwLV9FZklURm5XUUVmWWZXWE1rS3F1MXJvS2dPRzl5UURqWTd1cmFySzJSVWNfMmF0SGZVU3FRemw?oc=5",
-   "published": "2026-12-18T12:43:33Z",
+   "published": "2026-12-18T12:43:34Z",
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-18T23:27:20Z"
@@ -1412,6 +1412,17 @@
    "outlet": "StockInvest.us",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
+  },
+  {
+   "id": "a8b22cfe76741d14",
+   "company": "Relay Therapeutics",
+   "title": "Our Science - Relay Therapeutics",
+   "summary": "Our Science Relay Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5oUV9NWXJIVTNhdnlGd2VvOUFkV1dxbkpzOXJseEl6d3llMlNUV1VyS3Jqb1ZiQ3RNYmxzRlBBMktlWHM?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "outlet": "Relay Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-21T10:00:47Z"
   },
   {
    "id": "28f3de8305e2cfc8",
