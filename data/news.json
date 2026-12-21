@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:15:25Z",
+ "updated": "2026-12-21T08:30:32Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -611,6 +611,17 @@
    "first_seen": "2026-12-19T13:15:45Z"
   },
   {
+   "id": "c4030cd80325d208",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca ETCAMAH approval accelerates SERD market growth through 2036 - scanx.trade",
+   "summary": "AstraZeneca ETCAMAH approval accelerates SERD market growth through 2036 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFQ1Uld2RVhPMmlHYWwzVll5M3Jzemt5RGVRMFlRUjN5QVM2bVp6TWhGQlkxMEIwNWcyTXJ3a3ZmOXdVNlp0bExZcTBBcG9GT2xwOThNWGg3RDlxMGc3OFZ0N1lJLVo1by1VMkI2YjBMQjJMVGtxemJjdFZERGF3ZHdRcjByNUthcGZ5S0YtazVxVUtFUGdsSi1jSWJIMXY3aDNDRmxBRm54ME4yeldkM2lmQlRsWGh4VzRfYWJWcWxEZw?oc=5",
+   "published": "2026-12-19T04:24:09Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T08:30:32Z"
+  },
+  {
    "id": "db7ec6ea65f5f377",
    "company": "Eli Lilly",
    "title": "Tersolisib PIKALO-1 & PIKALO-2 / SABCS 2026 / Lilly HCP - Eli Lilly",
@@ -627,7 +638,7 @@
    "title": "LeonaBio - The Pharma Letter",
    "summary": "LeonaBio The Pharma Letter",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FamNhUnlfa05MOUJOT09XRUNfN3BJNngtUmtacDBHcEFzTWwwLV9FZklURm5XUUVmWWZXWE1rS3F1MXJvS2dPRzl5UURqWTd1cmFySzJSVWNfMmF0SGZVU3FRemw?oc=5",
-   "published": "2026-12-18T12:43:33Z",
+   "published": "2026-12-18T12:43:34Z",
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-18T23:27:20Z"
@@ -829,6 +840,17 @@
    "outlet": "finance.biggo.com",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
+  },
+  {
+   "id": "7500bb59a8f842e7",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions - Simply Wall St",
+   "summary": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldOQjZpX0JrUGk0MmludVhXZkI2b1VYUHFHVzVUTGZPSzNqb2xOUmEyeUU3dWhlTnlLVDBnNWVjdDgtWG0zMlE3cktMUnUxWXF0MjZEREpTaVcxazZENDBXNnpnSTFEZ3psWGJvdTVtekxzU1dhMldnTUZDeGlUQm1jbU94enBPMmJPT3AzZTBxeUU?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "dcb957f019dc1341",
@@ -1368,6 +1390,17 @@
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "eb6653549d7dfc5b",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca details oral SERD failure from Phase III breast cancer trial - Clinical Trials Arena",
+   "summary": "AstraZeneca details oral SERD failure from Phase III breast cancer trial Clinical Trials Arena",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRWZzczRieWVPWXRNS3JkTWJaNF9rMVBXaTdZTlI5eXY5NlZaTVVOT29oaVlVNHJZVUx3aF9rUHotUGpBZ1hqYU5JMzNPR2lKN0RNOVdDamluNHpLSGhGQ0dCM1hqd3kwSVFkUktjYXZraWtRRDg2V1Vfd1hwTVUzVnRPbVc2OEVKYlRZUjRnLWhaYmJvcG9kZk1mSkNlVXVwLTgwTzdCMmhIejZNMXoxcjlLOGo?oc=5",
+   "published": "2026-12-14T11:51:22Z",
+   "outlet": "Clinical Trials Arena",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T08:30:32Z"
   },
   {
    "id": "f1904aca610b0d46",
@@ -2039,17 +2072,6 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-13T13:30:23Z"
-  },
-  {
-   "id": "7500bb59a8f842e7",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions - Simply Wall St",
-   "summary": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldOQjZpX0JrUGk0MmludVhXZkI2b1VYUHFHVzVUTGZPSzNqb2xOUmEyeUU3dWhlTnlLVDBnNWVjdDgtWG0zMlE3cktMUnUxWXF0MjZEREpTaVcxazZENDBXNnpnSTFEZ3psWGJvdTVtekxzU1dhMldnTUZDeGlUQm1jbU94enBPMmJPT3AzZTBxeUU?oc=5",
-   "published": "2026-12-07T08:00:00Z",
-   "outlet": "Simply Wall St",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "7c0b1d0c4af92dfe",
@@ -4967,6 +4989,17 @@
    "first_seen": "2026-12-17T12:30:24Z"
   },
   {
+   "id": "8b7b48ed1377e306",
+   "company": "AstraZeneca",
+   "title": "Why The EU JCA Report For AstraZeneca’s Etcamah Took More Than 100 Days - Pink Sheet",
+   "summary": "Why The EU JCA Report For AstraZeneca’s Etcamah Took More Than 100 Days Pink Sheet",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSGI5ZkZ4NkFwcnR3MHQ0VUNzamU2dVRxdV9XTU5XeHBYR3dmREpUX2t0T2gtRmpiOGVLbUF6b2ZYa3hiNy1JX0pzcjF5LVBYS0MtVkI5SjhiY2xnWEJVOGJxZlRSNDNvTmdmWE5ta2p4RU9BSmQtQnY0LVpPajVqZU92alFOU2NFbU1oRWpTV3RtS3ZuQ0o4dFRVbjhSWEtXaW1lREU2TVVfTjBMbnI5Z3hqT3pBREV2TGVxZzZoNmdGVl9aNEV1S2FpYmIwWFJuN2hoNnpsNW5paGVYT3hJaEwtVmhHVVhJMFJ6OE9DZjVhQ1VGVnh3REtqdW82dzQ0Q3k5eGw5b1pySkw3SGNrSTNKYUlndDJMbXk0eVNxT0N4WGtqZmE3WQ?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "Pink Sheet",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T08:30:32Z"
+  },
+  {
    "id": "2bf5b87fe6cbf70b",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics at Guggenheim conference: safety drives zovega push - Investing.com",
@@ -6065,6 +6098,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T17:45:31Z"
+  },
+  {
+   "id": "600b93496ae70ceb",
+   "company": "AstraZeneca",
+   "title": "Guardant360 CDx Receives European Approval as Companion Diagnostic for Camizestrant in ESR1-Mutated Advanced Breast Cancer - OncLive",
+   "summary": "Guardant360 CDx Receives European Approval as Companion Diagnostic for Camizestrant in ESR1-Mutated Advanced Breast Cancer OncLive",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcXpzb1pVUThERWp0eEl0cEZMN3ZOSXd3dXE4bUktVy16bjFEbktZTnE4aDg0Nm9aN0U5dXZUODhxQzZmOFpKZjVVZ0lUQ3g5djVnM0lWSnJOTGtxRnlqbUhzN1RsVWFiVkxQc2RSdjBYU2plMklHUHh6ZEQ3U0xUMGZQbHUyM09iMDM4dTRHUDRtVFJwV0NneXNYZnZ0dUxxd1BmX28tejQ3SGxtUEFoSFpOVk5VX0dXQXIzUU9wNVJiV2NGWXpLcDd2QWFwVUI2UTBXOGdsSmIwY0NKczdqaXNQSUNCQQ?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "outlet": "OncLive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T08:30:32Z"
   },
   {
    "id": "8813a10cd8e27a0b",
@@ -7178,17 +7222,6 @@
    "first_seen": "2026-12-12T07:27:57Z"
   },
   {
-   "id": "e184b7f52bf6bd9f",
-   "company": "AstraZeneca",
-   "title": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial - Yahoo Finance UK",
-   "summary": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXZuTlJUUFdrR240ckk5RmxjbmR3WHlIb0gyNUlZVFJ5NzAxX1N6TnVPLWI3dWNhMF9rUWxsOTFxNXBJY25XZDJMUklWc1dmNnNpUnFtZWNib255RFFKbVlJQUpmZWNkWVZPSkI0aHpzWEFWMUxFRFYwU291UE1mYXNZYWlmNDNRa1R5QWVuTDFyMGROWTRN?oc=5",
-   "published": "2026-09-14T07:00:00Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T09:40:28Z"
-  },
-  {
    "id": "ef073a309dddcedd",
    "company": "Olema Oncology",
    "title": "Olema Pharmaceuticals Shares Fall 15.1% Following AstraZeneca SERENA-4 Trial Results - Yahoo Finance",
@@ -7198,6 +7231,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T01:31:29Z"
+  },
+  {
+   "id": "e184b7f52bf6bd9f",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial - Yahoo Finance UK",
+   "summary": "AstraZeneca’s Etcamah Misses Primary Endpoint in Phase III SERENA-4 Trial Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXZuTlJUUFdrR240ckk5RmxjbmR3WHlIb0gyNUlZVFJ5NzAxX1N6TnVPLWI3dWNhMF9rUWxsOTFxNXBJY25XZDJMUklWc1dmNnNpUnFtZWNib255RFFKbVlJQUpmZWNkWVZPSkI0aHpzWEFWMUxFRFYwU291UE1mYXNZYWlmNDNRa1R5QWVuTDFyMGROWTRN?oc=5",
+   "published": "2026-09-13T07:00:00Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T09:40:28Z"
   },
   {
    "id": "beb9f74f15dd59ac",
@@ -7599,7 +7643,7 @@
    "id": "f12f553610f83e42",
    "company": "AstraZeneca",
    "title": "FDA backs AstraZeneca's oral SERD despite adcom concerns - FirstWord Pharma",
-   "summary": "FDA backs AstraZeneca's oral SERD despite adcom concerns FirstWord PHARMA",
+   "summary": "FDA backs AstraZeneca's oral SERD despite adcom concerns FirstWord Pharma",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vemFCa0RqdUU3TnJ5WUJZOVM2c2kyRkpIc1Zzc2NfSDFIU3VJbmdJcjFHT2diaS1JVXpKeXRZQTc4cnZYRjdmRE9fWDdvenRDREhz?oc=5",
    "published": "2026-09-04T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -7693,6 +7737,17 @@
    "outlet": "Bloomberg",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T07:15:20Z"
+  },
+  {
+   "id": "705dc32d111a3f39",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca’s Etcamah Gets Long-Awaited FDA Breast Cancer Approval - insights.citeline.com",
+   "summary": "AstraZeneca’s Etcamah Gets Long-Awaited FDA Breast Cancer Approval insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcl9QaTRiN3NIUjVJRmwzeV9VWEJ1ZFg2cFp3eXpXT2FpUGp1Mk41Z2VpTkdNWDZPX3NLMURNR291Z1BrRDZ4M0ZPcElFdERha095M25YYk9yTUNCcUpSR2pMTkVtTWk1SDV3QWZtVVZFRHRoVkxqdDNHa2lqdjZaV3QyNThDMXVnZFdKRF9sRzRQbE4zdHBmcndvd2xHcmJaOWc3Mi1RZ2N4akFSakRkNWpjbEZuVUE1OVhtYnVCSVhLVl8wS2docHhXYi1zcnQxbk16aU5oZXVpUQ?oc=5",
+   "published": "2026-09-04T07:00:00Z",
+   "outlet": "insights.citeline.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T08:30:32Z"
   },
   {
    "id": "11f241d9326b99da",
