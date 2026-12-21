@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:00:32Z",
+ "updated": "2026-12-21T22:15:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1480,6 +1480,17 @@
    "first_seen": "2026-12-20T11:45:25Z"
   },
   {
+   "id": "42ec5feaaef21bcc",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne's Oyler says chemo-free mantle cell lymphoma regimen is first of its kind, but won't crown BTK degrader over Brukinsa - BigGo Finance",
+   "summary": "BeOne's Oyler says chemo-free mantle cell lymphoma regimen is first of its kind, but won't crown BTK degrader over Brukinsa BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hclJ6OXItUGstejVraGdyWkRrd2luZjlxTjBzMmM1cjVVOEM5ZUQyVXR5bDZLU29rUE1kMkhWVGNXamVHck9MOFpJX2NNVk5iclhaSDVIN0R1aG8?oc=5",
+   "published": "2026-12-12T21:08:00Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T15:36:25Z"
+  },
+  {
    "id": "ee9045e555830b93",
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "BeOne Medicines AG (ONC) stock price, news, quote and history - Yahoo Finance Australia",
@@ -1522,17 +1533,6 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-14T03:36:22Z"
-  },
-  {
-   "id": "42ec5feaaef21bcc",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "BeOne's Oyler says chemo-free mantle cell lymphoma regimen is first of its kind, but won't crown BTK degrader over Brukinsa - BigGo Finance",
-   "summary": "BeOne's Oyler says chemo-free mantle cell lymphoma regimen is first of its kind, but won't crown BTK degrader over Brukinsa BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hclJ6OXItUGstejVraGdyWkRrd2luZjlxTjBzMmM1cjVVOEM5ZUQyVXR5bDZLU29rUE1kMkhWVGNXamVHck9MOFpJX2NNVk5iclhaSDVIN0R1aG8?oc=5",
-   "published": "2026-12-12T08:00:00Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-18T15:36:25Z"
   },
   {
    "id": "95745ac04f3feb89",
@@ -4244,7 +4244,7 @@
    "id": "037ac79a8f5de5aa",
    "company": "Roche",
    "title": "Roche joins the oral SERD club as FDA clears Wilserdly - pharmaphorum",
-   "summary": "Roche joins the oral SERD club as FDA clears Wilserdly pharmaphorum",
+   "summary": "Roche joins the oral SERD club as FDA clears Wilserdly Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZDFsUkZmc01HRkhJNUF5M2ljSFB1bE9SWEpVSXpkMmRjam5yWTcyem03OGxBT0o5ZU1yRVktSXdvYVpWN2RXb1YtZS1leDZ0dUxaZjl1bUNLeFdZNnlKOWVYSlhBSDJqQmdMc3hobDdWNS1lMUk3NzZCZTlPSmpwWGNHcw?oc=5",
    "published": "2026-11-17T08:00:00Z",
    "outlet": "pharmaphorum",
@@ -5979,6 +5979,17 @@
    "first_seen": "2026-11-23T13:54:36Z"
   },
   {
+   "id": "1fe45e3e5d697e79",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Big Pharma Is Pouring Billions Into a New Class of ‘Protein Degrader’ Drugs - WSJ",
+   "summary": "Big Pharma Is Pouring Billions Into a New Class of ‘Protein Degrader’ Drugs WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRTZMMllPeVZwR1Zjc1hJYkR1aTFBa0ZraHczeENJVU9DNFRKa0oxVFozd0h3V3FGNDFTWEdiYXJKd1FxQjJKNUxsTlNLQ200OXNqaWRiS09FYlVjSHd1a0JXYUVyajFSWDJrMmNOTGRVOFRLa0xOMHB6Y1VGR183cUdZRV9JYW9zSHJaVEFtVlFmNVRNVUhNajQ1aldsU0J4Uy1WRDFhcnVvYjljdUs0b1RKMU5hb0k?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-20T01:15:20Z"
+  },
+  {
    "id": "5cbe5fcb41b2bdcf",
    "company": "AstraZeneca",
    "title": "Senior Director, Global Diagnostics at AstraZeneca - AstraZeneca",
@@ -5999,17 +6010,6 @@
    "outlet": "AstraZeneca",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T19:50:12Z"
-  },
-  {
-   "id": "1fe45e3e5d697e79",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "Big Pharma Is Pouring Billions Into a New Class of ‘Protein Degrader’ Drugs - WSJ",
-   "summary": "Big Pharma Is Pouring Billions Into a New Class of ‘Protein Degrader’ Drugs WSJ",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRTZMMllPeVZwR1Zjc1hJYkR1aTFBa0ZraHczeENJVU9DNFRKa0oxVFozd0h3V3FGNDFTWEdiYXJKd1FxQjJKNUxsTlNLQ200OXNqaWRiS09FYlVjSHd1a0JXYUVyajFSWDJrMmNOTGRVOFRLa0xOMHB6Y1VGR183cUdZRV9JYW9zSHJaVEFtVlFmNVRNVUhNajQ1aldsU0J4Uy1WRDFhcnVvYjljdUs0b1RKMU5hb0k?oc=5",
-   "published": "2026-10-15T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-20T01:15:20Z"
   },
   {
    "id": "35e3baf515e7810e",
