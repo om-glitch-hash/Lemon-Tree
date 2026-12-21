@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:45:23Z",
+ "updated": "2026-12-21T01:00:29Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -627,7 +627,7 @@
    "title": "LeonaBio - The Pharma Letter",
    "summary": "LeonaBio The Pharma Letter",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FamNhUnlfa05MOUJOT09XRUNfN3BJNngtUmtacDBHcEFzTWwwLV9FZklURm5XUUVmWWZXWE1rS3F1MXJvS2dPRzl5UURqWTd1cmFySzJSVWNfMmF0SGZVU3FRemw?oc=5",
-   "published": "2026-12-18T12:43:34Z",
+   "published": "2026-12-18T12:43:33Z",
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-18T23:27:20Z"
@@ -9222,6 +9222,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T04:00:29Z"
+  },
+  {
+   "id": "c0445621aa0b3224",
+   "company": "Novartis",
+   "title": "Roche tops oncology reputation rankings as AstraZeneca climbs back to 2nd place - Fierce Pharma",
+   "summary": "Roche tops oncology reputation rankings as AstraZeneca climbs back to 2nd place Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE9Gclh2VkZCZ1plRGZZY01kbzJBZi1kWkZoUVZHQkwzUWxvcXZvRjN4UWM2NmZyZFlacmo0ZmtiLWtkSTA1MDJTbm1MYzdPb3hmLXI1Wk9hU2x5M1lFMDI3dlFqWEdGNkVhWmN5R0s2ci1zSUY4U1R2RVZLU0tpcUtnLXlOQWFtTGdydEpDSXRydV9vTnNpck1QY0k4VXNCd1BWMzhCUTRZSmRqUXdVWXR3?oc=5",
+   "published": "2026-07-02T07:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T01:00:29Z"
   },
   {
    "id": "5e11f8dac9eeaff8",
