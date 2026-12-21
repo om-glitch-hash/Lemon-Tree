@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:45:35Z",
+ "updated": "2026-12-21T04:00:35Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4767,6 +4767,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-17T22:30:22Z"
+  },
+  {
+   "id": "3a3ab9af79f16d53",
+   "company": "Totus Medicines",
+   "title": "Neil Dhawan - Co-Founder & Board Member, Totus Medicines - yespress.io",
+   "summary": "Neil Dhawan - Co-Founder & Board Member, Totus Medicines yespress.io",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1HWmNzYzRUQ1BYZ0NKWEJ2aVRNUHpGY2ZMVWVFQUNXaXR5MDVOay0yV0hRbzZsWTJWNTVfY2RKWldlWkd2ZkE?oc=5",
+   "published": "2026-11-15T13:31:31Z",
+   "outlet": "yespress.io",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T04:00:35Z"
   },
   {
    "id": "af395a21e0eceab2",
