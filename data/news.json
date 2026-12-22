@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:16:17Z",
+ "updated": "2026-12-22T11:30:32Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -8905,6 +8905,17 @@
    "first_seen": "2026-12-11T17:30:24Z"
   },
   {
+   "id": "0e0b4a242451463d",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca Wins EU Approval for Breast-Cancer Drug as U.S. Review Continues - WSJ",
+   "summary": "AstraZeneca Wins EU Approval for Breast-Cancer Drug as U.S. Review Continues WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjdBejMxcVhXNHFpcTEtYVZUY2lXSWhwcmo1eHlqZVh3LVVseWhmdTV3NEdVRXIwakpoWllRTG5uMUI4Y1JZeFhET2ZTTjBWN3dVcVVZTDNGbEV4M2puM1h4ckVIeUJxdHVyVTU0a0Vrd2pPbVNYOXRvNEdmUUw3SDRjSm1YVnd2SmJJQ3R3d1VRVEM2NE9rSG9QaGFiSTFOeHNFWnJqT2pWbVBSbXhlZWdoV2pCbDFvSlE?oc=5",
+   "published": "2026-07-24T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T10:12:57Z"
+  },
+  {
    "id": "d6d658ddb27c057e",
    "company": "Arvinas",
    "title": "Vepdegestrant (ARV-471), a PROTAC® ER degrader, in people with ER+/HER2- advanced breast cancer - Arvinas",
@@ -8936,17 +8947,6 @@
    "outlet": "insights.citeline.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T09:40:28Z"
-  },
-  {
-   "id": "0e0b4a242451463d",
-   "company": "AstraZeneca",
-   "title": "AstraZeneca Wins EU Approval for Breast-Cancer Drug as U.S. Review Continues - WSJ",
-   "summary": "AstraZeneca Wins EU Approval for Breast-Cancer Drug as U.S. Review Continues WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjdBejMxcVhXNHFpcTEtYVZUY2lXSWhwcmo1eHlqZVh3LVVseWhmdTV3NEdVRXIwakpoWllRTG5uMUI4Y1JZeFhET2ZTTjBWN3dVcVVZTDNGbEV4M2puM1h4ckVIeUJxdHVyVTU0a0Vrd2pPbVNYOXRvNEdmUUw3SDRjSm1YVnd2SmJJQ3R3d1VRVEM2NE9rSG9QaGFiSTFOeHNFWnJqT2pWbVBSbXhlZWdoV2pCbDFvSlE?oc=5",
-   "published": "2026-07-23T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T10:12:57Z"
   },
   {
    "id": "59285cb2ae20e440",
@@ -9095,7 +9095,7 @@
    "id": "2b857a916110bc85",
    "company": "Novartis",
    "title": "Novartis weathers Entresto slump with return to growth - pharmaphorum",
-   "summary": "Novartis weathers Entresto slump with return to growth Pharmaphorum",
+   "summary": "Novartis weathers Entresto slump with return to growth pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN2wyZVlWZ2ZhX2FxSWprZy1uQ2w2S2tUOXU5VWhXM3F6TjFLOWdOMU9GLURPbGFSQXg1dktWQ2FvN2lSdFdVMENyVUU1SFNScE9yenk1UEIwc0FCLUZVQ1c1Vk1kVnFwLUxHYTlMbHhleFRrdk9tbW9tZHgzVWxna1Bn?oc=5",
    "published": "2026-07-21T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -11482,7 +11482,7 @@
    "id": "009d4b1780401373",
    "company": "Pfizer",
    "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
-   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval Pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
    "published": "2026-05-04T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -12698,6 +12698,17 @@
    "outlet": "Genetic Engineering and Biotechnology News",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T04:00:29Z"
+  },
+  {
+   "id": "b2b12d250a167d66",
+   "company": "Novartis",
+   "title": "Novartis: Synnovation Deal And 8% Full-Year 2025 Sales Growth (NYSE:NVS) - Seeking Alpha",
+   "summary": "Novartis: Synnovation Deal And 8% Full-Year 2025 Sales Growth (NYSE:NVS) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlJHVzNTWWFiNlJ6VjNXb2xDUFU4SV9CcmdseEl5dHZieF8xdXlOdHlvNmtpclZ2NkxqN2lzQUNRb2g5NnVvTmprbGVabk9qWUVhcWhEbTVyOHlOSUNHckZLWEZrTmVxSnQ4OTBXMTNMOGFCNDZTcUN3NTFaM2ZrWXBzUEgzeHkwZFdHSjhMVG5TY2syQk5SWjRwdVpxUk1SZDQ5MDI0UQ?oc=5",
+   "published": "2026-03-22T07:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T11:30:32Z"
   },
   {
    "id": "6beaf3a6626d3def",
