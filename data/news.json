@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:45:24Z",
+ "updated": "2026-12-22T03:00:34Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "e093c2a62a409fa6",
+   "company": "Novartis",
+   "title": "for adults with Sjögren’s disease - Novartis",
+   "summary": "for adults with Sjögren’s disease Novartis",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEFhWW5ranRBR0UtWGZGVmw5aFNGUUFaZVBZMTV5NEJnM1cxNzdhUEItOUVwT1hCTUhFOWxPbi11emlrS05KMHFrR0I5RmRHVzFvaHg1UkNvRjJnT1M4YUdkR2NVTWJHNklyaUUxUV9xOGJ2U2tJRU9iVU1xU2xxVjJuQ1lPamhqMXhlNHltSkVpU1YxSlRsVi1Tdzg1MWlpUmI4bVRoMnYtakpXUDJ2QUFkbjRMeWJ3cHhOVXhB?oc=5",
+   "published": "2026-12-21T17:05:41Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-22T03:00:34Z"
+  },
   {
    "id": "73a2ea0262595f2a",
    "company": "Roche",
