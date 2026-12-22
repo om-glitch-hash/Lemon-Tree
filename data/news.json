@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:30:30Z",
+ "updated": "2026-12-22T13:45:31Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3471,17 +3471,6 @@
    "first_seen": "2026-11-23T17:12:46Z"
   },
   {
-   "id": "bcabc0ef885a86f2",
-   "company": "Roche",
-   "title": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years - Yahoo Finance",
-   "summary": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTzBMOW5XbnVaVGF5SktJS1BKaElvMHg4RGRwTzRCREtfQTUwM2lfWXhzZnA2X19mUVFmSklISzlmVEdNTnE5X0gtOU53cDRjZkdHMXVVZ2ZpaGZRcWM4alJJVEpSRUtYVml2VFBEeElKNUZvaC1ZVGhqeXJ0aUR4TUxCOTVsOGwxM0FzN1ZjY0Zoa1lDc3ZoR3Bkc1UzRHBRbXJlbg?oc=5",
-   "published": "2026-11-23T17:00:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T18:14:33Z"
-  },
-  {
    "id": "77857773ba63969f",
    "company": "Roche",
    "title": "A trial found a breast cancer drug lowered the risk of cancer returning or death by 30% versus standard treatment. - Stock Titan",
@@ -3513,6 +3502,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-12T14:30:35Z"
+  },
+  {
+   "id": "bcabc0ef885a86f2",
+   "company": "Roche",
+   "title": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years - Yahoo Finance",
+   "summary": "FDA approves Roche’s Wilserdly (giredestrant) for early-stage ER-positive breast cancer, making it the first new endocrine therapy in this setting in over 20 years Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTzBMOW5XbnVaVGF5SktJS1BKaElvMHg4RGRwTzRCREtfQTUwM2lfWXhzZnA2X19mUVFmSklISzlmVEdNTnE5X0gtOU53cDRjZkdHMXVVZ2ZpaGZRcWM4alJJVEpSRUtYVml2VFBEeElKNUZvaC1ZVGhqeXJ0aUR4TUxCOTVsOGwxM0FzN1ZjY0Zoa1lDc3ZoR3Bkc1UzRHBRbXJlbg?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T18:14:33Z"
   },
   {
    "id": "b1638064a7db9c3d",
@@ -11493,7 +11493,7 @@
    "id": "009d4b1780401373",
    "company": "Pfizer",
    "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
-   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
    "published": "2026-05-04T07:00:00Z",
    "outlet": "pharmaphorum",
