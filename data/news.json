@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:30:31Z",
+ "updated": "2026-12-22T17:45:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4098,6 +4098,17 @@
    "first_seen": "2026-12-17T12:30:24Z"
   },
   {
+   "id": "08f53a64c6c33056",
+   "company": "Roche",
+   "title": "Roche Secures First U.S. Approval for New Breast-Cancer Pill - WSJ",
+   "summary": "Roche Secures First U.S. Approval for New Breast-Cancer Pill WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSHVLYW8zRHhLTktXQklOMkxoODNIdlBleDYyRmVoZUZSd1hXU1d6SW96bkRuT2lRM0dzek1fNkZ5X3NxVEItX1BUa090ZklZX18wUHUxSU5oRUk1V3JoZl9qZWt3Qkl4bGFkc2F5SVhMZTlTMWRTTS1wR3BHMnA1T3ZDQUxNZkQwWGRjNmJLWkhqNFczdThoNkFRd1BDMXJ2RnNqLQ?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
    "id": "2b038ee235511c3e",
    "company": "Novartis",
    "title": "Novartis showcases hematology momentum and continued breast cancer leadership at ASH and SABCS",
@@ -4261,17 +4272,6 @@
    "outlet": "Becker's Oncology",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T15:08:30Z"
-  },
-  {
-   "id": "08f53a64c6c33056",
-   "company": "Roche",
-   "title": "Roche Secures First U.S. Approval for New Breast-Cancer Pill - WSJ",
-   "summary": "Roche Secures First U.S. Approval for New Breast-Cancer Pill WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSHVLYW8zRHhLTktXQklOMkxoODNIdlBleDYyRmVoZUZSd1hXU1d6SW96bkRuT2lRM0dzek1fNkZ5X3NxVEItX1BUa090ZklZX18wUHUxSU5oRUk1V3JoZl9qZWt3Qkl4bGFkc2F5SVhMZTlTMWRTTS1wR3BHMnA1T3ZDQUxNZkQwWGRjNmJLWkhqNFczdThoNkFRd1BDMXJ2RnNqLQ?oc=5",
-   "published": "2026-11-17T08:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
   },
   {
    "id": "04be8303624fb632",
@@ -9117,7 +9117,7 @@
    "id": "2b857a916110bc85",
    "company": "Novartis",
    "title": "Novartis weathers Entresto slump with return to growth - pharmaphorum",
-   "summary": "Novartis weathers Entresto slump with return to growth pharmaphorum",
+   "summary": "Novartis weathers Entresto slump with return to growth Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN2wyZVlWZ2ZhX2FxSWprZy1uQ2w2S2tUOXU5VWhXM3F6TjFLOWdOMU9GLURPbGFSQXg1dktWQ2FvN2lSdFdVMENyVUU1SFNScE9yenk1UEIwc0FCLUZVQ1c1Vk1kVnFwLUxHYTlMbHhleFRrdk9tbW9tZHgzVWxna1Bn?oc=5",
    "published": "2026-07-21T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -11504,7 +11504,7 @@
    "id": "009d4b1780401373",
    "company": "Pfizer",
    "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
-   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
    "published": "2026-05-04T07:00:00Z",
    "outlet": "pharmaphorum",
