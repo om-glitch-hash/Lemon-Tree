@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:00:34Z",
+ "updated": "2026-12-22T09:15:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2138,6 +2138,17 @@
    "outlet": "AAstocks",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T23:15:20Z"
+  },
+  {
+   "id": "5afb9d24f12f33e4",
+   "company": "Eli Lilly",
+   "title": "How are missed doses of Inluriyo™ (imlunestrant) handled? - Eli Lilly",
+   "summary": "How are missed doses of Inluriyo™ (imlunestrant) handled? Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzlNMHYyZzFEM0tUaGwwS0MxODNoN0xCNTN6SkJiM0EySl95SHlFZHF4ME9mSlk1VmNVX002OGR2eWxHU2RycjdSOE5oQXRBNm1rNkplcEJrVmtqZ25EUFFQVzhYWGxnMEU0YmhUNlNaeUhmZ2hxYVI5dUVPZFloeFBaT3RGRGxwWnJtdHlUbGE5OGdmU0haSUU5ZzBVdjJ3OXBqWkhpcE9GZGhxb2FVaHJHSUY?oc=5",
+   "published": "2026-12-06T03:54:51Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-22T09:15:23Z"
   },
   {
    "id": "0deace3ca8c07c9c",
@@ -11471,7 +11482,7 @@
    "id": "009d4b1780401373",
    "company": "Pfizer",
    "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
-   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
    "published": "2026-05-04T07:00:00Z",
    "outlet": "pharmaphorum",
