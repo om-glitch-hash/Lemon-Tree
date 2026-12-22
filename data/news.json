@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:15:25Z",
+ "updated": "2026-12-22T15:30:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1808,6 +1808,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T04:45:20Z"
+  },
+  {
+   "id": "e6a2fa87e156c171",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics Announces Expansion of ORION-1 Study of AVZO-023, a Potentially Best-in-Class Selective CDK4 Inhibitor, With Activation of Multiple European Sites - Avenzo Therapeutics",
+   "summary": "Avenzo Therapeutics Announces Expansion of ORION-1 Study of AVZO-023, a Potentially Best-in-Class Selective CDK4 Inhibitor, With Activation of Multiple European Sites Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxONExjTS1EMjhBZ01XbXVSOWp2ZFBPZEd0MUR2cjdmbGh3bG1hQl9YOTczdFlYVmhuaWxkUWJmZVpjRV9zajNIeUJ6N25ET0ZISFVPOVBycjJYWVRqdUpBSEhWdnFGeURUR3VmX2lGVW85WkRZSG1pVVFIbElNRnE2VUFOR0R6aGc1c3o5aUlKT2pXZV9Bb0ZhY1VPOW9jV25XdXhwcjJxS1hIVVBqVmtoVFdmalRVMlJXTE9PWXUzZmo1V1lKREtlTzlCWjhndEJuWlRSZVFjUXBQaFZ3eTl1TklwbmFLN2FZb2diQl9qT2RVN2xzZWdJeWo4a0VuSzNJaFVlSGJOQTZHUUFGMlRHMThHNzRvRWpkOHgta2RpRWJpQVZxbW8xOXVaZmdIRE1PakVLTlpCMkFkaVd2RkNGQTlBTHhObmZLc3NwRkE2MDZrUjVfOVVKOTctMG90UQ?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-22T15:30:28Z"
   },
   {
    "id": "e49b20c60c9ff45d",
@@ -11493,7 +11504,7 @@
    "id": "009d4b1780401373",
    "company": "Pfizer",
    "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
-   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
    "published": "2026-05-04T07:00:00Z",
    "outlet": "pharmaphorum",
