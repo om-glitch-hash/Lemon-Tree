@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:30:47Z",
+ "updated": "2026-12-22T19:45:31Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -11504,7 +11504,7 @@
    "id": "009d4b1780401373",
    "company": "Pfizer",
    "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
-   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
    "published": "2026-05-04T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -12335,6 +12335,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": null
+  },
+  {
+   "id": "c2577bef51f3fad4",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Terremoto Biosciences Closes $108 Million Series C Financing to Advance Selective AKT1-Inhibitors in Oncology and Hereditary Hemorrhagic Telangiectasia - Business Wire",
+   "summary": "Terremoto Biosciences Closes $108 Million Series C Financing to Advance Selective AKT1-Inhibitors in Oncology and Hereditary Hemorrhagic Telangiectasia Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNbWdSaFVmeTlBMTFxdldTc3hqekkxSDJiazZDUTlqdGF1YUNsd0NhVnpOZXFLajRib1V1aW82ZjRqYzBBWGN0Tk8tWWM5RjFBT21hcmw0aF9za1oxRWFlNGlNYzNuT0xPRFA3ODdwdHJ2alNsWE1Jd3RXOTNNdHNaUllmXzNUQkNTTW5sWWktMzQ0REkxQlFjYkNndzJsTUNkUTVQXzBWQWg2Z09CSGRYRTFQVzRnUDB5Zjd6TG5uZkNPbVR2VVpWNUpmRTlSQnpRWk16Ynl5UjNXWThSUVdUS1JfQlpjbThxM2p6TnItbUUzV1pheTdNVUQxek9XM2tTU0NwSGw2VkFnbUpKREVMT0JTcEZiYjRRV2FDUU1pd1o1cjlhdEVwSDdocllxakw5cVpHXw?oc=5",
+   "published": "2026-04-15T07:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T19:45:31Z"
   },
   {
    "id": "ab1587db14d3766c",
