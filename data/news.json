@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:30:43Z",
+ "updated": "2026-12-23T07:45:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3755,6 +3755,17 @@
    "outlet": "Pfizer",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T17:44:19Z"
+  },
+  {
+   "id": "43ccb928b55b41de",
+   "company": "Pfizer",
+   "title": "Senior Director, Team Lead, KAT6i (Prifetrastat), US Breast Cancer - Pfizer",
+   "summary": "Senior Director, Team Lead, KAT6i (Prifetrastat), US Breast Cancer Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxeXpkNmRmM0JOenlGaTdQdFJMVC1xbG9fZ3czbTJvOThrbkZDN1dRTFZxbURlNjB0QTZIV0gxNG5zWFYxWVd6ZFo1U0tLMUZKNVFKZC1iOHlsaHFq?oc=5",
+   "published": "2026-11-22T17:27:09Z",
+   "outlet": "Pfizer",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-23T07:45:23Z"
   },
   {
    "id": "e420e361e8314877",
