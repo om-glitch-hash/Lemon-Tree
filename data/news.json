@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:15:26Z",
+ "updated": "2026-12-23T14:30:30Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -611,6 +611,17 @@
    "first_seen": "2026-12-23T13:00:32Z"
   },
   {
+   "id": "c4030cd80325d208",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca ETCAMAH approval accelerates SERD market growth through 2036 - scanx.trade",
+   "summary": "AstraZeneca ETCAMAH approval accelerates SERD market growth through 2036 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFQ1Uld2RVhPMmlHYWwzVll5M3Jzemt5RGVRMFlRUjN5QVM2bVp6TWhGQlkxMEIwNWcyTXJ3a3ZmOXdVNlp0bExZcTBBcG9GT2xwOThNWGg3RDlxMGc3OFZ0N1lJLVo1by1VMkI2YjBMQjJMVGtxemJjdFZERGF3ZHdRcjByNUthcGZ5S0YtazVxVUtFUGdsSi1jSWJIMXY3aDNDRmxBRm54ME4yeldkM2lmQlRsWGh4VzRfYWJWcWxEZw?oc=5",
+   "published": "2026-12-22T02:48:02Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T08:30:32Z"
+  },
+  {
    "id": "e093c2a62a409fa6",
    "company": "Novartis",
    "title": "for adults with Sjögren’s disease - Novartis",
@@ -653,17 +664,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
-  },
-  {
-   "id": "c4030cd80325d208",
-   "company": "AstraZeneca",
-   "title": "AstraZeneca ETCAMAH approval accelerates SERD market growth through 2036 - scanx.trade",
-   "summary": "AstraZeneca ETCAMAH approval accelerates SERD market growth through 2036 scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFQ1Uld2RVhPMmlHYWwzVll5M3Jzemt5RGVRMFlRUjN5QVM2bVp6TWhGQlkxMEIwNWcyTXJ3a3ZmOXdVNlp0bExZcTBBcG9GT2xwOThNWGg3RDlxMGc3OFZ0N1lJLVo1by1VMkI2YjBMQjJMVGtxemJjdFZERGF3ZHdRcjByNUthcGZ5S0YtazVxVUtFUGdsSi1jSWJIMXY3aDNDRmxBRm54ME4yeldkM2lmQlRsWGh4VzRfYWJWcWxEZw?oc=5",
-   "published": "2026-12-19T04:24:09Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-21T08:30:32Z"
   },
   {
    "id": "db7ec6ea65f5f377",
@@ -928,6 +928,17 @@
    "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
+  },
+  {
+   "id": "eee453b9fe193b47",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca: Company to Acquire Rhythm Pharmaceuticals for up to $11.3 Billion - Morningstar",
+   "summary": "AstraZeneca: Company to Acquire Rhythm Pharmaceuticals for up to $11.3 Billion Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVGZDUWRsU1ZHSFF1aWplclBqOHNDSnpKeDJweGQ5TThXRHdQLTQyYXJTbjRHRGFlMy1xTFota3Iyd2NqUVpSYXhieTlhN2paUks5a0pfck01OVFJNDY2NDFlNUVsTE9xcVdOM05TbGVMZC1xWUNydERlTjZ3dHVUZGJIaFFUMWFQSUFIODFUYlEwYl9kVHZWZWRLM2JWNTA5V0tTX2JGWVpkTE9RNzVsU2FtNUZPMEtRV1VFVGNPVTI3QURhLUh4eUJITjVNYUNhQ2d4cGJLTFVhVVd3TW9r?oc=5",
+   "published": "2026-12-16T13:29:22Z",
+   "outlet": "Morningstar",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-23T14:30:30Z"
   },
   {
    "id": "e64ee61a33ece424",
@@ -7374,6 +7385,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T01:31:29Z"
+  },
+  {
+   "id": "6d6cf820ee2adbbe",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca’s cancer pipeline posts two wins and a loss - Clinical Trials Arena",
+   "summary": "AstraZeneca’s cancer pipeline posts two wins and a loss Clinical Trials Arena",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOThRUGVqaXlrNTFvQjhQZERsYzNBcjJCWU5PVWJjNHVIa3NMZDd4ckw3bk00b1RQOURKdWVIQUxVRE02T1Y5TEtETjZ6eW1Rcy1jajJWZHBFSW1sckdnd2EycEl4bHg4VGs5T0dnMENaZzZsUzAxZ1dSVWd0YUE4REJZMWxRYmFVNnFxbXhtQkJJQklSMkdzV0Y5cmU?oc=5",
+   "published": "2026-09-14T07:00:00Z",
+   "outlet": "Clinical Trials Arena",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-23T14:30:30Z"
   },
   {
    "id": "e184b7f52bf6bd9f",
