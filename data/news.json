@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:45:26Z",
+ "updated": "2026-12-23T19:00:35Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -9004,6 +9004,17 @@
    "first_seen": "2026-12-11T17:30:24Z"
   },
   {
+   "id": "0e0b4a242451463d",
+   "company": "AstraZeneca",
+   "title": "AstraZeneca Wins EU Approval for Breast-Cancer Drug as U.S. Review Continues - WSJ",
+   "summary": "AstraZeneca Wins EU Approval for Breast-Cancer Drug as U.S. Review Continues WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjdBejMxcVhXNHFpcTEtYVZUY2lXSWhwcmo1eHlqZVh3LVVseWhmdTV3NEdVRXIwakpoWllRTG5uMUI4Y1JZeFhET2ZTTjBWN3dVcVVZTDNGbEV4M2puM1h4ckVIeUJxdHVyVTU0a0Vrd2pPbVNYOXRvNEdmUUw3SDRjSm1YVnd2SmJJQ3R3d1VRVEM2NE9rSG9QaGFiSTFOeHNFWnJqT2pWbVBSbXhlZWdoV2pCbDFvSlE?oc=5",
+   "published": "2026-07-24T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T10:12:57Z"
+  },
+  {
    "id": "d6d658ddb27c057e",
    "company": "Arvinas",
    "title": "Vepdegestrant (ARV-471), a PROTAC® ER degrader, in people with ER+/HER2- advanced breast cancer - Arvinas",
@@ -9013,17 +9024,6 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-10T03:00:25Z"
-  },
-  {
-   "id": "0e0b4a242451463d",
-   "company": "AstraZeneca",
-   "title": "AstraZeneca Wins EU Approval for Breast-Cancer Drug as U.S. Review Continues - WSJ",
-   "summary": "AstraZeneca Wins EU Approval for Breast-Cancer Drug as U.S. Review Continues WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjdBejMxcVhXNHFpcTEtYVZUY2lXSWhwcmo1eHlqZVh3LVVseWhmdTV3NEdVRXIwakpoWllRTG5uMUI4Y1JZeFhET2ZTTjBWN3dVcVVZTDNGbEV4M2puM1h4ckVIeUJxdHVyVTU0a0Vrd2pPbVNYOXRvNEdmUUw3SDRjSm1YVnd2SmJJQ3R3d1VRVEM2NE9rSG9QaGFiSTFOeHNFWnJqT2pWbVBSbXhlZWdoV2pCbDFvSlE?oc=5",
-   "published": "2026-07-23T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T10:12:57Z"
   },
   {
    "id": "3f41e17f8d6c8eca",
