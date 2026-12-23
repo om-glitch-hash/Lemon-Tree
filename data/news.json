@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:00:40Z",
+ "updated": "2026-12-23T16:15:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5064,6 +5064,17 @@
    "outlet": "Korea Biomedical Review",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T18:15:19Z"
+  },
+  {
+   "id": "eec1f8623ad3bef8",
+   "company": "Olema Oncology",
+   "title": "Terms of Use - Olema Oncology",
+   "summary": "Terms of Use Olema Oncology",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51cFRVeXl0ZEwwWUtiTVgzWjhPQlNDc1Vnb1l4Rm9RRE1FWDlCOFNCWkFQanBYOEQxRlNDRmV3LTBqNjdlWEE?oc=5",
+   "published": "2026-11-12T08:00:00Z",
+   "outlet": "Olema Oncology",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-23T16:15:24Z"
   },
   {
    "id": "b17f9107dde70f47",
