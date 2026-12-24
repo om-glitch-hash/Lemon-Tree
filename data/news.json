@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:30:28Z",
+ "updated": "2026-12-24T09:45:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "f6e4224de9ab9251",
+   "company": "Roche",
+   "title": "Chugai files for approval of inavolisib in Japan - The Pharma Letter",
+   "summary": "Chugai files for approval of inavolisib in Japan The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0pMLWdpRllPSUktNXNSSWN5S1BjREZNTmVGVDViWTZOWVl4bzZiR3c5N3FrT2lNam9IUnNLMTBjWHFwcU9fZWgxTnFjNU1PRXQ4VVBFVXRLckRFNF80WG1YWDRZSDJrVFQ5X2xYQTVPUG9PUmhPYUF5Wk1fMnhMdGNWVXN0Z3kyQjFrUmtOR2VIYjFnaldLZQ?oc=5",
+   "published": "2026-12-24T09:22:22Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-24T09:45:23Z"
+  },
   {
    "id": "9164d7e109e59e6f",
    "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
@@ -6191,7 +6202,7 @@
    "id": "35e3baf515e7810e",
    "company": "Roche",
    "title": "Roche breast cancer drug Itovebi turned down by NICE - pharmaphorum",
-   "summary": "Roche breast cancer drug Itovebi turned down by NICE pharmaphorum",
+   "summary": "Roche breast cancer drug Itovebi turned down by NICE Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2NyZDNjd1pmT2lRQmFYd0VHMElqM1JfWnZ2WXVocE9UTFJuUFA1ZjBIcmNKUFNmcWVWb011VUNFbGYtNW9UYXY5dVlqS3VuUTBPRVpFVjZYQW9hRmdHUllaOWdTVjd2aEVKS0dIRks3bEhMQW1XUzZxT2ktMVV4aERrRktJdw?oc=5",
    "published": "2026-10-15T07:00:00Z",
    "outlet": "pharmaphorum",
