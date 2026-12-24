@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:00:34Z",
+ "updated": "2026-12-24T05:15:25Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5163,6 +5163,17 @@
    "outlet": "Pink Sheet",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T08:30:32Z"
+  },
+  {
+   "id": "8ace9ce422fea62a",
+   "company": "AstraZeneca",
+   "title": "Why The EU JCA Report For AstraZeneca’s Etcamah Took More Than 100 Days - insights.citeline.com",
+   "summary": "Why The EU JCA Report For AstraZeneca’s Etcamah Took More Than 100 Days insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSGI5ZkZ4NkFwcnR3MHQ0VUNzamU2dVRxdV9XTU5XeHBYR3dmREpUX2t0T2gtRmpiOGVLbUF6b2ZYa3hiNy1JX0pzcjF5LVBYS0MtVkI5SjhiY2xnWEJVOGJxZlRSNDNvTmdmWE5ta2p4RU9BSmQtQnY0LVpPajVqZU92alFOU2NFbU1oRWpTV3RtS3ZuQ0o4dFRVbjhSWEtXaW1lREU2TVVfTjBMbnI5Z3hqT3pBREV2TGVxZzZoNmdGVl9aNEV1S2FpYmIwWFJuN2hoNnpsNW5paGVYT3hJaEwtVmhHVVhJMFJ6OE9DZjVhQ1VGVnh3REtqdW82dzQ0Q3k5eGw5b1pySkw3SGNrSTNKYUlndDJMbXk0eVNxT0N4WGtqZmE3WQ?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "insights.citeline.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-24T05:15:25Z"
   },
   {
    "id": "2bf5b87fe6cbf70b",
@@ -12945,7 +12956,7 @@
    "id": "8a61eedf36bf14ae",
    "company": "Novartis",
    "title": "Novartis snaps up PI3Kα breast cancer drug in $3bn deal - pharmaphorum",
-   "summary": "Novartis snaps up PI3Kα breast cancer drug in $3bn deal pharmaphorum",
+   "summary": "Novartis snaps up PI3Kα breast cancer drug in $3bn deal Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGt3elZYT09SdDdmTW13b1FtOUpxbEdUT2NCWktJakpDWlpPejJsak93Ti1GYXN3WXpxM2JudzJMUFNpZVhTcENRNy14UWhGRUplUFhGeW9XMTlSeUNqbjNlUHozX2g1N1lsaVJIZ25LWVNSN0dpWTZ1SEVVRld4ZENuNGI?oc=5",
    "published": "2026-03-20T07:00:00Z",
    "outlet": "pharmaphorum",
