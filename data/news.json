@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:15:26Z",
+ "updated": "2026-12-24T22:30:47Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1788,17 +1788,6 @@
    "first_seen": "2026-12-11T05:35:19Z"
   },
   {
-   "id": "b4d141aa8a41e47b",
-   "company": "Roche",
-   "title": "Roche to Present Wilserdly Breast Cancer Data at SABCS 2026 - Voice of Healthcare",
-   "summary": "Roche to Present Wilserdly Breast Cancer Data at SABCS 2026 Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWQ5YlFkRm9VTzdPaWE2NERlMUZ4QTVnclVOdnRmdDBNODNGNWpOOU04c1BfYllkZWJ0Zlk2QVZXcXdhZ1UxcFJFTUtkM1VyXzBBOHVSWlluUlhYT2U5NFlJNjVPTWdUMXcyMEMtMVRGTHV4UUJDR1g0RU1jeWdGR1lLMlQwN0VCX0NmaWxXZV9VQQ?oc=5",
-   "published": "2026-12-10T13:30:00Z",
-   "outlet": "Voice of Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T19:15:24Z"
-  },
-  {
    "id": "d6d1e8a54df5530f",
    "company": "Celcuity",
    "title": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
@@ -1830,6 +1819,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-12-10T16:30:24Z"
+  },
+  {
+   "id": "b4d141aa8a41e47b",
+   "company": "Roche",
+   "title": "Roche to Present Wilserdly Breast Cancer Data at SABCS 2026 - Voice of Healthcare",
+   "summary": "Roche to Present Wilserdly Breast Cancer Data at SABCS 2026 Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWQ5YlFkRm9VTzdPaWE2NERlMUZ4QTVnclVOdnRmdDBNODNGNWpOOU04c1BfYllkZWJ0Zlk2QVZXcXdhZ1UxcFJFTUtkM1VyXzBBOHVSWlluUlhYT2U5NFlJNjVPTWdUMXcyMEMtMVRGTHV4UUJDR1g0RU1jeWdGR1lLMlQwN0VCX0NmaWxXZV9VQQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T19:15:24Z"
   },
   {
    "id": "849ea058da77a2e5",
@@ -6224,7 +6224,7 @@
    "id": "35e3baf515e7810e",
    "company": "Roche",
    "title": "Roche breast cancer drug Itovebi turned down by NICE - pharmaphorum",
-   "summary": "Roche breast cancer drug Itovebi turned down by NICE pharmaphorum",
+   "summary": "Roche breast cancer drug Itovebi turned down by NICE Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2NyZDNjd1pmT2lRQmFYd0VHMElqM1JfWnZ2WXVocE9UTFJuUFA1ZjBIcmNKUFNmcWVWb011VUNFbGYtNW9UYXY5dVlqS3VuUTBPRVpFVjZYQW9hRmdHUllaOWdTVjd2aEVKS0dIRks3bEhMQW1XUzZxT2ktMVV4aERrRktJdw?oc=5",
    "published": "2026-10-15T07:00:00Z",
    "outlet": "pharmaphorum",
