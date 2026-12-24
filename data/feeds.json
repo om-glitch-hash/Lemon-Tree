@@ -77,11 +77,11 @@
   "checked": "2026-12-23T21:30:51Z"
  },
  "BeOne Medicines (ex-BeiGene)": {
-  "feed": "https://news.google.com/rss/search?q=%22BeOne+Medicines%22+%28%22BG-75202%22+OR+%22CDK2%22+OR+%22CDK4%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Abeonemedicines.com+%28%22BG-75202%22+OR+%22CDK2%22+OR+%22CDK4%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "filter": false,
   "sig": "[\"https://beonemedicines.com/newsroom/\", null, {\"url\": \"https://beonemedicines.com/newsroom/\", \"pattern\": \"ir\\\\.beonemedicines\\\\.com/news/\"}, null, [\"BG-75202\", \"CDK2\", \"CDK4\", \"breast\"]]",
-  "checked": "2026-12-23T14:15:26Z"
+  "checked": "2026-12-24T12:00:32Z"
  },
  "GenSci (Changchun GeneScience)": {
   "feed": "https://news.google.com/rss/search?q=%22GenSci145%22+OR+%28%22GeneScience%22+%22PI3K%22%29+OR+%28%22GenSci%22+%22PI3K%22%29&hl=en-US&gl=US&ceid=US:en",
