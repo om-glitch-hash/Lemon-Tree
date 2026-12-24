@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:15:24Z",
+ "updated": "2026-12-24T17:30:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -14172,17 +14172,6 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-19T22:45:09Z"
-  },
-  {
-   "id": "6abea27d4bd93515",
-   "company": "Novartis",
-   "title": "Kisqali® (ribociclib) - Novartis",
-   "summary": "Kisqali® (ribociclib) Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQ3lMX1I1Q29kSzNXZHRvd25lZC14T2M2LXpYV3c4eFVfaEVybUVaUldOVVJqZUFIUDZRcjlMd2V4eXhlMlUwMVN3d1poQ0hWaUFCeFZVZl9yanZBcThYSVVEV25xVEVXbHc?oc=5",
-   "published": "2025-12-24T17:27:33Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-17T12:30:24Z"
   }
  ]
 }
