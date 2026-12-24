@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:30:30Z",
+ "updated": "2026-12-24T01:45:40Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10311,6 +10311,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "9260825cb992400d",
+   "company": "AstraZeneca",
+   "title": "ASCO26: After negative adcomm, AZ builds case for oral SERD - pharmaphorum",
+   "summary": "ASCO26: After negative adcomm, AZ builds case for oral SERD pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0k3Y3daTVR6TWdpUlBXbTRPRUdaUHVGWTF6Nkt2Y3BwNFBENUs2QXVrTW9naXlEcUstWHFmY3FVajUwZmhuN19WUFVSMnNsVTdXVWtkSVJSRlo4R2pkR3ptNjM1TmNDSFBGN0s0VFhIMkgzYzBFdUx0Zmdabkg0aDN4NTViNDAyd2x3?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-24T01:45:40Z"
   },
   {
    "id": "28b40bea80e503ec",
