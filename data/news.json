@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:45:22Z",
+ "updated": "2026-12-24T13:00:32Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2105,6 +2105,17 @@
    "outlet": "Webull",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T18:45:26Z"
+  },
+  {
+   "id": "1a7e4364fa9346ca",
+   "company": "Olema Oncology",
+   "title": "Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium - Olema Oncology",
+   "summary": "Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium Olema Oncology",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtZGEwN3U0Szk0WUl0M3NpS2tiOW1DUG1JTGZDX1NxQkJjVVA2SmpjSWlGMDhJNjdfSEMyNXFxN1lXYTZNNnZjbEpzaw?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "outlet": "Olema Oncology",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-24T13:00:32Z"
   },
   {
    "id": "129802c13896dd2e",
@@ -6202,7 +6213,7 @@
    "id": "35e3baf515e7810e",
    "company": "Roche",
    "title": "Roche breast cancer drug Itovebi turned down by NICE - pharmaphorum",
-   "summary": "Roche breast cancer drug Itovebi turned down by NICE pharmaphorum",
+   "summary": "Roche breast cancer drug Itovebi turned down by NICE Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2NyZDNjd1pmT2lRQmFYd0VHMElqM1JfWnZ2WXVocE9UTFJuUFA1ZjBIcmNKUFNmcWVWb011VUNFbGYtNW9UYXY5dVlqS3VuUTBPRVpFVjZYQW9hRmdHUllaOWdTVjd2aEVKS0dIRks3bEhMQW1XUzZxT2ktMVV4aERrRktJdw?oc=5",
    "published": "2026-10-15T07:00:00Z",
    "outlet": "pharmaphorum",
