@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:00:29Z",
+ "updated": "2026-12-25T01:15:31Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3240,17 +3240,6 @@
    "first_seen": "2026-11-25T01:53:21Z"
   },
   {
-   "id": "ba33305f760b80a9",
-   "company": "Eli Lilly",
-   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease - Eli Lilly",
-   "summary": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hcDhiVmg0eTVGb3l0dzU2bnRSdkJ1MlJ0ZHBxdGxnUFRsTkc0aF9adkdKSUNWQ254VXNXMjh0dUpMaWY3U0l0TU1qWmdMUmVWZnI0?oc=5",
-   "published": "2026-11-24T02:06:57Z",
-   "outlet": "Eli Lilly",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-24T03:38:13Z"
-  },
-  {
    "id": "5e20557183eb43de",
    "company": "Roche",
    "title": "Wilserdly: Roche's New Breast Cancer Pill Wins FDA Approval; Giredestrant Cuts Recurrence Risk By 30% - Health and Me",
@@ -3612,6 +3601,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-12T14:30:35Z"
+  },
+  {
+   "id": "ba33305f760b80a9",
+   "company": "Eli Lilly",
+   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease - Eli Lilly",
+   "summary": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hcDhiVmg0eTVGb3l0dzU2bnRSdkJ1MlJ0ZHBxdGxnUFRsTkc0aF9adkdKSUNWQ254VXNXMjh0dUpMaWY3U0l0TU1qWmdMUmVWZnI0?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-11-24T03:38:13Z"
   },
   {
    "id": "bcabc0ef885a86f2",
@@ -6224,7 +6224,7 @@
    "id": "35e3baf515e7810e",
    "company": "Roche",
    "title": "Roche breast cancer drug Itovebi turned down by NICE - pharmaphorum",
-   "summary": "Roche breast cancer drug Itovebi turned down by NICE pharmaphorum",
+   "summary": "Roche breast cancer drug Itovebi turned down by NICE Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2NyZDNjd1pmT2lRQmFYd0VHMElqM1JfWnZ2WXVocE9UTFJuUFA1ZjBIcmNKUFNmcWVWb011VUNFbGYtNW9UYXY5dVlqS3VuUTBPRVpFVjZYQW9hRmdHUllaOWdTVjd2aEVKS0dIRks3bEhMQW1XUzZxT2ktMVV4aERrRktJdw?oc=5",
    "published": "2026-10-15T07:00:00Z",
    "outlet": "pharmaphorum",
