@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:00:32Z",
+ "updated": "2026-12-25T19:15:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -6109,6 +6109,17 @@
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-30T00:17:18Z"
+  },
+  {
+   "id": "766fbc9db1888efb",
+   "company": "Roche",
+   "title": "England: Could Cheaper Ibrance Turn NICE’s ‘No’ On Roche’s Itovebi Into A ‘Yes’? - insights.citeline.com",
+   "summary": "England: Could Cheaper Ibrance Turn NICE’s ‘No’ On Roche’s Itovebi Into A ‘Yes’? insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSnVSUFVVbnFSbTF3RjFfSU90WF9MdHhIR2ZBQl8zQVRyZGlKbDZjbVpWUHRiaDFyMzFEQVZZUk1wajJNbEdtWVl1Sk8zYkczb2haWXJVX3JpV0lTXzZSSWFCN1V4bFI4QXFMV3h3bElNX2s1TzFZTFVWcDZvVS0tS1VkanJxZ1kzOXNCc3RuclhxWTRPWHhha2dVTkRKZDFtel80WV9URlhCbUpPUzVMWE91Z1NBUVBGUkY5ZnUxd3lmdFNHODhyeHlxeTJOLXNSUDdvT2hHZXNZbVZIU2NzTG9wNXV1bzRrVHpvcmxSalhzXzJVc1BpSWZnRGRwdzQ?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "outlet": "insights.citeline.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-25T19:15:26Z"
   },
   {
    "id": "b01c177739cc3a6e",
