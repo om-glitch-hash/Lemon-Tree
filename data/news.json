@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:00:55Z",
+ "updated": "2026-12-25T13:15:33Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -589,6 +589,17 @@
  ],
  "items": [
   {
+   "id": "bdc494731124bc16",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3 - CancerNetwork",
+   "summary": "Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3 CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5",
+   "published": "2026-12-25T09:33:45Z",
+   "outlet": "CancerNetwork",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-25T13:15:33Z"
+  },
+  {
    "id": "194a39b3743def0c",
    "company": "Roche",
    "title": "Chugai seeks Japan approval for Roche drug inavolisib to treat PIK3CA-mutated breast cancer - Indian Pharma Post",
@@ -664,6 +675,17 @@
    "outlet": "WSJ",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-23T13:00:32Z"
+  },
+  {
+   "id": "ba6827acf1b51cd4",
+   "company": "Pfizer",
+   "title": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org",
+   "summary": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More Breast Cancer.org",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5",
+   "published": "2026-12-22T08:00:00Z",
+   "outlet": "Breast Cancer.org",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "c4030cd80325d208",
@@ -917,6 +939,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
+  },
+  {
+   "id": "42ba99c19640ee5b",
+   "company": "Pfizer",
+   "title": "‘It gives you hope’: Inside the partnerships bringing cancer care closer to patients - Devex",
+   "summary": "‘It gives you hope’: Inside the partnerships bringing cancer care closer to patients Devex",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkZlanozS085LWtXd1NGOG9obG02aXhFVXVwTVJzZTJDbGZzZTZGMnptMnE2RGFVX1dSVnhYYnpGREtKbjktRXljdlpST2FaUFVmSTZSRzFwbFc2UEN0cS03UHQ0eldhNUI4V1JlMmdHZEVKSENMMU16Yi1qWmFwWDJiSTZpamZ5SzBzNG51ODJXY3NSdkx2eTNMT3ctYnJZbzFUVC1teTlLRnFQNzNCVXhYOGZ1NUJ4YURlbG1vb1V0Nnc?oc=5",
+   "published": "2026-12-17T17:25:01Z",
+   "outlet": "Devex",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-25T13:15:33Z"
   },
   {
    "id": "0fdecf4b0f8a41e8",
@@ -2600,17 +2633,6 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T03:41:48Z"
-  },
-  {
-   "id": "ba6827acf1b51cd4",
-   "company": "Pfizer",
-   "title": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org",
-   "summary": "Vepdegestrant (Veppanu): What to Expect, Side Effects, and More Breast Cancer.org",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5",
-   "published": "2026-11-30T08:00:00Z",
-   "outlet": "Breast Cancer.org",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "ca4dc90802188814",
@@ -11732,6 +11754,17 @@
    "first_seen": "2026-12-18T04:00:29Z"
   },
   {
+   "id": "42815e8b542aee90",
+   "company": "Pfizer",
+   "title": "FDA issues landmark approval for Arvinas, Pfizer PROTAC Veppanu in breast cancer - AllSci",
+   "summary": "FDA issues landmark approval for Arvinas, Pfizer PROTAC Veppanu in breast cancer AllSci",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEN5YjNiTnpqaHN0dnc3N193Wkx5c3ZSY2kxbzVqWTZpQjhQbzktOTdoYkNCUXp1WlNoSUxkLVVpSW5xTHpYSmwtU1ZtSjc1bUtXZHpRZHFzdTVSTHh4Z04ycERBbzZaWTVDRUYwNk1OYzlrVDhzZy1TREw1cTJXV2VnTGJkREwwNzJYekFqQTV5MDFLTU45N0dlZFJWbW5lSXBNUlY2enR4NU1janFXWFU2cmlsdw?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-25T13:15:33Z"
+  },
+  {
    "id": "61fff8fc550af460",
    "company": "Arvinas",
    "title": "USFDA Approves Pfizer-Arvinas Breast Cancer Drug Veppanu for ESR1 Mutation Patients - Medical Dialogues",
@@ -13666,6 +13699,17 @@
    "outlet": "BeOne Medicines",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-17T21:30:32Z"
+  },
+  {
+   "id": "5a74510df1b43bc6",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines launches ADAM9-targeted ADC into first-in-human study - AllSci",
+   "summary": "BeOne Medicines launches ADAM9-targeted ADC into first-in-human study AllSci",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTR1eklWcV96SXlLR1lyMkt4SjdrelBfQ1A5a0w2d2dGaHExWlFpcGtxMmp5bjZvcTBYQU1wM2ZQLXcwRmNVVzlFR2RWX3lZeUJyendiVEpGdndGdlZTMm5yMVZyREM5eUtnOWNZYTF5VEt4ZmpnNmJOLXdNMi1aUkNNVTV2eE1FelBzRU8zVWVZbDZKT19mQlZ3?oc=5",
+   "published": "2026-02-17T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-25T13:15:33Z"
   },
   {
    "id": "efded776328cf574",
