@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:15:26Z",
+ "updated": "2026-12-25T23:30:31Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3372,17 +3372,6 @@
    "first_seen": "2026-11-28T23:59:54Z"
   },
   {
-   "id": "6f69f4633eba4e27",
-   "company": "Roche",
-   "title": "Roche’s Wilserdly Is First Oral SERD To Get Adjuvant Breast Cancer Indication - Scrip",
-   "summary": "Roche’s Wilserdly Is First Oral SERD To Get Adjuvant Breast Cancer Indication Scrip",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXpINWwtZEVfRmViZFhfWm13TXdhbHdFdkJqaUEzMVM1ZWw0YmcyaTdNOGZuM09rUzd2Z213Q3pRMHVIa0pwSS1ROThabFJ3RVY2Mm53OEotRXEzMkVqd0p5LWJIS1J2am9INVNaT2M4NnVWSzdwZlNROGpvMXB2OFdZeDVrUTE4NUxCclJ2WUxoUVpTVVdmNnItRldMc2JfN2ZxVnV4TEdxME1sSWRyNG5zY1FZUVZVM2dnRi1GZWJ1QUVXaDlUa1U0SVBPTm9wUnZIa0lXQ2xwLU8tckppVXQwTWRURGZxOWM3TENsMnQwQ0wtT0lzdGtPNktkNGRqS0E?oc=5",
-   "published": "2026-11-23T21:12:27Z",
-   "outlet": "Scrip",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T22:16:04Z"
-  },
-  {
    "id": "319f93a64f8339be",
    "company": "Eli Lilly",
    "title": "Eli Lilly Bets $20 Billion on M&A Pivot to Oncology, With Eight Cancer Drugs Set to Hit Market Within Five Years - BigGo Finance",
@@ -3645,6 +3634,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-12T14:30:35Z"
+  },
+  {
+   "id": "6f69f4633eba4e27",
+   "company": "Roche",
+   "title": "Roche’s Wilserdly Is First Oral SERD To Get Adjuvant Breast Cancer Indication - Scrip",
+   "summary": "Roche’s Wilserdly Is First Oral SERD To Get Adjuvant Breast Cancer Indication Scrip",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXpINWwtZEVfRmViZFhfWm13TXdhbHdFdkJqaUEzMVM1ZWw0YmcyaTdNOGZuM09rUzd2Z213Q3pRMHVIa0pwSS1ROThabFJ3RVY2Mm53OEotRXEzMkVqd0p5LWJIS1J2am9INVNaT2M4NnVWSzdwZlNROGpvMXB2OFdZeDVrUTE4NUxCclJ2WUxoUVpTVVdmNnItRldMc2JfN2ZxVnV4TEdxME1sSWRyNG5zY1FZUVZVM2dnRi1GZWJ1QUVXaDlUa1U0SVBPTm9wUnZIa0lXQ2xwLU8tckppVXQwTWRURGZxOWM3TENsMnQwQ0wtT0lzdGtPNktkNGRqS0E?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Scrip",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T22:16:04Z"
   },
   {
    "id": "ba33305f760b80a9",
@@ -6219,6 +6219,17 @@
    "outlet": "Woman's World",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-22T12:45:23Z"
+  },
+  {
+   "id": "718294d506a33d1c",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "NAVLIN DAILY - NAVLIN DAILY",
+   "summary": "NAVLIN DAILY NAVLIN DAILY",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjVaQzNNY3gtQmFLWUZRaVdFX2FlcVZRLTZJZHlZN29xUnR5OGQ3a3ZTRnBCT25VZF9fMVhuT2dmVDNXd0ctYnZiRGZObmtUUXBlYnJ2X3lEUndYR0RtT2p3bUkteE41Vkw0UE8wTWk5NHRjV2tnR0dEOTN5UVNOcm5KbFVMemlrbkhyazFUbw?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "outlet": "NAVLIN DAILY",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-25T23:30:31Z"
   },
   {
    "id": "ae060a456e697345",
@@ -10203,6 +10214,17 @@
    "first_seen": "2026-12-06T17:35:25Z"
   },
   {
+   "id": "34f2736ff36d09a3",
+   "company": "Roche",
+   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
+   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNm9YSkJaQk12QU5IWHAzdGhwaG9zYUxSbk9YYmE5ZWdRc2hvTDdyYy1HYzRoMnNsdXB0cmRaQV9wSkYtTWZDV2VYVndqRmUxM3hRV1dWU3N0WjktNzAySk5rc0QyUzRKMGMydVE3Qm4wNHBzbHQ4Q2VyaTBrbk5qa19FZmZxcDJsTlVSM1pzZFROdU9pdTRWa0VVSEd0V00zRmdpLWtfU211U1pSU25qdEZYS0I?oc=5",
+   "published": "2026-06-03T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
    "id": "48636b0536817bec",
    "company": "Roche",
    "title": "Roche’s Investor Event at ASCO 2026 - Roche",
@@ -10234,17 +10256,6 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-27T08:08:37Z"
-  },
-  {
-   "id": "34f2736ff36d09a3",
-   "company": "Roche",
-   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
-   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcl84S3ZOSzZFUUdIcGNLR05DRXVZa3NkVTYwU0lkRUVURDluaWY0dW9vdHRrdExQZW81bjR3VVJpQ2N2MUJ4ZTlFbFNzUXN4UWd4LVVmUzRGTHJwVEJRWG12bnEyWnFRbE9hS3FYYkhmN3hyZTRiS2RRRTdIV0RJQ21xZWhvci1nRnVnMGVaWVhXT3J5aHVyR1dQZWNVQkYwVFQ1UWJsYzVHMUhndEUzOWl3?oc=5",
-   "published": "2026-06-02T07:00:00Z",
-   "outlet": "The Clinical Trial Vanguard",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
   },
   {
    "id": "99cbb96e7682485a",
