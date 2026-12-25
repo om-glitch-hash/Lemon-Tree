@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:00:35Z",
+ "updated": "2026-12-25T20:15:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3482,17 +3482,6 @@
    "first_seen": "2026-11-24T08:15:06Z"
   },
   {
-   "id": "f93a04c9210241a6",
-   "company": "Roche",
-   "title": "Roche takes Wilserdly into early breast cancer with second FDA nod in a week - FirstWord Pharma",
-   "summary": "Roche takes Wilserdly into early breast cancer with second FDA nod in a week FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04SWZsM2dqaWdSOEhGX3Ixa0hwWTVucTM3ZmxaRVFDZC1WQWNETjZnZm0wNmZmRDBfdzVOQi1GYmhVaEJDRVJTdkhORy1Ub3lBU0g0?oc=5",
-   "published": "2026-11-23T18:52:58Z",
-   "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T19:25:06Z"
-  },
-  {
    "id": "6a834fdedea4719c",
    "company": "Avenzo Therapeutics",
    "title": "News - Avenzo Therapeutics",
@@ -3645,6 +3634,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-12T14:30:35Z"
+  },
+  {
+   "id": "f93a04c9210241a6",
+   "company": "Roche",
+   "title": "Roche takes Wilserdly into early breast cancer with second FDA nod in a week - FirstWord Pharma",
+   "summary": "Roche takes Wilserdly into early breast cancer with second FDA nod in a week FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04SWZsM2dqaWdSOEhGX3Ixa0hwWTVucTM3ZmxaRVFDZC1WQWNETjZnZm0wNmZmRDBfdzVOQi1GYmhVaEJDRVJTdkhORy1Ub3lBU0g0?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T19:25:06Z"
   },
   {
    "id": "ba33305f760b80a9",
@@ -6279,7 +6279,7 @@
    "id": "35e3baf515e7810e",
    "company": "Roche",
    "title": "Roche breast cancer drug Itovebi turned down by NICE - pharmaphorum",
-   "summary": "Roche breast cancer drug Itovebi turned down by NICE Pharmaphorum",
+   "summary": "Roche breast cancer drug Itovebi turned down by NICE pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2NyZDNjd1pmT2lRQmFYd0VHMElqM1JfWnZ2WXVocE9UTFJuUFA1ZjBIcmNKUFNmcWVWb011VUNFbGYtNW9UYXY5dVlqS3VuUTBPRVpFVjZYQW9hRmdHUllaOWdTVjd2aEVKS0dIRks3bEhMQW1XUzZxT2ktMVV4aERrRktJdw?oc=5",
    "published": "2026-10-15T07:00:00Z",
    "outlet": "pharmaphorum",
