@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:00:34Z",
+ "updated": "2026-12-26T07:15:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3471,17 +3471,6 @@
    "first_seen": "2026-11-24T08:15:06Z"
   },
   {
-   "id": "f93a04c9210241a6",
-   "company": "Roche",
-   "title": "Roche takes Wilserdly into early breast cancer with second FDA nod in a week - FirstWord Pharma",
-   "summary": "Roche takes Wilserdly into early breast cancer with second FDA nod in a week FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04SWZsM2dqaWdSOEhGX3Ixa0hwWTVucTM3ZmxaRVFDZC1WQWNETjZnZm0wNmZmRDBfdzVOQi1GYmhVaEJDRVJTdkhORy1Ub3lBU0g0?oc=5",
-   "published": "2026-11-23T18:52:58Z",
-   "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T19:25:06Z"
-  },
-  {
    "id": "6a834fdedea4719c",
    "company": "Avenzo Therapeutics",
    "title": "News - Avenzo Therapeutics",
@@ -3634,6 +3623,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-12T14:30:35Z"
+  },
+  {
+   "id": "f93a04c9210241a6",
+   "company": "Roche",
+   "title": "Roche takes Wilserdly into early breast cancer with second FDA nod in a week - FirstWord Pharma",
+   "summary": "Roche takes Wilserdly into early breast cancer with second FDA nod in a week FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04SWZsM2dqaWdSOEhGX3Ixa0hwWTVucTM3ZmxaRVFDZC1WQWNETjZnZm0wNmZmRDBfdzVOQi1GYmhVaEJDRVJTdkhORy1Ub3lBU0g0?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T19:25:06Z"
   },
   {
    "id": "6f69f4633eba4e27",
