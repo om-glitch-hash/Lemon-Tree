@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:15:22Z",
+ "updated": "2026-12-26T06:30:40Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2595,8 +2595,8 @@
    "company": "Novartis",
    "title": "Marketing Manager, Breast Cancer - Novartis",
    "summary": "Marketing Manager, Breast Cancer Novartis",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaVp1VXFhRWxWcHZxdjB0eU5mbTNMaHQtNXJHNXhsMVV4MGJVYWQtb1d6aVF3WTFJUXVXd3NGdVBKLTl0UmxzYkxDRTN3MzFQSUx5MFdFam1NUGFuaVllNVBkdEQ1R2YzSVRTR08wSEVYdUJLcWpac2tNWHl1WWIzQnNoR0dXUUFwTnJ0X3lTbC1ETlg5TEd0VzRYRkx4cGJIM0VNUGVmZEJKa05DN0E?oc=5",
-   "published": "2026-11-30T22:34:31Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQakpRRnc2a3AxWVB6RDhKXzF4RW53MTVFT0NHN2NPTTgyd0FRM2dEVmNxWk5qZXVMRHVYOGNGWlhKdnJfeV9wTndpWlhsbnFJWURGRjdyUm84UG9Ob2cyR1FrdDV0TWtHeU1tUVdSUmwzQVhqanlCYkF3a2ZvaGlYeXUxUHNqVHZrbVVBQ1JWYWEzY19mVFJpdkxiQjBYYnJaSWkydnlhQm5BZ01HN1E?oc=5",
+   "published": "2026-11-30T20:23:47Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-17T14:00:32Z"
@@ -10225,17 +10225,6 @@
    "first_seen": "2026-12-06T17:35:25Z"
   },
   {
-   "id": "34f2736ff36d09a3",
-   "company": "Roche",
-   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
-   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNm9YSkJaQk12QU5IWHAzdGhwaG9zYUxSbk9YYmE5ZWdRc2hvTDdyYy1HYzRoMnNsdXB0cmRaQV9wSkYtTWZDV2VYVndqRmUxM3hRV1dWU3N0WjktNzAySk5rc0QyUzRKMGMydVE3Qm4wNHBzbHQ4Q2VyaTBrbk5qa19FZmZxcDJsTlVSM1pzZFROdU9pdTRWa0VVSEd0V00zRmdpLWtfU211U1pSU25qdEZYS0I?oc=5",
-   "published": "2026-06-03T07:00:00Z",
-   "outlet": "The Clinical Trial Vanguard",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T19:13:56Z"
-  },
-  {
    "id": "48636b0536817bec",
    "company": "Roche",
    "title": "Roche’s Investor Event at ASCO 2026 - Roche",
@@ -10267,6 +10256,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-27T08:08:37Z"
+  },
+  {
+   "id": "34f2736ff36d09a3",
+   "company": "Roche",
+   "title": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer - The Clinical Trial Vanguard",
+   "summary": "FDA Accepts NDA for Roche’s Giredestrant in Early-Stage Breast Cancer The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcl84S3ZOSzZFUUdIcGNLR05DRXVZa3NkVTYwU0lkRUVURDluaWY0dW9vdHRrdExQZW81bjR3VVJpQ2N2MUJ4ZTlFbFNzUXN4UWd4LVVmUzRGTHJwVEJRWG12bnEyWnFRbE9hS3FYYkhmN3hyZTRiS2RRRTdIV0RJQ21xZWhvci1nRnVnMGVaWVhXT3J5aHVyR1dQZWNVQkYwVFQ1UWJsYzVHMUhndEUzOWl3?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T19:13:56Z"
   },
   {
    "id": "99cbb96e7682485a",
