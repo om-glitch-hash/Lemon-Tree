@@ -18,7 +18,7 @@
   "method": "newsroom via Google News (site:) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.celcuity.com/\", \"https://ir.celcuity.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-12-26T10:15:28Z"
+  "checked": "2026-12-26T16:11:10Z"
  },
  "Avenzo Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Aavenzotx.com&hl=en-US&gl=US&ceid=US:en",
@@ -77,11 +77,11 @@
   "checked": "2026-12-26T10:15:28Z"
  },
  "BeOne Medicines (ex-BeiGene)": {
-  "feed": "https://news.google.com/rss/search?q=%22BeOne+Medicines%22+%28%22BG-75202%22+OR+%22CDK2%22+OR+%22CDK4%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Abeonemedicines.com+%28%22BG-75202%22+OR+%22CDK2%22+OR+%22CDK4%22+OR+%22breast%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "filter": false,
   "sig": "[\"https://beonemedicines.com/newsroom/\", null, {\"url\": \"https://beonemedicines.com/newsroom/\", \"pattern\": \"ir\\\\.beonemedicines\\\\.com/news/\"}, null, [\"BG-75202\", \"CDK2\", \"CDK4\", \"breast\"]]",
-  "checked": "2026-12-26T10:00:50Z"
+  "checked": "2026-12-26T16:11:10Z"
  },
  "GenSci (Changchun GeneScience)": {
   "feed": "https://news.google.com/rss/search?q=%22GenSci145%22+OR+%28%22GeneScience%22+%22PI3K%22%29+OR+%28%22GenSci%22+%22PI3K%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -134,17 +134,21 @@
   "checked": "2026-12-26T10:45:33Z"
  },
  "Totus Medicines": {
-  "feed": "https://news.google.com/rss/search?q=%22Totus+Medicines%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
-  "filter": false,
+  "feed": "https://www.totusmedicines.com/news",
+  "scrape": {
+   "url": "https://www.totusmedicines.com/news",
+   "pattern": "article\\?url="
+  },
+  "method": "newsroom page (scraped)",
+  "filter": true,
   "sig": "[\"https://www.totusmedicines.com/news\", null, {\"url\": \"https://www.totusmedicines.com/news\", \"pattern\": \"article\\\\?url=\"}, null, null]",
-  "checked": "2026-12-26T10:00:50Z"
+  "checked": "2026-12-26T16:11:10Z"
  },
  "Roche": {
-  "feed": "https://news.google.com/rss/search?q=%22Roche%22+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aroche.com+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "filter": false,
   "sig": "[\"https://www.roche.com/media/releases\", null, null, null, [\"giredestrant\", \"Wilserdly\", \"inavolisib\", \"Itovebi\", \"GDC-4198\", \"RGT-419B\", \"evERA\", \"lidERA\", \"persevERA\", \"INAVO\", \"HR-positive\", \"ESR1\", \"PIK3CA\"]]",
-  "checked": "2026-12-26T10:00:50Z"
+  "checked": "2026-12-26T16:11:10Z"
  }
 }
