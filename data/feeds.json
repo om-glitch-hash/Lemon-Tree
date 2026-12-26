@@ -127,11 +127,11 @@
   "checked": "2026-12-24T20:00:32Z"
  },
  "Junshi Biosciences (TopAlliance)": {
-  "feed": "https://www.junshipharma.com/en/feed/",
-  "method": "newsroom rss (configured)",
-  "filter": true,
+  "feed": "https://news.google.com/rss/search?q=site%3Ajunshipharma.com+%28%22JS105%22+OR+%22RP903%22+OR+%22PI3K%22+OR+%22breast%22+OR+%22Risen%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:) (own feed blocked)",
+  "filter": false,
   "sig": "[\"https://www.junshipharma.com/en/news-center/\", \"https://www.junshipharma.com/en/feed/\", null, null, [\"JS105\", \"RP903\", \"PI3K\", \"breast\", \"Risen\"]]",
-  "checked": "2026-12-25T13:15:33Z"
+  "checked": "2026-12-26T10:45:33Z"
  },
  "Totus Medicines": {
   "feed": "https://news.google.com/rss/search?q=%22Totus+Medicines%22&hl=en-US&gl=US&ceid=US:en",

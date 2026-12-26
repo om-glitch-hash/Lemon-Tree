@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:30:29Z",
+ "updated": "2026-12-26T10:45:33Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10025,6 +10025,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-28T07:54:14Z"
+  },
+  {
+   "id": "d2d9b4231dcf4d67",
+   "company": "Junshi Biosciences (TopAlliance)",
+   "title": "Junshi Biosciences Announces NMPA Acceptance of New Drug Applications for Toripalimab Injection (Subcutaneous) Across 12 Indications - 君实生物",
+   "summary": "Junshi Biosciences Announces NMPA Acceptance of New Drug Applications for Toripalimab Injection (Subcutaneous) Across 12 Indications 君实生物",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNczNLejgtcGtSckVxeUNrV0VkdmxYcEpnckdSUktIRkQwcWZtOEpjWHdoU2ZTWUlCZFluMmZaVUdpc0tkcWZFZXYyclFlc2FJQ2ZSQ3llSTBLeVo4bmZ0UGtsYXNKdXpKaGVrV0NKLUNfREJUeTh2SnFNMDNBNXlfdFdLQWFIZFRQSElBdEV6Ri1mdjA3QkZvMnM1U29meXltVG9oVWJYNnVMcFR0ZmFSWmcwS0JCU2duSWFLbE5IRThvdXBVQm9TSGgwd0JJTVVWZnJZNGFLdF9abzFSWDl3SjdKMFdBTUlRWjQyc25raHptNUtacHRZX1RoazhFUUNmUzM1R2FBTkVuR3ozVUF0R0xjc2ZwenlUdWVza1FzLWpVWE9peDRMZ1o3ZDQ0M2IyNDBoNk5mMmFsWGxLNExMSWdSa3B5S1N0NzZKTEt5aTRRMjA?oc=5",
+   "published": "2026-06-12T05:22:54Z",
+   "outlet": "君实生物",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-26T10:45:33Z"
   },
   {
    "id": "05fdb3cf004cc54d",
