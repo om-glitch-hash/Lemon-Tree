@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:00:35Z",
+ "updated": "2026-12-27T12:15:22Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3480,6 +3480,17 @@
    "outlet": "Avenzo Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-24T16:24:38Z"
+  },
+  {
+   "id": "dd6e0d17ba50bb34",
+   "company": "Avenzo Therapeutics",
+   "title": "Accelerating a deep, potentially best-in-class clinical-stage pipeline - Avenzo Therapeutics",
+   "summary": "Accelerating a deep, potentially best-in-class clinical-stage pipeline Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBING5XWDRTc0dSOFEtUXEzekFpNFdXUmNTZUdlVDdaRTQwVnc0NEQ5cWRMeVN4Ql9vaWl2RVNObVBGWG5P?oc=5",
+   "published": "2026-11-23T19:26:19Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-27T12:15:22Z"
   },
   {
    "id": "d6e98eb11b09c3c1",
