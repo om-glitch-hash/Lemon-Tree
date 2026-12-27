@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:15:24Z",
+ "updated": "2026-12-27T07:30:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1896,6 +1896,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-20T16:01:54Z"
+  },
+  {
+   "id": "02cb03a3d3592cee",
+   "company": "Avenzo Therapeutics",
+   "title": "Avenzo Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference - Avenzo Therapeutics",
+   "summary": "Avenzo Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSTNPb0xmUUg3X2pCbTVUbldUWm9vdXJ0ODJRdzd2MlhOUndjSExPSlVEak85dmRrN0g5NnFNUklybTlNanpjTEljMGxoUTNON2wwN2dQMXNTT242Qm1iVkRMSXJkTlhRbG5SbVRBT3ZDT3lXMjJaWjVzREZnMGFGZXZQeG5hTmpDUlBvTkFTd0hfVnJ6N0lkck4xdy1iRU9jRkUtb1JGbWhtMDBZMFdnaVljN1p4QVV1Wnd5dWowYndOd2VPNUxvMU5udW9LRWM3ZlQ1WVc0bDNxbFFMTWpET2V4VE9HQ2R4ZVBKdFI3OXZBS09oc1Zv?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-27T07:30:28Z"
   },
   {
    "id": "244688a231564228",
