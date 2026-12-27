@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:45:21Z",
+ "updated": "2026-12-27T20:00:33Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -6120,6 +6120,17 @@
    "outlet": "Securities.io",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T09:35:07Z"
+  },
+  {
+   "id": "dd2c3a4bebf415c7",
+   "company": "Novartis",
+   "title": "Novartis’ Kisqali Cuts Death Risk 19% in Breast Cancer Study - Bloomberg.com",
+   "summary": "Novartis’ Kisqali Cuts Death Risk 19% in Breast Cancer Study Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaW5aemZtUlN0Z21fVmxHY2hGNmMzT3NDU0RVZWN6bTI0a2Z1Wko5YmQzMkNjY0lNb3FNQ1N2ckNQc1RWWlZQMFEtQXFGZVllQzQxWmN0SWUzc0lEb2tQcG1XNlpISjdwTWdfcUd5UXhiUFhJaHBRSllVMXdvc3B3X3R4SEtMa2puOW5waXRTMlNTQVNWc0M5QkRXZmcwNWdoX3ZaSE9wNlo2SzNub1E?oc=5",
+   "published": "2026-10-23T07:00:00Z",
+   "outlet": "Bloomberg.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-27T20:00:33Z"
   },
   {
    "id": "7b144ab455773ee9",
