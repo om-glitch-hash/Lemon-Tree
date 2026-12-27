@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:30:28Z",
+ "updated": "2026-12-27T00:31:11Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -3317,6 +3317,17 @@
    "first_seen": "2026-11-24T05:46:03Z"
   },
   {
+   "id": "00ebdc63e31dbdee",
+   "company": "Pfizer",
+   "title": "Director, KAT6i (Prifetrastat) Launch Lead, US Breast Cancer - Pfizer",
+   "summary": "Director, KAT6i (Prifetrastat) Launch Lead, US Breast Cancer Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04ckx1akIzdjdtbXE4eWtjdWxnS1h1dWVtZ2JfOHJnOUNKZUZNVW1tY2R4T3gzOE5NTEZ3MF9TRzQ5WWwwU2RUSm85X1BkLUhsUXNCS2hic1BfMUhVXzZXU3BIWndMZFpnc05SNg?oc=5",
+   "published": "2026-11-24T01:39:06Z",
+   "outlet": "Pfizer",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T17:44:19Z"
+  },
+  {
    "id": "a90c2c6115f779b1",
    "company": "Roche",
    "title": "US FDA approves Roche’s breast cancer pill for early-stage patients - Y100 WNCY",
@@ -3887,17 +3898,6 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-22T07:57:08Z"
-  },
-  {
-   "id": "00ebdc63e31dbdee",
-   "company": "Pfizer",
-   "title": "Director, KAT6i (Prifetrastat) Launch Lead, US Breast Cancer - Pfizer",
-   "summary": "Director, KAT6i (Prifetrastat) Launch Lead, US Breast Cancer Pfizer",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KdkxoLUYzRGlmQ0RjQnpfSEdzR2E4Y2xWWHJzTzU2eUMxRnZseTdvdnVIZFFIVTNiNGlSUzRtSzViQTk4RlBYbmZRXzhBdUhBR2RSUXl1LWozQ1FQ?oc=5",
-   "published": "2026-11-23T03:19:42Z",
-   "outlet": "Pfizer",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T17:44:19Z"
   },
   {
    "id": "82cffcffb598ff86",
