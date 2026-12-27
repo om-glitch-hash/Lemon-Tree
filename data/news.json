@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:00:34Z",
+ "updated": "2026-12-27T18:15:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -11147,6 +11147,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T09:35:07Z"
+  },
+  {
+   "id": "3f6f10083c6e26f8",
+   "company": "Roche",
+   "title": "Roche’s giredestrant shows 30% reduction in breast cancer recurrence at ASCO 2026 - The Clinical Trial Vanguard",
+   "summary": "Roche’s giredestrant shows 30% reduction in breast cancer recurrence at ASCO 2026 The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWEZXdE9XcmdEWlo0OFNWRVl5VmNNbm1RbHU5Ul80LWJ1cnhtQWlha3BMSF8zSUQxOHNMZm90aXgyWTEwV2ZOeXZ5V0lINnNINGtLSnQ1LWczUHMyR251M1VmaThJQkUwYWZscFRrY3NfQjBncDk2LVhxMzljZmhaX3dmX3hjcXpJVHFtaGF3aXJkaW1kZlJZdkwxTXQ2eWU4VEVsZk8yUE1iZVc2eFFkdlI5a3dVUG5GNDdFLWFfMGM?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-27T18:15:23Z"
   },
   {
    "id": "51ba8d6c32488e75",
