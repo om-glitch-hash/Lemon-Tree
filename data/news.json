@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:15:39Z",
+ "updated": "2026-12-28T04:30:29Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -11323,6 +11323,17 @@
    "outlet": "Pharmaceutical Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
+   "id": "b7d92aa39f3bb3db",
+   "company": "Pfizer",
+   "title": "Rigel Pharma Touts $1B Potential in Newly Licensed Veppanu Despite Fierce SERD Competition - GenomeWeb",
+   "summary": "Rigel Pharma Touts $1B Potential in Newly Licensed Veppanu Despite Fierce SERD Competition GenomeWeb",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcndKVDJrQzlrSTV5SjY0ZXlua1NxUGZNZ096dTZEb19uaU5oZVJ4U013Wl9saktGNXFqUnQzRFJCVzhCbmhaMllkaHZ3NXdHR1l2cnlTeUp0X1JDLUgwY1JtLWh4TVJpMzRLc29JTk1aZnNleWowRmhCbmI4dEdhUEpLMFhIWGhMaVJINUFTV01aaUVMWWxuT2ExVFVyVlBIdmt0R1JoU09zekZwUnZ3WkFlMGNGaU9uQnI2Vw?oc=5",
+   "published": "2026-05-14T07:00:00Z",
+   "outlet": "GenomeWeb",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-28T04:30:29Z"
   },
   {
    "id": "3d67d7007af3afcd",
