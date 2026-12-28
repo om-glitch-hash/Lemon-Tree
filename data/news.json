@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:30:31Z",
+ "updated": "2026-12-28T19:45:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -14436,17 +14436,6 @@
    "outlet": "Oncology News Central",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-12T15:15:17Z"
-  },
-  {
-   "id": "8015f20a7bfe062a",
-   "company": "Arvinas",
-   "title": "2025 Archives - Arvinas",
-   "summary": "2025 Archives Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45ZUhVdFB2d0pocC1UVWg2aGtoX3phSHR0XzhFaVk2MWZVUDVkUGtkQmhobkNRSkZqenlSZWRIdWtjYkdtRUk3RXZPbzg5QVdURzlUQ2pNTkg0aWM?oc=5",
-   "published": "2025-12-28T19:45:24Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-11-19T22:45:09Z"
   }
  ]
 }
