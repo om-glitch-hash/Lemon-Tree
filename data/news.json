@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:00:36Z",
+ "updated": "2026-12-28T13:15:22Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2415,17 +2415,6 @@
    "first_seen": "2026-12-04T01:35:49Z"
   },
   {
-   "id": "43df58695c8c307d",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "Triple-Negative Breast Cancer Clinical Trial Pipeline: 155+ - GlobeNewswire",
-   "summary": "Triple-Negative Breast Cancer Clinical Trial Pipeline: 155+ GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPSVhIQk5RY2l0eU55c0xONVJCRTZCZzItMzI3dWo5SnRHeGFnNUVDdjNpdUNjWVR4YVh6cVVDR1hjZ2w4b3pzc3lHNWtxM19QSGw0S2ZGbkRISFZyTWpMYkU3bHBrV254N1hFR0k0Nk5Zb0REUFplX29UUVVla19SU3draDNOTEtKYk05TEVFcHEyVmJBTnFJZEVIUkdXVHR5OGVQYmR5YjQtUzg3Q1lYQ0RCQnJvbGMxM2w5YXhHM1lIbW5GTUNpcF9zaERVQlpTQkp6RHNQQTUzaXA0Q3hia3RZM3VsRGJ1VWNNMnhERHhsVlJGdGNWNk4tQkxCUUFwNjNZNFdvOV9nZGVXTjBIdHRibFdVRVFOai1kbkdSeGJvXzl6QUZUQlA1RVdENlh0WG4xcjllS2JsY0lidGVxMEJTdnZncGtHZkNB?oc=5",
-   "published": "2026-12-03T18:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-18T16:34:39Z"
-  },
-  {
    "id": "b7786d6be74a05cb",
    "company": "Arvinas",
    "title": "Arvinas Receives FDA Fast Track Designation for ARV-393 (zaloblideg) in Relapsed/Refractory Nodal T-follicular Helper Cell Lymphoma of Angioimmunoblastic Type (nTFHL-AI) - Arvinas",
@@ -2435,6 +2424,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-04T03:24:38Z"
+  },
+  {
+   "id": "43df58695c8c307d",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "Triple-Negative Breast Cancer Clinical Trial Pipeline: 155+ - GlobeNewswire",
+   "summary": "Triple-Negative Breast Cancer Clinical Trial Pipeline: 155+ GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPSVhIQk5RY2l0eU55c0xONVJCRTZCZzItMzI3dWo5SnRHeGFnNUVDdjNpdUNjWVR4YVh6cVVDR1hjZ2w4b3pzc3lHNWtxM19QSGw0S2ZGbkRISFZyTWpMYkU3bHBrV254N1hFR0k0Nk5Zb0REUFplX29UUVVla19SU3draDNOTEtKYk05TEVFcHEyVmJBTnFJZEVIUkdXVHR5OGVQYmR5YjQtUzg3Q1lYQ0RCQnJvbGMxM2w5YXhHM1lIbW5GTUNpcF9zaERVQlpTQkp6RHNQQTUzaXA0Q3hia3RZM3VsRGJ1VWNNMnhERHhsVlJGdGNWNk4tQkxCUUFwNjNZNFdvOV9nZGVXTjBIdHRibFdVRVFOai1kbkdSeGJvXzl6QUZUQlA1RVdENlh0WG4xcjllS2JsY0lidGVxMEJTdnZncGtHZkNB?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T16:34:39Z"
   },
   {
    "id": "142e841c76c17b04",
