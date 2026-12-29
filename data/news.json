@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:15:26Z",
+ "updated": "2026-12-29T12:30:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -8540,6 +8540,17 @@
    "outlet": "The Globe and Mail",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T03:41:48Z"
+  },
+  {
+   "id": "79b2971f0aa3f521",
+   "company": "Pfizer",
+   "title": "Screening for Breast Cancer - Health Answers by Pfizer",
+   "summary": "Screening for Breast Cancer Health Answers by Pfizer",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KZ1h5Si13TVdIUlllMGpxdm52cENMOTR2T21peTR5NEhSMzVxTWVFR2s3SzZ5NENVcGRKb3otR0RUVklaME1EZTdvY0JsZW5Dck9YME1kcnVGNlU5ZnItWmhIQXRkdXN6QXM0WkI2N2UxT0hJdDNlX0M1RzZuSWM?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "outlet": "Health Answers by Pfizer",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-29T12:30:27Z"
   },
   {
    "id": "90922fc55b801e29",
