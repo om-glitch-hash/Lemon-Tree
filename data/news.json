@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:00:43Z",
+ "updated": "2026-12-29T18:15:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2688,6 +2688,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-15T17:45:31Z"
+  },
+  {
+   "id": "717b38b8c6f8d6a0",
+   "company": "Arvinas",
+   "title": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference - Arvinas",
+   "summary": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbDJHaTEtbEdRUy01cTJoOW9leUQ5eVYxLWJlNHhMOFJXYjg5TWNTOThiZFB3MXpCNTdkWlNzaGRCcGV6ZTU4R2VaeFo0MV9zVUFqRGpyRTJHV001b3R6WEkzelg1aUs0bWlzczFCeU9HQzBER1VnNXEzU2hCNTU4Qi1LTkp4VDBiU0hMOGpqLWlmR3BZNmRZU09XM3ZCYU81VTBVWUtjRnRTdVB2WVZQSXl3bzZoUm55M3FCanNmVQ?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-29T18:15:27Z"
   },
   {
    "id": "ecf52a059c32076c",
@@ -9788,7 +9799,7 @@
    "id": "6d2c64ff785fc06c",
    "company": "Pfizer",
    "title": "Ibrance cleared in US for 'double-positive' breast cancer - pharmaphorum",
-   "summary": "Ibrance cleared in US for 'double-positive' breast cancer pharmaphorum",
+   "summary": "Ibrance cleared in US for 'double-positive' breast cancer Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUE0ZDczN09oaElRVTFaMWZBTngtc2dDZDFOb2IwdUlvSkpiSGdMTUNWYkt4SGp2cEtsUzRrRVhKblZFaE5CVXFsOWFnSV90aHoyZjN1VHpMdWNXdVRHdTJNOWYzR1dpYjZmajcyakhpTVNmb29uN2FUV1RkeXVlNFR3cTU?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
