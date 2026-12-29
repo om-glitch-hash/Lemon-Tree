@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:30:27Z",
+ "updated": "2026-12-29T12:45:23Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10014,6 +10014,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-28T02:45:42Z"
+  },
+  {
+   "id": "3ead443a451c9445",
+   "company": "Novartis",
+   "title": "Novartis targets undruggable cancers with $1.9bn Antares Therapeutics deal - Pharmaceutical Technology",
+   "summary": "Novartis targets undruggable cancers with $1.9bn Antares Therapeutics deal Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZlB5UVFOYVlYWWJnRXg1cEpQMVZwMWhtNF9McGg1RWg2OXFVQkRrTmdEUjBtdFlwNWJaN3hxSGpVcjRWWl9BdEZEWXNUUTBQbURrWVVILWhWZkVxVUZ4OVRfMWItR1IyQzBLeElvQ3lUOVJwZ1NReFN6c19uc1dnamFuQ0t2ckRFNkxTVGpxTTFzNTNVUGdRbUFndlgzeWwyX2V4ZXd1TGVOQzlVd1A1RVlTcXZvVDNyNTdGM2N3?oc=5",
+   "published": "2026-06-24T07:00:00Z",
+   "outlet": "Pharmaceutical Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T12:45:23Z"
   },
   {
    "id": "713212870a4de1c9",
