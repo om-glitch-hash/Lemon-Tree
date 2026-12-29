@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:00:55Z",
+ "updated": "2026-12-29T08:15:39Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -600,6 +600,17 @@
    "first_seen": "2026-12-25T13:15:33Z"
   },
   {
+   "id": "7500bb59a8f842e7",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions - Simply Wall St",
+   "summary": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldOQjZpX0JrUGk0MmludVhXZkI2b1VYUHFHVzVUTGZPSzNqb2xOUmEyeUU3dWhlTnlLVDBnNWVjdDgtWG0zMlE3cktMUnUxWXF0MjZEREpTaVcxazZENDBXNnpnSTFEZ3psWGJvdTVtekxzU1dhMldnTUZDeGlUQm1jbU94enBPMmJPT3AzZTBxeUU?oc=5",
+   "published": "2026-12-25T08:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "194a39b3743def0c",
    "company": "Roche",
    "title": "Chugai seeks Japan approval for Roche drug inavolisib to treat PIK3CA-mutated breast cancer - Indian Pharma Post",
@@ -972,17 +983,6 @@
    "outlet": "finance.biggo.com",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
-  },
-  {
-   "id": "7500bb59a8f842e7",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions - Simply Wall St",
-   "summary": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldOQjZpX0JrUGk0MmludVhXZkI2b1VYUHFHVzVUTGZPSzNqb2xOUmEyeUU3dWhlTnlLVDBnNWVjdDgtWG0zMlE3cktMUnUxWXF0MjZEREpTaVcxazZENDBXNnpnSTFEZ3psWGJvdTVtekxzU1dhMldnTUZDeGlUQm1jbU94enBPMmJPT3AzZTBxeUU?oc=5",
-   "published": "2026-12-17T08:00:00Z",
-   "outlet": "Simply Wall St",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "dcb957f019dc1341",
@@ -2237,6 +2237,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-10T02:45:21Z"
+  },
+  {
+   "id": "e0f2886eb1406e02",
+   "company": "Relay Therapeutics",
+   "title": "Relay Therapeutics Completes FDA Meeting on Design of Phase 3 Trial of Zovegalisib Triplet Combination in Front-Line HR+/HER2-, PI3Kα-Mutated Breast Cancer - Relay Therapeutics",
+   "summary": "Relay Therapeutics Completes FDA Meeting on Design of Phase 3 Trial of Zovegalisib Triplet Combination in Front-Line HR+/HER2-, PI3Kα-Mutated Breast Cancer Relay Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbmhZYkVmVUdjSXZQYW1hQjVLT0RDbjhvU1BMbHhYZ2w1aVlOZU5JRVNQZFpBWDI0amwxbTFKdElTTUZSc1Z2bnpSckJNV1JMNTlrbDhhSDdoM05tN1NVMmFHbkROV0Jxb1JtckU2anJBSzJkcndXQ3BFNzBGUGFpMk9wb0plRldsSzBjQXBOQjNDcTY2WERkZEtNRGhTX3JsU2tqaHBkUlhEYWJsMWI2TXB3UnVzYWtWSXpsZQ?oc=5",
+   "published": "2026-12-07T12:00:33Z",
+   "outlet": "Relay Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-29T08:15:39Z"
   },
   {
    "id": "10983aec0a5652ab",
@@ -9755,7 +9766,7 @@
    "id": "6d2c64ff785fc06c",
    "company": "Pfizer",
    "title": "Ibrance cleared in US for 'double-positive' breast cancer - pharmaphorum",
-   "summary": "Ibrance cleared in US for 'double-positive' breast cancer pharmaphorum",
+   "summary": "Ibrance cleared in US for 'double-positive' breast cancer Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUE0ZDczN09oaElRVTFaMWZBTngtc2dDZDFOb2IwdUlvSkpiSGdMTUNWYkt4SGp2cEtsUzRrRVhKblZFaE5CVXFsOWFnSV90aHoyZjN1VHpMdWNXdVRHdTJNOWYzR1dpYjZmajcyakhpTVNmb29uN2FUV1RkeXVlNFR3cTU?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -11889,7 +11900,7 @@
    "id": "009d4b1780401373",
    "company": "Pfizer",
    "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
-   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
    "published": "2026-05-04T07:00:00Z",
    "outlet": "pharmaphorum",
