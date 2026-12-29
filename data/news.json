@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:00:32Z",
+ "updated": "2026-12-29T11:15:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1821,6 +1821,17 @@
    "first_seen": "2026-12-10T19:15:24Z"
   },
   {
+   "id": "d6d1e8a54df5530f",
+   "company": "Celcuity",
+   "title": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
+   "summary": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium Celcuity",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1dBYnU1WktZenBoRUlGYy1sSkJHU1MtbTNZcTVCSjI4dmVLSnI2ZW1LU3RBMjNzZVNIM1JSczNCNFpjQUEyaThxbXp3YmFzWGZVQXhLUFpzZ3NGbi04R1pEOERQYTlEa2hqTVRvUktPOTZycFdYTGU3U3d0UGdwUHBpSlU0ajJ5Zlp3aEJYVndVSFFKZkhoREY4NE93MXdoY1VqUkNZWnlNdXZ2bDg2SFIyMWNwdmc?oc=5",
+   "published": "2026-12-10T13:00:55Z",
+   "outlet": "Celcuity",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-17T06:15:22Z"
+  },
+  {
    "id": "f5baff0425533a96",
    "company": "Olema Oncology",
    "title": "Olema's experimental breast cancer pills shrank tumors in early trials—but confirmed responses were lower - Medical Daily",
@@ -1841,17 +1852,6 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-12-10T16:30:24Z"
-  },
-  {
-   "id": "d6d1e8a54df5530f",
-   "company": "Celcuity",
-   "title": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
-   "summary": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1dBYnU1WktZenBoRUlGYy1sSkJHU1MtbTNZcTVCSjI4dmVLSnI2ZW1LU3RBMjNzZVNIM1JSczNCNFpjQUEyaThxbXp3YmFzWGZVQXhLUFpzZ3NGbi04R1pEOERQYTlEa2hqTVRvUktPOTZycFdYTGU3U3d0UGdwUHBpSlU0ajJ5Zlp3aEJYVndVSFFKZkhoREY4NE93MXdoY1VqUkNZWnlNdXZ2bDg2SFIyMWNwdmc?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "Celcuity",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-12-17T06:15:22Z"
   },
   {
    "id": "905d3feb3298de1f",
@@ -2287,8 +2287,8 @@
    "company": "BeOne Medicines (ex-BeiGene)",
    "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next - TradingView",
    "summary": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-   "published": "2026-12-06T08:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb2JJUm1hVUhwc054eGV4VWd1eWU4YXpUc0lvMDg4NjJDcFdUeTBHVmtWb2tqaXJBT1lvMFlPUzc4ODcwQUNkenkwcEc1Z3BOVUtXeXEwQm1XZTNXejhYLUE4MEJrRzUtRWV0VVNqRVRlTEYzQm1ob1JieVZVLUVPODlpaDBGaGRHWVhXeVNJRllUR2xFT0VXc0Z0b3haQnh5d1hkRy00MWd5a2VFLUpLcXhDTXJQNXpBSzFmZWFlWTZQMWJjQlNXSUZtOGZSbXJwNEczTkFsZGNxQU1pTnk0akZlT1VDLTJBcHludlJYNXI3TkFBU05VMW9lTnBmLVhLUlRhQnJjTQ?oc=5",
+   "published": "2026-12-07T08:00:00Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T17:30:24Z"
