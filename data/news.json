@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:15:24Z",
+ "updated": "2026-12-29T03:30:30Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -13039,6 +13039,17 @@
    "outlet": "HealthExec",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T04:00:29Z"
+  },
+  {
+   "id": "a37a1622c3ccace7",
+   "company": "Novartis",
+   "title": "Novartis sued for allegedly leaking data on breast cancer patient to Google, Contentsquare - Health Exec",
+   "summary": "Novartis sued for allegedly leaking data on breast cancer patient to Google, Contentsquare Health Exec",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0dfeTg1a3N1SkJMMllUdWUxSDNPaFlpX0RqMVVYRE9LZ2pMNEJ6Z2I5UmpGV2oxS2h2T1dnOEJfR3VGSWpLbjdweDdTZ1ZCMldLb1hRWEplUmh3LS0teHpFRkZXNGpjbWZTQW9QMmNfd1dZWmpwWWEtWG1HTjk1QnlKS3hISm5Od0lGNDg3TW1TLXNkcHQ4UW9MUGdISE11Xzgyb3dZTXZiSnBsTm1wa3phRVhzaUVYNWFBb2p2X1hIbFpMWXdBdkUyeFBKUQ?oc=5",
+   "published": "2026-03-25T07:00:00Z",
+   "outlet": "Health Exec",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T03:30:30Z"
   },
   {
    "id": "f72df39f8041711b",
