@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:45:23Z",
+ "updated": "2026-12-29T13:00:56Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -600,6 +600,17 @@
    "first_seen": "2026-12-25T13:15:33Z"
   },
   {
+   "id": "7500bb59a8f842e7",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions - Simply Wall St",
+   "summary": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldOQjZpX0JrUGk0MmludVhXZkI2b1VYUHFHVzVUTGZPSzNqb2xOUmEyeUU3dWhlTnlLVDBnNWVjdDgtWG0zMlE3cktMUnUxWXF0MjZEREpTaVcxazZENDBXNnpnSTFEZ3psWGJvdTVtekxzU1dhMldnTUZDeGlUQm1jbU94enBPMmJPT3AzZTBxeUU?oc=5",
+   "published": "2026-12-25T08:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T17:30:24Z"
+  },
+  {
    "id": "194a39b3743def0c",
    "company": "Roche",
    "title": "Chugai seeks Japan approval for Roche drug inavolisib to treat PIK3CA-mutated breast cancer - Indian Pharma Post",
@@ -972,17 +983,6 @@
    "outlet": "finance.biggo.com",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
-  },
-  {
-   "id": "7500bb59a8f842e7",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions - Simply Wall St",
-   "summary": "BeOne Medicines (NasdaqGS:ONC) Stock Forecast & Analyst Predictions Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldOQjZpX0JrUGk0MmludVhXZkI2b1VYUHFHVzVUTGZPSzNqb2xOUmEyeUU3dWhlTnlLVDBnNWVjdDgtWG0zMlE3cktMUnUxWXF0MjZEREpTaVcxazZENDBXNnpnSTFEZ3psWGJvdTVtekxzU1dhMldnTUZDeGlUQm1jbU94enBPMmJPT3AzZTBxeUU?oc=5",
-   "published": "2026-12-17T08:00:00Z",
-   "outlet": "Simply Wall St",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T17:30:24Z"
   },
   {
    "id": "dcb957f019dc1341",
@@ -1821,6 +1821,17 @@
    "first_seen": "2026-12-10T19:15:24Z"
   },
   {
+   "id": "d6d1e8a54df5530f",
+   "company": "Celcuity",
+   "title": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
+   "summary": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium Celcuity",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1dBYnU1WktZenBoRUlGYy1sSkJHU1MtbTNZcTVCSjI4dmVLSnI2ZW1LU3RBMjNzZVNIM1JSczNCNFpjQUEyaThxbXp3YmFzWGZVQXhLUFpzZ3NGbi04R1pEOERQYTlEa2hqTVRvUktPOTZycFdYTGU3U3d0UGdwUHBpSlU0ajJ5Zlp3aEJYVndVSFFKZkhoREY4NE93MXdoY1VqUkNZWnlNdXZ2bDg2SFIyMWNwdmc?oc=5",
+   "published": "2026-12-10T13:00:55Z",
+   "outlet": "Celcuity",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-17T06:15:22Z"
+  },
+  {
    "id": "f5baff0425533a96",
    "company": "Olema Oncology",
    "title": "Olema's experimental breast cancer pills shrank tumors in early trials—but confirmed responses were lower - Medical Daily",
@@ -1841,17 +1852,6 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-12-10T16:30:24Z"
-  },
-  {
-   "id": "d6d1e8a54df5530f",
-   "company": "Celcuity",
-   "title": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
-   "summary": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1dBYnU1WktZenBoRUlGYy1sSkJHU1MtbTNZcTVCSjI4dmVLSnI2ZW1LU3RBMjNzZVNIM1JSczNCNFpjQUEyaThxbXp3YmFzWGZVQXhLUFpzZ3NGbi04R1pEOERQYTlEa2hqTVRvUktPOTZycFdYTGU3U3d0UGdwUHBpSlU0ajJ5Zlp3aEJYVndVSFFKZkhoREY4NE93MXdoY1VqUkNZWnlNdXZ2bDg2SFIyMWNwdmc?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "Celcuity",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-12-17T06:15:22Z"
   },
   {
    "id": "905d3feb3298de1f",
