@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:00:49Z",
+ "updated": "2026-12-29T04:15:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1821,6 +1821,17 @@
    "first_seen": "2026-12-10T19:15:24Z"
   },
   {
+   "id": "d6d1e8a54df5530f",
+   "company": "Celcuity",
+   "title": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
+   "summary": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium Celcuity",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1dBYnU1WktZenBoRUlGYy1sSkJHU1MtbTNZcTVCSjI4dmVLSnI2ZW1LU3RBMjNzZVNIM1JSczNCNFpjQUEyaThxbXp3YmFzWGZVQXhLUFpzZ3NGbi04R1pEOERQYTlEa2hqTVRvUktPOTZycFdYTGU3U3d0UGdwUHBpSlU0ajJ5Zlp3aEJYVndVSFFKZkhoREY4NE93MXdoY1VqUkNZWnlNdXZ2bDg2SFIyMWNwdmc?oc=5",
+   "published": "2026-12-10T13:00:55Z",
+   "outlet": "Celcuity",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-17T06:15:22Z"
+  },
+  {
    "id": "f5baff0425533a96",
    "company": "Olema Oncology",
    "title": "Olema's experimental breast cancer pills shrank tumors in early trials—but confirmed responses were lower - Medical Daily",
@@ -1841,17 +1852,6 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": "2026-12-10T16:30:24Z"
-  },
-  {
-   "id": "d6d1e8a54df5530f",
-   "company": "Celcuity",
-   "title": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium - Celcuity",
-   "summary": "Celcuity Announces Presentation of Results of a Matching-Adjusted Indirect Comparison of Gedatolisib Regimens versus Giredestrant plus Everolimus in HR+/HER2- Advanced Breast Cancer at the 2026 San Antonio Breast Cancer Symposium Celcuity",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1dBYnU1WktZenBoRUlGYy1sSkJHU1MtbTNZcTVCSjI4dmVLSnI2ZW1LU3RBMjNzZVNIM1JSczNCNFpjQUEyaThxbXp3YmFzWGZVQXhLUFpzZ3NGbi04R1pEOERQYTlEa2hqTVRvUktPOTZycFdYTGU3U3d0UGdwUHBpSlU0ajJ5Zlp3aEJYVndVSFFKZkhoREY4NE93MXdoY1VqUkNZWnlNdXZ2bDg2SFIyMWNwdmc?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "Celcuity",
-   "method": "newsroom via Google News (site:) (own feed blocked)",
-   "first_seen": "2026-12-17T06:15:22Z"
   },
   {
    "id": "905d3feb3298de1f",
@@ -11889,7 +11889,7 @@
    "id": "009d4b1780401373",
    "company": "Pfizer",
    "title": "Pfizer, Arvinas join SERD club with Veppanu approval - pharmaphorum",
-   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval pharmaphorum",
+   "summary": "Pfizer, Arvinas join SERD club with Veppanu approval Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVZldnktTHB4U2NMQ2l2OWZ5YWxld1R5Tl9XNHJRYS05NnNlQzV5WjZuVjhPSmd3Y1JKNUtWazNLM0tBcF92NVNNeGV3ZjU1U3NvS1p3bTZwbDE3cmh3U0lHaTQ3Y2Q3Q2pjQTJtZHZFN3Q3Ym8tLXVTOEZDUXB6VjdR?oc=5",
    "published": "2026-05-04T07:00:00Z",
    "outlet": "pharmaphorum",
