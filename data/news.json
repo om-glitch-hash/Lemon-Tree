@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:45:39Z",
+ "updated": "2026-12-30T19:00:38Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5577,7 +5577,7 @@
    "title": "Pfizer Q3'26 earnings: Second Elrexfio Phase III win, pipeline cuts, and raised full-year guidance - AllSci",
    "summary": "Pfizer Q3'26 earnings: Second Elrexfio Phase III win, pipeline cuts, and raised full-year guidance AllSci",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazJwRHU0cE52dmtLTWV0RWVWS0NiZ19EN0JNcFliMmlUZHlJZTRCTlVoZ1RXOF9xMVhZUF80VGk4V194Y3p0RTA0bVE2LThpVnpfblZMXzI2R1FhUFg2TGhBZjJpRE9mVjRmcmpDdEdZbUp4a1JDbGhLTUQyWWx6Y1dwNEYyX1A4VzRBQlMtT0pPTy1fb3JUamJfRQ?oc=5",
-   "published": "2026-11-04T11:37:41Z",
+   "published": "2026-11-04T08:00:00Z",
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-07T08:01:48Z"
@@ -12027,6 +12027,17 @@
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-25T13:15:33Z"
+  },
+  {
+   "id": "9aa44f8b37771557",
+   "company": "Pfizer",
+   "title": "Guardant Health gets FDA nod for new Pfizer, Arvinas breast cancer drug companion - FirstWord Pharma",
+   "summary": "Guardant Health gets FDA nod for new Pfizer, Arvinas breast cancer drug companion FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81VGpIVlU3WmtaMENPdlB6bWN6dE9YX3NRcGhhQ3dUOGNlX3FnOUhOZFlXWllwSlloSmZlTVB0UlJiejdaX1NqejBtdFNyWUE1LWpR?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T19:00:38Z"
   },
   {
    "id": "61fff8fc550af460",
