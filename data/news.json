@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:45:26Z",
+ "updated": "2026-12-30T10:00:37Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "c0fb86d3db13a940",
+   "company": "Relay Therapeutics",
+   "title": "0001193125-26-447294 | 10-Q - Relay Therapeutics",
+   "summary": "0001193125-26-447294 | 10-Q Relay Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10ay00SThsNXdOaXdsbjRadWZFbTNPV0wyNkFfUE5YTjVGcmFHN01QUXlITFNsUHctLUROaFZFU1dqWUNFcFkwOFRYQmlvXzRBSlRUcU1Edk1scEY0UkNZYnh3S25xOEp5N20yVmNxQmRmcS12dGdyZnZsYUk?oc=5",
+   "published": "2026-12-30T02:03:39Z",
+   "outlet": "Relay Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-30T10:00:37Z"
+  },
   {
    "id": "bdc494731124bc16",
    "company": "BeOne Medicines (ex-BeiGene)",
