@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:30:26Z",
+ "updated": "2026-12-30T21:45:43Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4923,17 +4923,6 @@
    "first_seen": "2026-11-24T15:08:30Z"
   },
   {
-   "id": "11175937e11e094a",
-   "company": "Roche",
-   "title": "Faeth signs Roche supply deal to trial PIKTOR with giredestrant in HR+/HER2- breast cancer - AllSci",
-   "summary": "Faeth signs Roche supply deal to trial PIKTOR with giredestrant in HR+/HER2- breast cancer AllSci",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aG5kR2xEWlVKSU9lQkRPMlR2NDNSRDEyd0U5NUxEOHNieV90cDQ0bGpnMmpVNGNCX2FEQ05TeF85NkVrb2YyaG1RVy1GZmdCSEoxSWV6UkhlRVNtU3NLMHNrM0Vqanpjankzclc3ZUNTWTBjVVA2akln?oc=5",
-   "published": "2026-11-16T14:26:00Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-06T13:07:52Z"
-  },
-  {
    "id": "e5b95298d5700393",
    "company": "Roche",
    "title": "Faeth Therapeutics signs Roche supply deal for breast cancer trial - Mugglehead Investment Magazine",
@@ -4954,6 +4943,17 @@
    "outlet": "",
    "method": "newsroom page (scraped)",
    "first_seen": null
+  },
+  {
+   "id": "11175937e11e094a",
+   "company": "Roche",
+   "title": "Faeth signs Roche supply deal to trial PIKTOR with giredestrant in HR+/HER2- breast cancer - AllSci",
+   "summary": "Faeth signs Roche supply deal to trial PIKTOR with giredestrant in HR+/HER2- breast cancer AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aG5kR2xEWlVKSU9lQkRPMlR2NDNSRDEyd0U5NUxEOHNieV90cDQ0bGpnMmpVNGNCX2FEQ05TeF85NkVrb2YyaG1RVy1GZmdCSEoxSWV6UkhlRVNtU3NLMHNrM0Vqanpjankzclc3ZUNTWTBjVVA2akln?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "e8b551f94c79001f",
