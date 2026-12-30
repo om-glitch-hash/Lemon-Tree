@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:00:38Z",
+ "updated": "2026-12-30T19:15:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10388,6 +10388,17 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T19:13:56Z"
+  },
+  {
+   "id": "2f3e25033f3329af",
+   "company": "Novartis",
+   "title": "#ASCO21: Novartis keeps building out survival data for Kisqali, hoping to add pressure on Pfizer's Ibrance - Endpoints News",
+   "summary": "#ASCO21: Novartis keeps building out survival data for Kisqali, hoping to add pressure on Pfizer's Ibrance Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVWI1c3J6Z2gzTy1ENzBPdVpraV9WTVRCWGVpdWtxei1wNGhZSXdQZURwaFRnZlNWcF9QbnJJQm50SmpFUUVaNmlMcm02ZzFubmRON054djZVTjYwVFJfb3VqeEo4MmZSQzFEU1RhWTdIbXRCekF2cnM1Rk44UXhVQTBHOXo1N0NvWHZETkphTnhsWko5X3lDM1lWUk5qXzNHekdpN3Jna2h6OU5sWGJHMDNNX0lkY1VXdDR2Y1pORXFFd1o5anNKWWlIcw?oc=5",
+   "published": "2026-06-03T07:00:00Z",
+   "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T19:15:26Z"
   },
   {
    "id": "48636b0536817bec",
