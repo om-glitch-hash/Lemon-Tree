@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:30:45Z",
+ "updated": "2026-12-30T23:45:24Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -2468,6 +2468,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T16:34:39Z"
+  },
+  {
+   "id": "de9abe5caaf5473d",
+   "company": "Novartis",
+   "title": "Brand Manager Breast Cancer - Novartis",
+   "summary": "Brand Manager Breast Cancer Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSEN0YzFxelp2ZGhCdkVjSTNUT3Jvc1dkbzQ3aWZOdUJnbHJXS0lQTjRqUnZoOXFJYjJVZGx2QjhKZWxSN1dmZFdJVlNaSG13WGFOdnpUejJGZlNTZEVTdFJvUXJPNVNyZkx3bUVRZklGOHZ6bkQyeW93MTlDVkg4TjZQTzlEM01BR3hGOVp4bDYwMUtLSWlUU1lTWGtUbV9hU2hBTnEzYXk?oc=5",
+   "published": "2026-12-03T07:45:05Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-30T23:45:24Z"
   },
   {
    "id": "142e841c76c17b04",
