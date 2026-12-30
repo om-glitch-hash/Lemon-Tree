@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:30:30Z",
+ "updated": "2026-12-30T20:45:26Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "a4f0b584e1e7b4f4",
+   "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
+   "title": "LeonaBio: Sermonix Pharmaceuticals Distributes 2.54M Shares - StockTitan",
+   "summary": "LeonaBio: Sermonix Pharmaceuticals Distributes 2.54M Shares StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY21MZ3R2UlJka0JTTXJra21aM2loWW91eUhEaXE3aXY1X0ZyeU9qQVBrRTdjNHRValQ4aDNlaUJtSnR0Skt5R2VuQlJGWkVpQzNVLXJxNTNXcUszNFdScVRvNUEzY1dFMHVaX3hhRUVNNWNySnhCS1lYbkpNY3ZSOWJ6U0p3cmctQlA4UkQ4TjRDUVhGOVUzaUxYWFkwQi1pM1lIVzRYZHpEUVU?oc=5",
+   "published": "2026-12-30T20:40:33Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed) (own feed blocked)",
+   "first_seen": "2026-12-30T20:45:26Z"
+  },
   {
    "id": "c0fb86d3db13a940",
    "company": "Relay Therapeutics",
