@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:30:45Z",
+ "updated": "2026-12-31T16:45:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -5174,6 +5174,17 @@
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-21T20:46:08Z"
+  },
+  {
+   "id": "724a940171f42821",
+   "company": "Eli Lilly",
+   "title": "Prof Johnston: CDK4/6 Inhibitor Efficacy and Safety Results in High-Risk HR+, HER2- EBC - Eli Lilly",
+   "summary": "Prof Johnston: CDK4/6 Inhibitor Efficacy and Safety Results in High-Risk HR+, HER2- EBC Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSExHTXp6eURUUlVCUHhKOG5kbXVnVFFfdGh0aEZHZ2ZOMUJmdVlJM0dfQk0tTTU2R0ZLelVCQ0xBVmFZczVBSGZmc1Y1VmJUZWZrNnp0OGg0blYwdVI5NGJqVjU2UXVBSFJHTUg5djhjc1pJM3hMVmQwbkpWemVBaUR5MXhBVXppUkp3QjM0d3g0SktDSmtxTlYxNnlITmZGcW1IbGt0aE5wOER0YlBuVEY5aEVPX29DdVFjQ3JCaF9zMzQ0ZTVyOGdBOHVFSGJfSktHdzY1UDg?oc=5",
+   "published": "2026-11-15T09:32:13Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2026-12-31T16:45:19Z"
   },
   {
    "id": "56af7d71cc4ae40f",
@@ -13396,7 +13407,7 @@
    "id": "8a61eedf36bf14ae",
    "company": "Novartis",
    "title": "Novartis snaps up PI3Kα breast cancer drug in $3bn deal - pharmaphorum",
-   "summary": "Novartis snaps up PI3Kα breast cancer drug in $3bn deal pharmaphorum",
+   "summary": "Novartis snaps up PI3Kα breast cancer drug in $3bn deal Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGt3elZYT09SdDdmTW13b1FtOUpxbEdUT2NCWktJakpDWlpPejJsak93Ti1GYXN3WXpxM2JudzJMUFNpZVhTcENRNy14UWhGRUplUFhGeW9XMTlSeUNqbjNlUHozX2g1N1lsaVJIZ25LWVNSN0dpWTZ1SEVVRld4ZENuNGI?oc=5",
    "published": "2026-03-20T07:00:00Z",
    "outlet": "pharmaphorum",
