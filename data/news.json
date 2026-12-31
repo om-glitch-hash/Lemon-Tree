@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:15:29Z",
+ "updated": "2026-12-31T00:30:31Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -9288,6 +9288,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-11-23T05:54:41Z"
+  },
+  {
+   "id": "38afd690046667ab",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines to Invest USD300 Million Expanding New Jersey Facility - Yicai Global",
+   "summary": "BeOne Medicines to Invest USD300 Million Expanding New Jersey Facility Yicai Global",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbWNhdlFvdzZZZElEN3hwTlFwZWhIS1dTMkZwMmFlRU43SmtRZVY5cGhDMjNRSGtHYjhXY0h3a0VOZ0xzWmhZNVdacHpyTmtjcHFUMmMxNVU5S1V6RFhjMWROSU5uR3hsUktlZ01mR0VVb2l5dDh2ZTZDVEE0TmpfRHh1U2tTSDh5TjhRUnNYSGxycDVybGZFNFF2aklaUmNKNmd0X0FB?oc=5",
+   "published": "2026-07-24T12:09:12Z",
+   "outlet": "Yicai Global",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-31T00:30:31Z"
   },
   {
    "id": "6a5a040bb1f26a02",
