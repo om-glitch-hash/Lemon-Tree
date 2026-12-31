@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:49:44Z",
+ "updated": "2026-12-31T08:00:32Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -11094,6 +11094,17 @@
    "first_seen": "2026-12-26T23:30:30Z"
   },
   {
+   "id": "5db49d5ef5564d07",
+   "company": "Pfizer",
+   "title": "Pfizer’s VEPPANU License With Rigel Adds New Angle To PFE Story - Yahoo Finance",
+   "summary": "Pfizer’s VEPPANU License With Rigel Adds New Angle To PFE Story Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaE5DdGJtZjFmSV9qbG5VMUhEUmNRZkItVW1zMXhaRnNWR2J1SkZpbG56UnE2MnRWLV9ZNXN0X2Y0RXFEbk1LOEJZUzQ3MjlGZVFpUmtSZTBTRnFSajdVZ1UxWlBrYmJPVEJUVFgyanAzVHo0RFA0cVRQTUlsd2tyV19PS1RYWWE3RzZ1S3BURlhYb1VtUzMtM1NVWEV6S2RNS1FCRw?oc=5",
+   "published": "2026-05-21T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T13:07:52Z"
+  },
+  {
    "id": "c8872418d93a7a5d",
    "company": "Relay Therapeutics",
    "title": "Relay Therapeutics Announces Pricing of Public Offering of Common Stock - Relay Therapeutics",
@@ -11125,17 +11136,6 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T09:40:28Z"
-  },
-  {
-   "id": "5db49d5ef5564d07",
-   "company": "Pfizer",
-   "title": "Pfizer’s VEPPANU License With Rigel Adds New Angle To PFE Story - Yahoo Finance",
-   "summary": "Pfizer’s VEPPANU License With Rigel Adds New Angle To PFE Story Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaE5DdGJtZjFmSV9qbG5VMUhEUmNRZkItVW1zMXhaRnNWR2J1SkZpbG56UnE2MnRWLV9ZNXN0X2Y0RXFEbk1LOEJZUzQ3MjlGZVFpUmtSZTBTRnFSajdVZ1UxWlBrYmJPVEJUVFgyanAzVHo0RFA0cVRQTUlsd2tyV19PS1RYWWE3RzZ1S3BURlhYb1VtUzMtM1NVWEV6S2RNS1FCRw?oc=5",
-   "published": "2026-05-20T07:00:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-06T13:07:52Z"
   },
   {
    "id": "6bef7c88eafda444",
