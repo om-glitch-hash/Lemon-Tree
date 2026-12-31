@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:00:33Z",
+ "updated": "2026-12-31T02:15:27Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "663038e0b981659e",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines stock: TER-2013 trial registered in China - AD HOC NEWS",
+   "summary": "BeOne Medicines stock: TER-2013 trial registered in China AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUW1VcU5leWdmRW9CZndsaVF1QWlDWEpmTEhpS2VOVmxtWG9ZaW5HZ1BJbHhiT05oaUh5c096OG9UYXNQSzBrRjhsTDNQUkRYMW9VcnNUS2QwejRjYTFsb0pxYUp5ZkJRNGxaWENRc1NnVzBFWjE4VXNNajV5Tm1ZSDN4UnliTDVXaWk0STFFcktndnJDT2Zzd0FjNDZoaVZwQ2wtS0ZIVmk1X25xRXo3SmJOWkZYZw?oc=5",
+   "published": "2026-12-31T02:08:44Z",
+   "outlet": "AD HOC NEWS",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-31T02:15:27Z"
+  },
   {
    "id": "a4f0b584e1e7b4f4",
    "company": "LeonaBio (ex-Athira; lasofoxifene licensee)",
