@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:30:28Z",
+ "updated": "2027-01-01T09:45:19Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -4822,6 +4822,17 @@
    "outlet": "PharmExec.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T04:00:29Z"
+  },
+  {
+   "id": "8ac0972b8e3b3bb4",
+   "company": "Roche",
+   "title": "FDA Approves Giredestrant Plus Everolimus for ER-Positive Advanced Breast Cancer With ESR1 Mutations - Oncodaily",
+   "summary": "FDA Approves Giredestrant Plus Everolimus for ER-Positive Advanced Breast Cancer With ESR1 Mutations Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rRnluQllfMS1EZUJRRDNlc3dpMEY2Q2h3ZGNRSHlscjJyMzZmb1lpcmoyU2pHMy1jLUtKcUJSbGN5QnBPd2hHZ2VRRjcyS2wwUlE2OEE2bE1hdDVhUEhZVjVB?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Oncodaily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2027-01-01T09:45:19Z"
   },
   {
    "id": "9f524befebb04621",
