@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:00:27Z",
+ "updated": "2027-01-01T19:15:20Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1027,17 +1027,6 @@
    "outlet": "Relay Therapeutics",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2027-01-01T18:00:28Z"
-  },
-  {
-   "id": "dcb957f019dc1341",
-   "company": "BeOne Medicines (ex-BeiGene)",
-   "title": "BeOne Medicines invests $300 million in New Jersey expansion - scanx.trade",
-   "summary": "BeOne Medicines invests $300 million in New Jersey expansion scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGg1WXQ2eHktTzdib01WOXF5REI3QjR5VUJnLVBPcTlULVk0bzlwLWRvQmh4TWcwTjNVTzZidndFSU1zbXc5d1BhRVhIX0VyaU9JZk1wT3NSNklVUWpWRzJ5VUl1Y2NzRlAzN2dYY2kwN044ZDd2UXZicEpqRE5kdlNNMUxfMjlHWUFuOUFtOTFGUFRVekZpLWFpdFdXdWNBWXg5WUFmeXNacDZmaExWOXVCNFdva0k?oc=5",
-   "published": "2026-12-16T19:53:23Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T22:32:30Z"
   },
   {
    "id": "21d6645252bf1a92",
@@ -9398,6 +9387,17 @@
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:) (own feed blocked)",
    "first_seen": "2026-12-10T03:00:25Z"
+  },
+  {
+   "id": "dcb957f019dc1341",
+   "company": "BeOne Medicines (ex-BeiGene)",
+   "title": "BeOne Medicines invests $300 million in New Jersey expansion - scanx.trade",
+   "summary": "BeOne Medicines invests $300 million in New Jersey expansion scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGg1WXQ2eHktTzdib01WOXF5REI3QjR5VUJnLVBPcTlULVk0bzlwLWRvQmh4TWcwTjNVTzZidndFSU1zbXc5d1BhRVhIX0VyaU9JZk1wT3NSNklVUWpWRzJ5VUl1Y2NzRlAzN2dYY2kwN044ZDd2UXZicEpqRE5kdlNNMUxfMjlHWUFuOUFtOTFGUFRVekZpLWFpdFdXdWNBWXg5WUFmeXNacDZmaExWOXVCNFdva0k?oc=5",
+   "published": "2026-07-23T07:00:00Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T22:32:30Z"
   },
   {
    "id": "0e0b4a242451463d",
