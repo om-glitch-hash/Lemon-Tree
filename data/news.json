@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:45:23Z",
+ "updated": "2027-01-01T05:00:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1082,6 +1082,17 @@
    "outlet": "Pfizer",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-17T17:31:00Z"
+  },
+  {
+   "id": "3444358b0766945e",
+   "company": "Eli Lilly",
+   "title": "Imlunestrant EMBER-3 OS Efficacy | SABCS 2026 | Lilly HCP - Eli Lilly",
+   "summary": "Imlunestrant EMBER-3 OS Efficacy | SABCS 2026 | Lilly HCP Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUdQRHQzQU5GUGtxeXFMVW9FV1BuZHAwVVc5T3lMV2ZvLVZncUhzdlVzbHhtWVlENElBYnJqa2FpRkJPclUyd2VDT1FZVnFYNHRxT3lZSm5qcHBQa3A2empKRk5OeldFUWpRaDJyaHM3TnZhbk94SFg4YUdsYktJVFhyMnlSdTQyNHpueHV3?oc=5",
+   "published": "2026-12-16T04:27:58Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2027-01-01T05:00:28Z"
   },
   {
    "id": "f796ca68f81c878d",
