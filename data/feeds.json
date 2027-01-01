@@ -39,7 +39,7 @@
   "method": "newsroom via Google News (site:) (own feed blocked)",
   "filter": false,
   "sig": "[\"https://ir.olema.com/\", \"https://ir.olema.com/rss/news-releases.xml\", null, null, null]",
-  "checked": "2026-12-31T03:15:26Z"
+  "checked": "2027-01-01T07:45:18Z"
  },
  "Relay Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Arelaytx.com&hl=en-US&gl=US&ceid=US:en",
