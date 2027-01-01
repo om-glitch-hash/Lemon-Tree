@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:45:21Z",
+ "updated": "2027-01-01T18:00:28Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -1016,6 +1016,17 @@
    "outlet": "finance.biggo.com",
    "method": "news search (newsroom not indexed) (own feed blocked)",
    "first_seen": "2026-12-19T13:15:45Z"
+  },
+  {
+   "id": "1f6fd5a3b3ca817b",
+   "company": "Relay Therapeutics",
+   "title": "Board of Directors - Relay Therapeutics",
+   "summary": "Board of Directors Relay Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qbDFkLVFVaEk2TFpjUFU5ZFdITW5DX3l1OUxBeFp4cHdudWs5a0lPeWdpQ2FkaFc3cFRvaHJpOEZIS0daOXNtRlM4RG5JQmZWWHE2SDdreVEyNlZwOGFpU0tNZnNKVEtPNC1tcE4wTF8?oc=5",
+   "published": "2026-12-17T03:54:20Z",
+   "outlet": "Relay Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2027-01-01T18:00:28Z"
   },
   {
    "id": "dcb957f019dc1341",
