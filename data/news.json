@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:30:23Z",
+ "updated": "2027-01-01T12:45:37Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -710,17 +710,6 @@
    "first_seen": "2026-12-23T13:15:24Z"
   },
   {
-   "id": "bf23fab64e1d204b",
-   "company": "Roche",
-   "title": "Roche Pins Hopes for Oncology Business on Breast-Cancer Pill - WSJ",
-   "summary": "Roche Pins Hopes for Oncology Business on Breast-Cancer Pill WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMG9uandrWFhJT3h2N0Y3bzc0bmpNOWpjMDJXeGJHNHdYVWZTU0cwLUxjYmZVV2JyNnZfVW9lelNLYktxdm1fU1BTUFpyZnBEOGZtR0lWUTlwclI5V1YtQWJaUTdtODhPZmhRQzRpUWwzRHNscDYzeHdSbk1EZXVYdHJwZkhLRExva3M3TXJMRDNvWlRpSVRnTTN5QXFlRVVUQzdQZ1N3?oc=5",
-   "published": "2026-12-23T12:53:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-23T13:00:32Z"
-  },
-  {
    "id": "0084740e39fee218",
    "company": "Novartis",
    "title": "A Study Characterizing the Elevated Liver Enzymes in Ribociclib Treated HR+ HER2- Advanced Breast Cancer Patients Using a Machine Learning Approach With Real-world Data - Novartis",
@@ -730,6 +719,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-25T18:15:23Z"
+  },
+  {
+   "id": "bf23fab64e1d204b",
+   "company": "Roche",
+   "title": "Roche Pins Hopes for Oncology Business on Breast-Cancer Pill - WSJ",
+   "summary": "Roche Pins Hopes for Oncology Business on Breast-Cancer Pill WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMG9uandrWFhJT3h2N0Y3bzc0bmpNOWpjMDJXeGJHNHdYVWZTU0cwLUxjYmZVV2JyNnZfVW9lelNLYktxdm1fU1BTUFpyZnBEOGZtR0lWUTlwclI5V1YtQWJaUTdtODhPZmhRQzRpUWwzRHNscDYzeHdSbk1EZXVYdHJwZkhLRExva3M3TXJMRDNvWlRpSVRnTTN5QXFlRVVUQzdQZ1N3?oc=5",
+   "published": "2026-12-23T08:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-23T13:00:32Z"
   },
   {
    "id": "c4030cd80325d208",
