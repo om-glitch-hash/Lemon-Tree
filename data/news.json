@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:15:21Z",
+ "updated": "2027-01-02T14:30:21Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -588,6 +588,17 @@
   }
  ],
  "items": [
+  {
+   "id": "46e867be301f3e18",
+   "company": "Avenzo Therapeutics",
+   "title": "SEC Filings - Avenzo Therapeutics",
+   "summary": "SEC Filings Avenzo Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObmpDTldMM1Eyc3RQeHJyVzNpS3hxV25Rb0VPa09SdHdDdml3M25OSlRYX08zRWFYdUw2bExUVXZTR2JZOUt1QWVxRTIxQUlRVG5kNnBDejZnaHFkbmVwWTNFOVhiTl9mSDg4MnhQdWtzV3NKc2JlWERzcGlySW5BU2lB?oc=5",
+   "published": "2027-01-02T12:29:55Z",
+   "outlet": "Avenzo Therapeutics",
+   "method": "newsroom via Google News (site:) (own feed blocked)",
+   "first_seen": "2027-01-02T14:30:21Z"
+  },
   {
    "id": "663038e0b981659e",
    "company": "BeOne Medicines (ex-BeiGene)",
