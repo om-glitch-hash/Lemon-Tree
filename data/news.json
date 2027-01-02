@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:30:27Z",
+ "updated": "2027-01-02T09:45:20Z",
  "companies": {
   "Celcuity": {
    "site": "https://ir.celcuity.com/",
@@ -10729,6 +10729,17 @@
    "outlet": "pharmaphorum",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-24T01:45:40Z"
+  },
+  {
+   "id": "9354dee209e52700",
+   "company": "Roche",
+   "title": "FDA Accepts NDA for Giredestrant in ER-Positive Early-Stage Breast Cancer - PharmExec.com",
+   "summary": "FDA Accepts NDA for Giredestrant in ER-Positive Early-Stage Breast Cancer PharmExec.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMngtbkNxTWpPMUFHY01ycDZCSTBiQzEzTkdVVk51SDVFRDNGbG1UT0poR2cxc2NKMnpaWFBWYjVrUm5rdzNvNVFZOHozLTZVUVBWcXB1c29qdHRYZE41cEl2SVJTdU9WUGNlMWx3MnQ0cVI5RlU1d3JTLWZfTHE2eFdCNTJ0TlNBc2EyTUg3WjFtSXdrdV9OSGNLcjc5QQ?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "PharmExec.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2027-01-02T09:45:20Z"
   },
   {
    "id": "28b40bea80e503ec",
