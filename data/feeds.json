@@ -88,7 +88,7 @@
   "method": "news search (no newsroom found)",
   "filter": false,
   "sig": "[null, null, null, \"\\\"GenSci145\\\" OR (\\\"GeneScience\\\" \\\"PI3K\\\") OR (\\\"GenSci\\\" \\\"PI3K\\\")\", null]",
-  "checked": "2027-01-01T20:46:09Z"
+  "checked": "2027-01-02T08:15:19Z"
  },
  "AstraZeneca": {
   "feed": "https://news.google.com/rss/search?q=site%3Aastrazeneca.com+%28%22camizestrant%22+OR+%22Etcamah%22+OR+%22SERENA%22+OR+%22HR-positive%22+OR+%22ER-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -134,11 +134,15 @@
   "checked": "2026-12-31T03:00:41Z"
  },
  "Totus Medicines": {
-  "feed": "https://news.google.com/rss/search?q=site%3Atotusmedicines.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
-  "filter": false,
+  "feed": "https://www.totusmedicines.com/news",
+  "scrape": {
+   "url": "https://www.totusmedicines.com/news",
+   "pattern": "article\\?url="
+  },
+  "method": "newsroom page (scraped)",
+  "filter": true,
   "sig": "[\"https://www.totusmedicines.com/news\", null, {\"url\": \"https://www.totusmedicines.com/news\", \"pattern\": \"article\\\\?url=\"}, null, null]",
-  "checked": "2027-01-02T00:00:56Z"
+  "checked": "2027-01-02T08:15:19Z"
  },
  "Roche": {
   "feed": "https://news.google.com/rss/search?q=%22Roche%22+%28%22giredestrant%22+OR+%22Wilserdly%22+OR+%22inavolisib%22+OR+%22Itovebi%22+OR+%22GDC-4198%22+OR+%22RGT-419B%22+OR+%22evERA%22+OR+%22lidERA%22+OR+%22persevERA%22+OR+%22INAVO%22+OR+%22HR-positive%22+OR+%22ESR1%22%29&hl=en-US&gl=US&ceid=US:en",
